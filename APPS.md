@@ -1,10 +1,10 @@
-# All 200 apps in BR4DY App Picks 1.3.0
+# All 204 apps in BR4DY App Picks 1.4.0
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (73)](#tools) · [Media (50)](#media) · [Reading (26)](#reading) · [Games (26)](#games) · [Social (25)](#social)
+[Tools (73)](#tools) · [Media (50)](#media) · [Reading (26)](#reading) · [Games (26)](#games) · [Social (29)](#social)
 
 ## Tools
 
@@ -206,6 +206,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | App | What it does | Version | Min. iOS |
 | --- | --- | --- | --- |
 | [Aria](https://github.com/poppingmoon/aria/releases/tag/v1.5.17) | Follow timelines and conversations on Misskey. | 1.5.17 | 15.0 |
+| [AUTEVICO Mediaverse Feeds](https://github.com/Chrisski333/Feeds/releases/tag/v3.0.6) | Combine Bluesky, Mastodon and RSS feeds. Bluesky needs an app password. Sign in to each network separately. | 3.0.6 | 26.0 |
 | [Bangumi](https://github.com/czy0729/Bangumi/releases/tag/8.42.4) | Track shows, books and games with a Chinese-language Bangumi client. | 8.42.4 | 16.4 |
 | [Cobo](https://github.com/Costben/COBO/releases/tag/v1.5.0) | Browse Weibo posts, images and discussions in a Chinese-language client. | 1.5.0 | 17.0 |
 | [Coolapk Desktop](https://github.com/coolapk-desktop/coolapk-desktop/releases/tag/v1.52.0) | Follow Chinese tech community posts and discussions in an independent Coolapk client. | 1.52.0 | 14.0 |
@@ -213,11 +214,13 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Flectar Mail](https://github.com/flectar/mail/releases/tag/v0.1.0-beta.2) | Read and organize email. Review the early beta 2 release notes before adding an account. | 0.1.0 | 17.0 |
 | [FluxDO](https://github.com/Lingyan000/fluxdo/releases/tag/v0.2.33) | Read discussions and follow topics on Linux.do. | 0.2.33 | 15.0 |
 | [Forward Email](https://github.com/forwardemail/mail.forwardemail.net/releases/tag/v1.2.7) | Read and send mail using an existing Forward Email account. | 1.2.7 | 16.0 |
+| [Helio](https://github.com/sozercan/helio/releases/tag/v0.3.0) | Independent Reddit client with keyword filters, translation and thread navigation. No iCloud sync in this build. | 0.3.0 | 26.0 |
 | [Hobo](https://github.com/ashshay/hobo/releases/tag/v2.1.5) | Read Weibo in an independent Flutter client with a translucent interface. | 2.1.5 | 15.0 |
 | [LINUX DO](https://github.com/ruezo/LINUX-DO/releases/tag/v1.0.8) | Follow Linux DO forum discussions. Chinese-language beta. | 1.0.8 | 12.0 |
 | [Luker](https://github.com/funnycups/Luker/releases/tag/v2.10.0) | Organize AI conversations and customize model settings. | 2.10.0 | 16.0 |
 | [Mercury](https://github.com/Rhizomatica/mercury/releases/tag/v1.9.29) | Exchange messages and files over HF radio with suitable equipment and authorization. | 1.9.29 | 17.0 |
 | [MeshCore One](https://github.com/MeshCore-One/MeshCoreOne/releases/tag/v1.9.0) | Exchange messages using a compatible MeshCore radio. | 1.9.0 | 18.0 |
+| [NEFORUM](https://github.com/Neforuss/NEFORUM/releases/tag/v1.5.0) | Preview posts for Bluesky and Mastodon and share across networks. Some platforms need manual posting or setup. | 1.5.0 | 15.0 |
 | [NodeSeek Client](https://github.com/Like0325-ZYFDB/nodeseek-client/releases/tag/v1.3.0) | Read forum threads and follow replies with an unofficial NodeSeek client. | 1.3.0 | 17.0 |
 | [Obby](https://github.com/obbyworld/obby/releases/tag/v0.4.3) | Follow IRC channels and conversations. | 0.4.3 | 16.0 |
 | [Otraku](https://github.com/lotusprey/otraku/releases/tag/v1.14.2) | Track titles and update your AniList watchlist. | 1.14.2 | 15.8.8 |
@@ -228,5 +231,6 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Thunder](https://github.com/thunder-app/thunder/releases/tag/0.9.1) | Browse Lemmy and PieFed communities in one place. | 0.9.1 | 15.0 |
 | [TiebaFrosted](https://github.com/ashshay/TiebaFrosted/releases/tag/v2.1.1) | Browse Baidu Tieba forum threads with a Chinese-language client. | 2.1.1 | 15.0 |
 | [TiebaPure](https://github.com/infinityf4p/TiebaPure-iOS/releases/tag/v1.5.1) | Browse Baidu Tieba threads and save posts in a Chinese-language client. | 1.5.1 | 16.4 |
+| [Voyager](https://github.com/aeharding/voyager/releases/tag/2.49.1) | Browse Lemmy and PieFed with multiple accounts and custom gestures. Watch and sharing extensions are untested. | 2.49.1 | 15.0 |
 | [Winston](https://github.com/lo-cafe/winston/releases/tag/v1.1.5) | Read Reddit with a native client. This older build requires Reddit API access. | 1.1.5 | 17.0 |
 | [Xiaoyu](https://github.com/hsuehly/xiaoyu/releases/tag/v0.1.0-build.8) | Talk to a digital avatar by voice and video. Chinese-language app using third-party services. | 0.1.0 | 15.0 |
