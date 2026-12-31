@@ -4,6 +4,8 @@ I started this because I kept looking for a good BariStore repo and coming up em
 
 **136 iPhone apps in one module** · [Browse with icons](https://modules.bradytachy.com/apps/) · [Full app list](APPS.md) · [Releases](https://github.com/bradytachy/BariStore-Repository/releases/latest)
 
+[App Picks 1.2.0 source, MIT license and rebuild steps](app-picks/1.2.0/README.md) · [Versioned module](https://modules.bradytachy.com/releases/1.2.0/BR4DY-App-Picks.bsm)
+
 ## Add it to BariStore
 
 Copy this URL into BariStore’s **Add repository** screen.

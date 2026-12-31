@@ -1,0 +1,5 @@
+module.json -text
+signature.json -text
+*.py text eol=lf
+README.md text eol=lf
+LICENSE text eol=lf
