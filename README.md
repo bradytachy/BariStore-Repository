@@ -1,0 +1,50 @@
+# BR4DY App Picks · BariStore Repository
+
+I started this because I kept looking for a good BariStore repo and coming up empty. I wanted one place where I could find a useful app, see what it does, and get back to the people who made it. If that sounds familiar, welcome!
+
+**136 iPhone apps in one module** · [Browse with icons](https://modules.bradytachy.com/apps/) · [Full app list](APPS.md) · [Releases](https://github.com/bradytachy/BariStore-Repository/releases/latest)
+
+## Add it to BariStore
+
+Copy this URL into BariStore’s **Add repository** screen.
+
+```text
+https://modules.bradytachy.com/catalog.json
+```
+
+1. Open [BariStore](https://barismd.github.io/BariStore/) and go to **Options → Modules**. Turn on **Enable modules**.
+2. Tap **Module repositories → Add repository**, paste the URL above and save.
+3. Choose **BR4DY App Picks**. Review the publisher and permissions, then install and enable the module.
+4. Open **Featured** or **Sources → BR4DY App Picks**. Pick the apps you want. Adding the module leaves app installation up to you.
+
+**Already subscribed?** Go to **Options → Modules → BR4DY App Picks → Update** and review **1.2.0**. Keep your existing subscription, including one saved as `br4dy-modules.pages.dev`. If you're missing apps, update BariStore and scroll down to load the next batch.
+
+## What’s inside
+
+| Category | Apps | A few to try |
+| --- | ---: | --- |
+| [Tools](APPS.md#tools) | 46 | TwinDesk, iSH, ServerBox, UTM SE |
+| [Media](APPS.md#media) | 35 | Mornye, RawLab, Jellify, Streamyfin |
+| [Reading](APPS.md#reading) | 19 | Saber, Anx Reader, Git Writer, LightRead |
+| [Games](APPS.md#games) | 18 | Delta, PPSSPP, osu!, ScummVM |
+| [Social](APPS.md#social) | 18 | Session, Thunder, Rocket.Chat, Flectar Mail |
+
+[See every app, version, minimum iOS and developer link](APPS.md) or [browse the latest additions](https://modules.bradytachy.com/apps/?new=1). The daily check looks for new releases from the original developers. A new build may stay on hold while I check a changed download or compatibility requirement.
+
+**App Picks is enough for the full list.** The six optional modules are BR4DY News for updates, Media Shelf and Offline Reading for smaller collections, Wisconsin Game Day for planning games, Pocket Check for checking module files and Build Labels for custom install names.
+
+## Can I use it outside BariStore?
+
+You can [browse the directory](https://modules.bradytachy.com/apps/) in any browser. Select an app to visit its developer’s release page. A developer’s IPA may work in another installer if your device and signing setup support it.
+
+The subscription URL and signed `.bsm` modules use [BariStore’s module format](https://github.com/barismd/BariStore/blob/main/docs/modules/reference.md). [AltStore Classic](https://faq.altstore.io/developers/make-a-source) and [SideStore](https://docs.sidestore.io/docs/advanced/app-sources) need a separate app source. Pasting this catalog URL into either one won’t work.
+
+## A quick disclaimer
+
+This is an independent collection of existing apps. I maintain the list and the BariStore modules. The apps, icons and names belong to their respective creators. I’m unaffiliated with BariStore and the app developers. All app downloads come from the original publishers.
+
+A signature identifies the module publisher. It doesn’t certify an app’s safety or guarantee it works on your device. Review the developer’s notes before installing. Some apps need an account, your own server or game files you own.
+
+[Check the publisher](https://modules.bradytachy.com/#verify) · [Report a broken listing or suggest an app](https://github.com/bradytachy/BariStore-Repository/issues/new)
+
+For suggestions, send the app name and its official release link. Please keep personal details and device identifiers out of public issues.

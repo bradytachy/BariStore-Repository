@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "modules": [
+    {
+      "id": "com.bradytachy.picks",
+      "name": "BR4DY App Picks",
+      "url": "https://modules.bradytachy.com/releases/1.2.0/BR4DY-App-Picks.bsm",
+      "sha256": "d818a31a0f26291384fec900ba229b857460a0ed67670d6f30e8b4ff3d5b0002"
+    },
+    {
+      "id": "com.bradytachy.news",
+      "name": "BR4DY News",
+      "url": "https://modules.bradytachy.com/releases/0.2.3/BR4DY-News.bsm",
+      "sha256": "95434b6ab049a721eeafc8237785ff3a6d1a2af44f7045e547e699b52e7ad78b"
+    },
+    {
+      "id": "com.bradytachy.media",
+      "name": "Media Shelf",
+      "url": "https://modules.bradytachy.com/releases/1.0.1/Media-Shelf.bsm",
+      "sha256": "fb7bac59a0080aaf3a6ce6a3c982aa9e7029776b3b4faed6bcf8d1a02badaa83"
+    },
+    {
+      "id": "com.bradytachy.reading",
+      "name": "Offline Reading",
+      "url": "https://modules.bradytachy.com/releases/1.0.1/Offline-Reading.bsm",
+      "sha256": "63438b373ce1b07dbbf73090325b63666b42da519503f5aeadc43c0c2de9bfac"
+    },
+    {
+      "id": "com.bradytachy.gameday",
+      "name": "Wisconsin Game Day",
+      "url": "https://modules.bradytachy.com/releases/1.0.1/Wisconsin-Game-Day.bsm",
+      "sha256": "f6e1a308ce3ba63c58cdb2496474f7067990f7c9e1c18d58fea0128ee8e83d7f"
+    },
+    {
+      "id": "com.bradytachy.check",
+      "name": "Pocket Check",
+      "url": "https://modules.bradytachy.com/releases/1.0.1/Pocket-Check.bsm",
+      "sha256": "6a97d4d11fb35d86a2c8194b6fda29ac56143eb3fa211c5c1bbfd9a38c809c32"
+    },
+    {
+      "id": "com.bradytachy.labels",
+      "name": "Build Labels",
+      "url": "https://modules.bradytachy.com/releases/1.0.1/Build-Labels.bsm",
+      "sha256": "4efe2dc18fe894324978bcfe55fb7c9676f5c97fbd7859cf3e55fbbffbdd5830"
+    }
+  ]
+}
