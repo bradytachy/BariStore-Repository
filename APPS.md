@@ -1,22 +1,25 @@
-# All 301 apps in BR4DY App Picks 1.5.1
+# All 380 apps in BR4DY App Picks 1.6.0
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (129)](#tools) · [Media (69)](#media) · [Reading (29)](#reading) · [Games (35)](#games) · [Social (39)](#social)
+[Tools (179)](#tools) · [Media (80)](#media) · [Reading (31)](#reading) · [Games (48)](#games) · [Social (42)](#social)
 
 ## Tools
 
 | App | What it does | Version | Min. iOS |
 | --- | --- | --- | --- |
 | [Actual Accounts](https://github.com/BearTS/actual-budget-app/releases/tag/v1.0.1) | Review spending and transactions on your Actual Budget server. | 1.0.1 | 26.0 |
+| [Agro](https://github.com/Onion99/Agro/releases/tag/v1.2.4) | Explore on-device language models with a local AI client. Check memory and model requirements. | 1.2.4 | 18.2 |
 | [AirBridge](https://github.com/ShazanZaidii/AirBridge/releases/tag/v3.6.3) | Share files and clipboard content with a compatible desktop companion. | 3.6.3 | 18.0 |
 | [Airclone](https://github.com/GigaionLLC/Airclone/releases/tag/v1.4.2) | Browse and organize your own cloud storage accounts in one file manager. | 1.4.2 | 15.0 |
 | [Airhand](https://github.com/sqlpxc/airhand/releases/tag/v0.6.0) | View and control your computer through a low-latency remote desktop. | 0.6.0 | 17.0 |
 | [AmiSync](https://github.com/nuweshhh/amisync/releases/tag/v1.1.0) | Check class schedules, attendance and results with an Amity University Amizone account. | 1.1.0 | 15.0 |
+| [AnkiBase](https://github.com/Macro002/AnkiBase/releases/tag/v1.5.0) | Review imported study sets with flashcards and practice tests, including offline sessions. | 1.5.0 | 17.0 |
 | [Appwright](https://github.com/blackpaw-studio/appwright/releases/tag/v1.0%2B59) | Build SwiftUI projects on iPhone with an optional AI assistant. Check signing requirements. | 1.0 | 17.0 |
 | [APRSLocus](https://github.com/dariondong/APRSLocus/releases/tag/v2.3.11) | Map amateur radio stations and read messages using a configured APRS server. | 2.3.11 | 15.0 |
+| [Axolotl](https://github.com/nearbycoder/axolotl/releases/tag/v1.3.0) | Write and organize Markdown notes across your Apple devices. | 1.3.0 | 17.0 |
 | [Backburner](https://github.com/StayLameBro/backburner/releases/tag/v0.0.4) | Pair your phone with a compatible Mac running a supported local AI model. | 0.0.4 | 16.4 |
 | [BankTracker](https://github.com/Cossuluca1/BankTracker/releases/tag/v2.2.2) | Track income, upcoming bills and expenses to see how much you can spend each day. | 2.2.2 | 15.0 |
 | [Beszel Companion](https://github.com/Loriage/Beszel-Swift-App/releases/tag/v26.9.4) | View server and container stats in Beszel. Sideloaded builds lack widgets. | 26.9.4 | 18.0 |
@@ -28,59 +31,84 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad/releases/tag/v2.1.2) | Follow OpenCode conversations and manage coding projects. | 2.1.2 | 16.0 |
 | [Crate](https://github.com/oneamendez/crate-ios/releases/tag/v0.2.1) | Manage a Linux environment on iPhone. Check device and signing compatibility first. | 0.2.1 | 18.0 |
 | [CrisperWeaver](https://github.com/CrispStrobe/CrisperWeaver/releases/tag/v1.1.0) | Transcribe speech into notes locally using an on-device speech model. | 1.1.0 | 15.0 |
+| [Daak](https://github.com/darshitpp/daak/releases/tag/v0.1.7) | Move photos, files and text between a phone and a computer. | 0.1.7 | 16.0 |
 | [Dabble](https://github.com/nearbycoder/dabble/releases/tag/v1.2.0) | Organize tasks and sync devices directly without a central server. | 1.2.0 | 18.0 |
 | [Davish](https://github.com/2hjaito/davish/releases/tag/v1.21.0) | Connect to your servers in a desktop-style SSH workspace. | 1.21.0 | 16.0 |
+| [DeskPeer](https://github.com/Syngnat/deskpeer/releases/tag/v0.1.74) | Use a paired device to reach your own desktop. Needs a compatible host. | 0.1.74 | 16.0 |
 | [Dietry CE](https://github.com/tcriess/dietry/releases/tag/v1.10.5) | Log meals, nutrients and workouts with a self-hosted Dietry server. The iPhone build is experimental. | 1.10.5 | 15.5 |
 | [Doory Offline](https://github.com/abzgif/doory-offline/releases/tag/v0.1.5) | Create and edit graphics offline with local background removal and image upscaling. | 0.1.5 | 15.0 |
 | [Dragon Agent](https://github.com/mamad7202202/dragon-agent-mobile/releases/tag/v1.5.0) | Resume conversations with a configured AI provider and keep reusable notes on your device. | 1.5.0 | 15.0 |
 | [DroidDeck](https://github.com/ggfto/DroidDeck/releases/tag/v1.23.1) | Use a customizable control deck on your iPhone with the matching desktop app. | 1.23.1 | 15.5 |
+| [earnline](https://github.com/Piwqust/earnline/releases/tag/v1.2.1) | Track income on your iPhone with a local ledger. | 1.2.1 | 26.0 |
 | [EchoUI](https://github.com/Adarsky/EchoUI/releases/tag/v4.0.0) | Chat with a language model through a compatible service. | 4.0.0 | 26.0 |
+| [Ecowitt Weather](https://github.com/Gullysl/ecowitt-weather/releases/tag/v1.4.30) | Review local readings from a compatible Ecowitt weather station and Raspberry Pi logger. | 1.4.30 | 16.0 |
 | [eScive](https://github.com/johan-perso/escive/releases/tag/1.1.0) | Check battery status and adjust lighting on your own compatible Bluetooth scooter. | 1.1.0 | 14 |
 | [Fathom](https://github.com/Leviidev/Fathom/releases/tag/v1.0.0) | Try running compatible x86-64 Linux programs on iOS with this experimental emulator. Check device and runtime requirements first. | 1.0.0 | 18.0 |
 | [Fila](https://github.com/owngoal-dev/Fila/releases/tag/v0.8.15) | Browse imported files and network shares on iPhone. The standard IPA is limited to its sandbox and shared files. | 0.8.15 | 15.0 |
 | [Fingrom](https://github.com/lyskouski/app-finance/releases/tag/v8.8.1) | Organize expenses and track personal finances. | 8.8.1 | 15.0 |
 | [Florin](https://github.com/adrbn/florin/releases/tag/Florin-v1.3.8) | Track spending and budgets with a self-hosted personal finance service. | 1.3.8 | 17.4 |
+| [Flow Tracker (Streak)](https://github.com/sufiyan-sabeel/flow-tracker/releases/tag/v1.6.0) | Record habits offline and review streaks. The iOS package uses the name Streak. | 1.6.0 | 13.0 |
 | [Flut Renamer](https://github.com/sun-jiao/flut-renamer/releases/tag/v1.6.3) | Rename files in batches using patterns, replacements and photo metadata. | 1.6.3 | 15.0 |
 | [Flux](https://github.com/bjarneo/flux/releases/tag/v0.22.0) | Share files and clipboard content with Omarchy over a local network or Tailscale. | 0.22.0 | 17.0 |
+| [Folio for Paperless](https://github.com/Kirari04/folio-paperless/releases/tag/v0.5.0) | Find and organize documents on your Paperless-ngx server. This independent client is under development. | 0.5.0 | 16.4 |
 | [Freelexity](https://github.com/TheGuyDangerous/Freelexity/releases/tag/v0.28.28) | Search the web and summarize results with an on-device model or a configured AI service. | 0.28.28 | 15.0 |
 | [GeoLibre](https://github.com/opengeos/GeoLibre/releases/tag/v3.17.0) | Explore maps, geographic layers and spatial data. | 3.17.0 | 15.0 |
 | [GitHub Legacy](https://github.com/kitalev/GitHub-Legacy/releases/tag/2.2) | Browse GitHub projects and issues with an unofficial client for older iPhones. Check OS and sign-in support. | 2.2 | 2.0 |
+| [GitHub Mobile Maxxing](https://github.com/neutron42-jp/github-mobile-maxxing/releases/tag/v1.4.0) | Browse repositories and development activity in an independent GitHub client. Review sign-in permissions. | 1.4.0 | 16.0 |
 | [Glaze](https://github.com/hydall/Glaze/releases/tag/v26.12.12) | Chat with AI characters using a compatible provider. This early build may be unstable. | 26.12.12 | 15.0 |
 | [Glimpse](https://github.com/mx3353672833-debug/moto-gps-waveshare/releases/tag/v0.4.1) | Send turn directions to a compatible DIY Waveshare display. | 0.4.1 | 17.0 |
 | [gterm](https://github.com/madeye/gterm/releases/tag/v1.1-2026060109) | Connect to your own servers from a Ghostty-based mobile SSH terminal. | 1.1 | 17.0 |
 | [GymMane](https://github.com/InlitX/GymMane/releases/tag/v2.11.0) | Log gym sets and track workouts offline. iOS beta. | 2.11.0 | 15.0 |
 | [Halopane](https://github.com/KoksalBerkay/Halopane/releases/tag/v0.2.2) | Arrange multiple browser windows on a virtual display with compatible VITURE XR glasses. | 0.2.2 | 16.0 |
+| [Hando](https://github.com/nsgo-dev/nsgo-hando/releases/tag/v0.2026.2) | Send folders, files and short messages between nearby devices without a server. | 0.2026.2 | 15.0 |
 | [Hanzo](https://github.com/hanzoai/mobile/releases/tag/v2.3.6) | Use text, voice and image tools with a compatible Hanzo setup. | 2.3.6 | 16.4 |
 | [Harbour](https://github.com/rrroyal/Harbour/releases/tag/v4.2.9) | Manage Docker containers through your Portainer server. | 4.2.9 | 18.0 |
+| [Hayaki](https://github.com/amemiya02/Hayaki-iOS/releases/tag/v0.6.2) | Study flashcards on your iPhone with spaced repetition and offline review. | 0.6.2 | 26.0 |
 | [Hitfinity](https://github.com/RootSebastian/Hitfinity/releases/tag/v2.0.1) | Track gym sessions, nutrition and GPS activities with optional friend challenges. | 2.0.1 | 15.0 |
 | [HomeNotes](https://github.com/silentprovider423/HomeNotes/releases/tag/v1.0.0) | Write notes on iPhone and sync them with your own Nextcloud server. | 1.0.0 | 26.0 |
+| [HomeThread](https://github.com/silentprovider423/HomeThread/releases/tag/v1.5.4) | Organize personal notes as conversations and sync through your own server. | 1.5.4 | 26.0 |
 | [IPA Watch](https://github.com/ahalotaibi/IPA-Watch/releases/tag/v1.4) | Follow stable GitHub app releases and track availability of iPhone builds. | 1.4 | 16.0 |
 | [iPhone Webcam](https://github.com/liamniou/iphone-webcam/releases/tag/v1.3.0) | Stream your iPhone camera over Wi-Fi to a companion app on Windows 11. | 1.3.0 | 16.0 |
 | [iSH](https://github.com/ish-app/ish/releases/tag/builds%2F494) | Explore a Linux shell and practice terminal commands. Archived build 494. | 1.3.2 | 11.0 |
+| [JAgentDesk](https://github.com/knoobdev/jagentdesk/releases/tag/v0.16.1) | Check on coding assistants running on your own computer through a self-hosted dashboard. | 0.16.1 | 16.4 |
 | [Kelivo](https://github.com/Chevey339/kelivo/releases/tag/v1.3.11) | Chat with multiple AI providers. Bring your own account and check usage fees. | 1.3.11 | 15.0 |
 | [Ketch](https://github.com/linroid/Ketch/releases/tag/v0.10.5) | Organize and manage downloads across devices. | 0.10.5 | 15.0 |
+| [Keyline](https://github.com/dpinney/keyline/releases/tag/v0.13.0) | Search clipboard history and saved text snippets from your iPhone. | 0.13.0 | 17.0 |
 | [KeySkin](https://github.com/rekazer0/keyskin/releases/tag/v2.10.176) | Design and preview keyboard themes for supported Chinese keyboards. | 2.10.176 | 14.0 |
 | [Kioku](https://github.com/krmanik/kioku/releases/tag/v0.2.15) | Study and review Anki flashcard decks. | 0.2.15 | 17.0 |
+| [Ledger X](https://github.com/iskerwin/ledger-x/releases/tag/v1.0.18) | Log expenses and review spending in your own plain-text Beancount files. | 1.0.18 | 17.0 |
 | [LinuxRunner](https://github.com/mxhm11cr/LinuxRunner/releases/tag/v1.1.3) | Work in an ARM64 Linux environment on your iPhone. | 1.1.3 | 15.0 |
 | [Linwood Butterfly](https://github.com/LinwoodDev/Butterfly/releases/tag/v2.6.5) | Sketch ideas and handwrite notes on a canvas. iOS preview. | 2.6.5 | 15.0 |
 | [Linwood Flow](https://github.com/LinwoodDev/Flow/releases/tag/v0.7.1) | Explore time and event planning in this early development build. Keep separate copies of important events. | 0.7.1 | 15.0 |
+| [Local Typeless](https://github.com/hyc1743/local-typeless/releases/tag/v0.1.1) | Dictate and edit text offline on a supported iPhone after downloading the speech models. | 0.1.1 | 27.0 |
+| [Luthier](https://github.com/Xiao-La/Luthier/releases/tag/v0.4.1) | Read books in a new language. Tap words for offline definitions and track your progress. | 0.4.1 | 18.0 |
+| [Lyra](https://github.com/kittors/Lyra/releases/tag/v0.9.34) | Phone and desktop AI assistant with user-selected models and shared sessions. | 0.9.34 | 16.4 |
 | [MacRemote](https://github.com/Eeman1113/MacRemote/releases/tag/v0.5.3) | Use your iPhone as a trackpad, keyboard or media remote for your Mac over Wi-Fi. | 0.5.3 | 26.1 |
 | [MacroHard Todo](https://github.com/lei-ctyh/MacroHardTodo/releases/tag/v0.4.3) | Organize tasks locally and sync lists across devices with WebDAV. | 0.4.3 | 16.4 |
 | [Magpie Remote](https://github.com/zxfccmm4/magpie-remote/releases/tag/v0.7.4) | Review activity and settings on your Magpie instance. | 0.7.4 | 26.0 |
 | [Markdown Studio](https://github.com/TheSaltyKorean/md/releases/tag/v1.0.26) | Write and edit Markdown documents, preview the page layout and export a PDF. | 1.0.26 | 13.0 |
+| [Masterpiece](https://github.com/bonninr/masterpiece/releases/tag/v0.11.0) | Pipe organ sampler for iPhone and iPad. Bring compatible sample sets you have permission to use. | 0.11.0 | 15.0 |
+| [MDSLens](https://github.com/Wu-Kuan-Yee/MDSLens/releases/tag/v0.4.2) | View and compare signal waveforms from experiments stored in MDSplus. | 0.4.2 | 13.0 |
 | [Medusa Admin](https://github.com/mllrr96/Medusa-Admin-Flutter/releases/tag/v2.0.1) | Manage products and orders in your Medusa v2 store. | 2.0.1 | 13.0 |
 | [MewHub](https://github.com/mizaawa/mewhub/releases/tag/v2.9.4) | Chat with models from multiple providers. Model access may require an account. | 2.9.4 | 15.0 |
+| [MGHolidayAlarm](https://github.com/LYM-mg/MGHolidayAlarm/releases/tag/v1.0.5) | Schedule alarms around holidays and working days across supported regions. | 1.0.5 | 26.0 |
 | [MiBand Pulse](https://github.com/chiehmin/miband-pulse/releases/tag/v0.2.7) | Review sleep and activity history from a compatible Xiaomi Mi Band. | 0.2.7 | 15.0 |
 | [Micro Seller](https://github.com/microseller/microseller/releases/tag/v1.1.2) | Keep stock counts, record orders and track customer balances for a small business. | 1.1.2 | 16.0 |
 | [MicYou](https://github.com/MicYou-Dev/MicYou-iOS/releases/tag/v1.2.2) | Use your iPhone as a microphone with the MicYou desktop companion. | 1.2.2 | 17.0 |
+| [MindSpace](https://github.com/vkr1729/MindSpace-iOS/releases/tag/v3.0.0) | Practice meditation and keep a personal record of your sessions. | 3.0.0 | 17.0 |
 | [MinimalAIChat](https://github.com/valerioghost/MinimalAIChat/releases/tag/v.3.0) | Send text, photos and documents to a supported AI provider with your own API key. | 3.0 | 15.0 |
+| [MiniWatts](https://github.com/ResistanceTo/MiniWatts/releases/tag/v1.9.0) | Track charging, battery and thermal readings. Uses private iOS APIs. Review signing and device support before testing. | 1.9.0 | 17.0 |
 | [MosaicIt](https://github.com/lollipopkit/mosaic_it/releases/tag/v1.0.51) | Hide sensitive parts of photos and videos with on-device mosaic effects. | 1.0.51 | 18.0 |
 | [MyWRT](https://github.com/liuayueeryuan0313/MyWRT/releases/tag/1.7.2.261227.4) | Track traffic and manage your own OpenWrt or ImmortalWrt router. | 1.7.2 | 15.0 |
 | [NAS Companion](https://github.com/ADRIAN3003/truenas-mobile/releases/tag/v0.3.0) | Check storage and manage one or more of your own TrueNAS servers running 25.04 or newer. | 0.3.0 | 15.0 |
 | [Neumorphic Calculator](https://github.com/mllrr96/Neumorphic-Calculator/releases/tag/v1.0.3) | Make everyday calculations with a keypad you can customize by font, shape and theme. | 1.0.3 | 12.0 |
 | [NextTodo](https://github.com/JunieXD/NextTodo/releases/tag/v1.9.1528) | Organize tasks by which ones must be completed first. Chinese-language project. | 1.9.1528 | 16.4 |
+| [NoteComplete](https://github.com/Emefedez/NoteComplete/releases/tag/v2.2.48) | Read handwritten notes, work with PDFs and keep Markdown study material together. | 2.2.48 | 16.4 |
+| [NsMetry](https://github.com/huacnlee/nsmetry/releases/tag/v0.1.7) | Review analytics for websites and apps that you operate. | 0.1.7 | 15.0 |
+| [OiiQT](https://github.com/gangz1o/OiiQT/releases/tag/v1.0.4) | Mobile dashboard for your qBittorrent, Transmission and MoviePilot services. | 1.0.4 | 18.0 |
 | [OmaSend](https://github.com/huacnlee/omasend/releases/tag/v0.6.2) | Exchange files with compatible LocalSend devices on your local network. | 0.6.2 | 15.0 |
 | [Ombrine](https://github.com/ombrine/ombrine/releases/tag/v0.6.0) | Browse the web from your iPhone. | 0.6.0 | 15.0 |
+| [OmniQuiz](https://github.com/Missdrop/OmniQuiz/releases/tag/v1.1.3) | Turn notes and course materials into practice questions with your own AI provider. | 1.1.3 | 15.0 |
 | [OnDevice LLM](https://github.com/Mesutcydev/ios-local-llm/releases/tag/sideload-3.2.6-146) | Chat with local language models on a compatible iPhone. Model downloads require extra space. | 3.2.6 | 18.0 |
 | [Open Screen Sharing](https://github.com/nekohasekai/open-screen-sharing/releases/tag/v1.1.1) | Connect to your computer through a remote desktop or screen sharing server. | 1.1.1 | 15.0 |
 | [OpenBar](https://github.com/margbug01/OpenBar/releases/tag/v0.20.17) | Build watchlists and compare market charts across devices. | 0.20.17 | 17.0 |
@@ -89,13 +117,18 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [OpenUU](https://github.com/onekb/OpenUU/releases/tag/v0.13.1) | Use a single desktop window or your entire computer screen from your phone. | 0.13.1 | 17.0 |
 | [Orca iOS](https://github.com/huami1314/orca-ios/releases/tag/v0.2.1) | Track progress and review requests from your Orca coding agents in this community client. | 0.2.1 | 26.0 |
 | [Orchard Worker](https://github.com/orailnoor/orchard/releases/tag/v0.1.0) | Use your iPhone as a worker for local language models running across your own Apple devices. | 0.1.0 | 17.0 |
+| [OxideTerm Mobile](https://github.com/AnalyseDeCircuit/OxideTerm-mobile/releases/tag/v0.1.3) | Manage your own hosts over SSH and transfer files via SFTP. | 0.1.3 | 15.0 |
 | [Pandy](https://github.com/gccammelli/pandy/releases/tag/v1.6.0) | Follow prints and check a compatible Bambu printer on your local network. This is an unofficial companion. | 1.6.0 | 14.1 |
 | [ParcelHelper](https://github.com/O96u/ParcelHelper/releases/tag/v1.3.10) | Track shipments and pickup reminders for supported Chinese delivery services. | 1.3.10 | 17.0 |
 | [PeakLLM](https://github.com/jbjfnb666/PeakLLM/releases/tag/v1.1.0) | Run local AI models on supported iPhones. Check hardware and model storage requirements. | 1.1.0 | 27.0 |
+| [PepoConnect](https://github.com/PepoTechYT/PepoConnect/releases/tag/v0.4.4) | Move photos, files and clipboard text between your phone and computers over local Wi-Fi. | 0.4.4 | 15.0 |
 | [Phasor](https://github.com/emo-xiaoyu/Phasor/releases/tag/v5.1.0) | Follow conversations and manage agent tasks from your Phasor desktop. | 5.1.0 | 17.0 |
 | [Pi Remote](https://github.com/Xpropel/Pi-Remote/releases/tag/v2.5.4) | Follow sessions running on your Pi coding agent. | 2.5.4 | 15.0 |
 | [PodHours](https://github.com/Matrtex/PodHours-PodsStats/releases/tag/v3.4.3) | Review headphone listening habits and trends using your own Apple Health data. | 3.4.3 | 16.0 |
+| [Pomori](https://github.com/FuzzyLion/Pomori/releases/tag/v1.3.0) | Track focus sessions and breaks with a Pomodoro timer that fills a glass as time passes. | 1.3.0 | 26.2 |
+| [Ponpoko](https://github.com/cykacloud/ponpoko-ios/releases/tag/v1.2.0) | Browse GitLab projects and review merge requests from GitLab.com or your own server. | 1.2.0 | 26.0 |
 | [PreConnect](https://github.com/sabbirba/preconnect/releases/tag/v2.2.5%2B202612062) | Check timetables and exam dates with a BRAC University account in this iOS beta. | 2.2.5 | 26.1 |
+| [Prisim Browser](https://github.com/Alzaden/PrisimBrowser/releases/tag/v1.0.5.1) | WebKit browser with tracker blocking and offline page saving. | 1.0.5.1 | 15.0 |
 | [PrivAI](https://github.com/leonickson1/localLLM/releases/tag/v1.1.0) | Run supported language models on your phone. Models need free storage. | 1.1.0 | 17.0 |
 | [PSLab](https://github.com/fossasia/pslab-app/releases/tag/v4.67.41) | Collect and chart sensor readings with a Pocket Science Lab board. | 4.67.41 | 15.6 |
 | [PulseLoop](https://github.com/saksham2001/PulseLoopiOS/releases/tag/v2.7.0-beta.1) | Track sleep and activity from compatible Bluetooth rings. Beta 2.7.0 shows 2.6.0. | 2.6.0 | 18.0 |
@@ -104,33 +137,49 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Relay](https://github.com/elin66alpha/Relay/releases/tag/v0.2.2) | Follow coding tasks and chat with AI agents running on your own computer through Relay. | 0.2.2 | 15.0 |
 | [RelaySync](https://github.com/jakemoura/relaysync/releases/tag/sideload-1.5.13) | View activity from a compatible WHOOP strap and sync selected readings to Apple Health. | 1.5.13 | 17.0 |
 | [Remote Control](https://github.com/Peteroooooooo/remote-control/releases/tag/v1.5.7) | View your computer remotely. Match the desktop and mobile client versions. | 1.5.7 | 16.0 |
+| [RemoteGlass](https://github.com/tlfares/RemoteGlass/releases/tag/v1.1.1) | Use your iPhone as a remote for compatible smart TVs and set-top boxes on your network. | 1.1.1 | 26.0 |
+| [Reps](https://github.com/raaaton/Reps/releases/tag/v1.5.31) | Log workouts and keep track of your calisthenics progress offline. | 1.5.31 | 26.0 |
 | [RideConnect for KTM](https://github.com/Akshayykadam/RideConnect-iOS/releases/tag/v0.4.6) | Send navigation directions to the dashboards of supported KTM motorcycles. | 0.4.6 | 17.0 |
+| [Rill](https://github.com/anstaendig/RillApp/releases/tag/v0.0.2) | Run offline text and image chats on supported iPhones. Requires a large model download. | 0.0.2 | 18.0 |
 | [Rivero](https://github.com/scap3sh4rk/Rivero/releases/tag/v2.0.6-28) | Plan daily spending until payday with manual entries or scanned bills. The iOS build is experimental. | 2.0.6 | 15.5 |
 | [RoamForge](https://github.com/grimmdev/RoamForge/releases/tag/v1.5.4) | Prepare models and monitor compatible FlashForge 3D printers on your local network. | 1.5.4 | 15.0 |
+| [RouteLink](https://github.com/tsix2019/RouteLink/releases/tag/v1.2.0) | OpenWrt router monitor for iPhone and iPad. Requires iOS 17 or later. Publisher reports no App Store listing. | 1.2.0 | 17.0 |
+| [RunWhale](https://github.com/zhiqingchen/RunWhale/releases/tag/v1.1.0) | Work with an AI coding assistant on your phone. Review project permissions and provider requirements. | 1.1.0 | 16.4 |
 | [Ryntra](https://github.com/Ryntra-App/Ryntra/releases/tag/3.6.0) | Manage Modrinth projects, releases and team notifications with this unofficial dashboard for creators. | 3.6.0 | 16.0 |
 | [ryP0](https://github.com/Sami-Wali/ryP0/releases/tag/2.4) | Browse an independent iOS app directory and track supported releases. | 2.4 | 17.0 |
 | [SAND](https://github.com/rohit0709/sand-app/releases/tag/v0.2.0) | Review sleep and activity data from a WHOOP 4.0 or 5.0 strap in this early beta. | 0.2.0 | 15.0 |
+| [Scripta](https://github.com/rizzonicola/Scripta/releases/tag/v1.3.7) | Offline Markdown notebook with optional self-hosted sync. | 1.3.7 | 15.0 |
 | [ServerBox](https://github.com/lollipopkit/ServerBox/releases/tag/v1.0.2304) | Track system health on Linux, Unix and Windows servers. | 1.0.2304 | 15.0 |
 | [Shapecraft](https://github.com/jackharvest/shapecraft/releases/tag/v0.15.0) | Work with 3D models in a local CAD workspace. | 0.15.0 | 15.0 |
+| [ShareGo](https://github.com/MehdiMamas/ShareGo/releases/tag/v2.0.2) | Send a short note between two devices on the same Wi-Fi network using a pairing code. | 2.0.2 | 15.0 |
+| [SlapRF](https://github.com/kaack/SlapRF/releases/tag/v0.6.1) | Track FPV racing laps and section times with compatible timing hardware. | 0.6.1 | 16.0 |
 | [Spor](https://github.com/gwj0323/spor-app/releases/tag/v1.5.1) | Plan journeys in Denmark with live departures, platform details and route suggestions. | 1.5.1 | 15.0 |
+| [Sshairy](https://github.com/Marchen-orz/Sshairy/releases/tag/v0.6.0) | Manage your own servers from a mobile SSH client. Check the iOS feature list before setup. | 0.6.0 | 15.0 |
+| [StevePinyin](https://github.com/zxfccmm4/StevePinyin/releases/tag/v3.0.4) | Contact organizer with pinyin annotation, duplicate detection and T9 indexing. | 3.0.4 | 27.0 |
+| [Sunpier](https://github.com/sunpier-app/sunpier/releases/tag/v1.0.2) | Transfer and edit photos from a compatible digital camera on your iPhone. | 1.0.2 | 26.0 |
 | [Super Looi](https://github.com/GrinZero/super-looi/releases/tag/v0.2.17) | Turn a spare phone into an animated AI desk companion. | 0.2.17 | 15.0 |
 | [Swipterm](https://github.com/swipt-automation/Swipterm/releases/tag/v0.2.5) | Use a Ghostty-based terminal with a container environment. | 0.2.5 | 15.0 |
 | [Switchboard](https://github.com/garfiec/Librechat-Mobile/releases/tag/v2026.12.0) | Chat through your LibreChat server. Provider fees may apply. | 2026.12.0 | 16.0 |
 | [Symptile](https://github.com/Loriage/Symptile/releases/tag/v1.0.0) | Log symptoms and review your personal history. This app does not provide medical advice. | 1.0.0 | 26.0 |
 | [Table Habit](https://github.com/FriesI23/mhabit/releases/tag/v1.27.30%2B219) | Track habits with scores, charts and optional WebDAV sync. | 1.27.30 | 15.0 |
+| [TailMesh](https://github.com/zxfccmm4/TailMesh/releases/tag/v0.7.0) | Headscale management dashboard for monitoring nodes and routes on iOS 26 or later. | 0.7.0 | 26.0 |
 | [Talaria](https://github.com/majorminorlabs/tools-talaria/releases/tag/v0.2.1) | Follow and manage Hermes tasks on your Mac from an iPhone. Requires the companion bridge. | 0.2.1 | 18.0 |
 | [Tamio](https://github.com/zxfccmm4/tamio/releases/tag/v1.1.3) | Work with your own servers using SSH, SFTP and live resource charts. | 1.1.3 | 17.0 |
 | [Tarkh](https://github.com/RubenTorney/tarkh/releases/tag/v2.5.0) | Run compatible AI models locally. Check each model’s memory requirements first. | 2.5.0 | 16.0 |
+| [Termoso](https://github.com/termoso/termoso/releases/tag/v0.12.1) | Connect to your own hosts and files over SSH and SFTP from an iPhone. | 0.12.1 | 17.0 |
 | [Tethercam](https://github.com/duhbinci/tethercam/releases/tag/v0.1.19) | Use an iPhone as a USB webcam with the matching Windows or Linux app. | 0.1.19 | 16.0 |
 | [TieZ](https://github.com/jimuzhe/tiez-mobile/releases/tag/v1.1.1) | Sync clipboard items and transfer files to and from your own TieZ desktop. | 1.1.1 | 15.1 |
 | [Tincall](https://github.com/chuli1122/Tincall/releases/tag/v1.0.5) | Make AI voice calls with your own provider or server. Provider charges may apply. | 1.0.5 | 26.0 |
+| [Todo List](https://github.com/hamzahamidi/todo-list/releases/tag/1.0.0) | Organize tasks and track which ones you have completed. | 1.0.0 | 15.0 |
 | [TokenBar](https://github.com/lwh0630/TokenBar/releases/tag/v1.2.14) | Monitor usage limits across your own linked AI accounts. | 1.2.14 | 15.0 |
 | [Tomodoro](https://github.com/shahriaarrr/Tomodoro/releases/tag/V0.7) | Organize tasks and work through timed focus sessions with scheduled breaks. | 0.7.0 | 12.0 |
+| [Transi](https://github.com/magicsk/Transi-swift/releases/tag/v0.12.1) | Plan trips and check public transport departures in Bratislava. | 0.12.1 | 16.1 |
 | [TrueDock](https://github.com/aroxu/truedock/releases/tag/v1.0.3) | Monitor storage pools, server health and apps on your own TrueNAS SCALE server. | 1.0.3 | 15.0 |
 | [TwinDesk](https://github.com/InukaAsith/TwinDesk/releases/tag/v3.6.5) | Share files and clipboard content with computers running TwinDesk. | 3.6.5 | 16.0 |
 | [UniSSH](https://github.com/goduni/unissh/releases/tag/v0.7.2) | Manage connections to your own SSH servers from one mobile client. | 0.7.2 | 16.0 |
 | [UntisPlus](https://github.com/ninocss/UntisPlus/releases/tag/v6.1.0) | Check class timetables, exams and room availability with a WebUntis account. | 6.1.0 | 15.0 |
 | [UTM SE](https://github.com/utmapp/UTM/releases/tag/v5.0.9-2) | Run classic operating systems on iPhone and iPad using software emulation. | 5.0.9 | 15.0 |
+| [VeyShell](https://github.com/1atex/VeyShell/releases/tag/v2.6.3) | Connect to your computers from a remote access client. The mobile feature set differs from desktop. | 2.6.3 | 15.0 |
 | [VibeX](https://github.com/vibex-ai/vibex/releases/tag/v0.2.2) | Follow coding projects from the VibeX desktop workbench on your phone. | 0.2.2 | 17.0 |
 | [Voicerra](https://github.com/TheGuyDangerous/Voicerra/releases/tag/v5.0.112) | Transcribe speech, read text aloud and save notes using on-device tools. | 5.0.112 | 16.4 |
 | [VoxNexus OpenASR](https://github.com/VoxNexusAI/VoxNexus-ASR-Demo/releases/tag/v0.1.0) | Try on-device speech recognition with this iOS demo from VoxNexus. | 0.1.0 | 16.0 |
@@ -138,6 +187,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Wear OS Bridge](https://github.com/codemastervy/galaxy-bridge/releases/tag/v1.2.0) | Connect a compatible Wear OS watch to your iPhone and manage notifications and watch faces. | 1.2.0 | 17.0 |
 | [XPENC](https://github.com/PATILYASHH/XPENC/releases/tag/v1.6.8) | Record income, expenses and transfers and keep track of budgets and money owed offline. | 1.6.8 | 15.0 |
 | [YABus](https://github.com/YetAnotherBusDeveloper/yetanotherbusapp/releases/tag/0.6.0) | Check Taiwan bus routes and arrival information in a Chinese-language interface. | 0.6.0 | 15.0 |
+| [ZLinker](https://github.com/opensymph/ZLinker/releases/tag/v2.6.0) | View your ZCode devices and continue conversations from a mobile remote. | 2.6.0 | 15.0 |
 | [ZRemote](https://github.com/pjpv/zremote/releases/tag/v1.7.0) | Work with your ZCode desktop session from a companion mobile interface. | 1.7.0 | 13.0 |
 
 ## Media
@@ -155,6 +205,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [BeatBoss](https://github.com/TheVolecitor/BeatBoss/releases/tag/2.1.0) | Browse albums and play music with a choice of player themes. | 2.1.0 | 15.0 |
 | [BiliSail](https://github.com/CKopoer/BiliSail/releases/tag/v1.3.5%2B0) | Browse Bilibili videos with an independent Chinese-language client. | 1.3.5 | 15.0 |
 | [BKmasterplayer](https://github.com/thieggs/bkmasterplayer/releases/tag/v1.8.11) | Create mixes and play music from your own Navidrome or other Subsonic-compatible server. | 1.8.11 | 14.0 |
+| [Bluebox](https://github.com/aloosely/bluebox/releases/tag/ipa-1.4.2) | Play personal files or connect to a Plex, Jellyfin or Emby library on iOS 18 or later. | 1.4.2 | 18.0 |
 | [Cassette](https://github.com/CassetteLab/cassette/releases/tag/v1.13.2) | Stream music from your Subsonic or OpenSubsonic server. | 1.13.2 | 18.0 |
 | [Chudder](https://github.com/JenteJan/Chudder/releases/tag/v0.18.0) | Watch your Jellyfin library and synchronize playback with friends in this Fladder fork. | 0.18.0 | 16.0 |
 | [Cinetry](https://github.com/gstory0404/Cinetry/releases/tag/1.0.3) | Search Jellyfin, Emby and other personal media libraries. Chinese-language project. | 1.0.3 | 15.0 |
@@ -163,6 +214,8 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Cupola](https://github.com/matthw-labs/cupola/releases/tag/v1.5.1-beta) | Manage personal media services including Plex and Jellyfin. Beta build. | 1.5.1 | 17.0 |
 | [EchoNest](https://github.com/lauranthao/EchoNest/releases/tag/v0.1.0-build103) | Listen to local music or connect to your music server or cloud storage. | 0.1.0 | 18.0 |
 | [Enji Music](https://github.com/MCDFsteve/Enji/releases/tag/v0.8.1) | Play local music with artwork and lyrics. | 0.8.1 | 16.0 |
+| [Everyfin](https://github.com/ungodlyhour/everyfin/releases/tag/v0.14.0) | Play music and videos from your own Jellyfin server. The publisher has yet to test on a physical iPhone. | 0.14.0 | 15.0 |
+| [EvictLib](https://github.com/vassilidev/EvictLib/releases/tag/v1.0) | Review large items and similar photos in your iCloud library. Back up originals before deleting. | 1.0 | 17.0 |
 | [Fladder](https://github.com/DonutWare/Fladder/releases/tag/v0.12.1) | Browse and play movies and shows from your Jellyfin server. | 0.12.1 | 15.0 |
 | [FocuBili](https://github.com/L1Xu4n/FocuBili/releases/tag/v1.9.1) | Follow educational videos on Bilibili in a study-focused interface. | 1.9.1 | 13.0 |
 | [Fotos](https://github.com/saurabhhbansal/fotos/releases/tag/v1.2) | Browse photos from your device and a Drime account. Verify backups before deleting originals. | 1.2 | 26.0 |
@@ -170,16 +223,19 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Grain](https://github.com/w3ltyyy/Grain/releases/tag/v0.24) | Organize films and watch media from your own sources on iPhone. You supply the content. | 0.24 | 18.0 |
 | [HIMI Sync Watch](https://github.com/JzeroM/himi-syncwatch/releases/tag/v1.7.52) | Watch your Emby or fnOS media library together in synchronized viewing sessions. | 1.7.52 | 15.5 |
 | [HomeRoll](https://github.com/silentprovider423/HomeRoll/releases/tag/v1.0.38) | Browse photos, memories and people in your Immich library. | 1.0.38 | 26.0 |
+| [HomeTune](https://github.com/silentprovider423/HomeTune/releases/tag/v1.4.0) | Play gapless albums from Navidrome and follow synchronized lyrics. | 1.4.0 | 26.0 |
 | [Honeydew](https://github.com/daijro/honeydew/releases/tag/v0.5.6) | Arrange music with a piano roll, mixer and effects rack. Sound library omitted. | 0.5.6 | 14.0 |
 | [Immich Cull](https://github.com/miklos-szel/immich-cull/releases/tag/v1.9.0) | Review photos on your Immich server. Can also delete iPhone photos. Back up your originals first. | 1.9.0 | 17.0 |
 | [Jellify](https://github.com/Jellify-Music/App/releases/tag/2.0.0) | Play your Jellyfin music and discover songs through personalized mixes. | 2.0.0 | 16.4 |
 | [Jellume](https://github.com/eater-altria/Jellume/releases/tag/direct-v1.33.0%2B166-g0f9badb66580) | Watch movies and shows from your Jellyfin or Emby server. | 1.33.0 | 15.0 |
+| [Kumone](https://github.com/missuo/kumone/releases/tag/v0.4.2) | A music player with playlists and playback handoff between iPhone and Mac. Check provider support first. | 0.4.2 | 16.0 |
 | [LabBand](https://github.com/Blueturboguy07/labband/releases/tag/v0.1.31) | Record vocals and instruments, build beats and mix tracks on your phone. | 0.1.31 | 16.0 |
 | [LatentJam](https://github.com/Nikita-sud/latentjam/releases/tag/v0.9.10) | Explore your local music library by sound with on-device analysis. | 0.9.10 | 15.1 |
 | [LensLink Camera](https://github.com/MyNamesEMurray/LensLink/releases/tag/v1.17.1) | Use your iPhone as a camera in OBS Studio over Wi-Fi or USB. | 1.17.1 | 15.0 |
 | [Meelo](https://github.com/Arthi-chaud/Meelo/releases/tag/v3.13.3) | Browse and play albums from your Meelo music server. | 3.13.3 | 16.4 |
 | [MicDrop](https://github.com/maskarauder/MicDrop/releases/tag/v0.1.8) | Use your iPhone as a microphone or speaker for a compatible computer over Wi-Fi. | 0.1.8 | 17.0 |
 | [Minidisc](https://github.com/Loriage/Minidisc/releases/tag/v26.11.2) | Browse your self-hosted music library with a lightweight native iOS player. | 26.11.2 | 26.1 |
+| [Mio Music](https://github.com/Mio888888/Mio-Music/releases/tag/v1.3.0) | Play local tracks and connect to personal music servers such as Jellyfin. | 1.3.0 | 15.0 |
 | [mLabeler](https://github.com/Megageorgio/mlabeler/releases/tag/v0.1.3) | Label phonemes, words, notes and pitch in singing voice recordings. | 0.1.3 | 15.0 |
 | [Moonfin](https://github.com/Moonfin-Client/Moonfin-Core/releases/tag/3.2.0) | Browse and play media from Plex, Jellyfin, Emby or Silo. | 3.2.0 | 18.0 |
 | [Mornye](https://github.com/mornyeapp/Mornye/releases/tag/v5.6.1) | Organize and play your music library across devices. | 5.6.1 | 15.0 |
@@ -190,6 +246,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Navis](https://github.com/Porthorion/Navis/releases/tag/v1.5.6) | Play your Subsonic library and switch between home and remote server addresses. | 1.5.6 | 16.0 |
 | [OFAD GOLEM](https://github.com/cookhenri-art/ofad-golem-groovebox/releases/tag/v1.8.1) | Sequence beats and arrange songs with synthesizers, drum machines and samples. Experimental iOS build. | 1.8.1 | 15.0 |
 | [OpenDeck DJ](https://github.com/audiodestrukt/freedj-3000/releases/tag/v1.0.3) | Use the iPhone companion for the OpenDeck DJ project. | 1.0.3 | 15.0 |
+| [Orvix](https://github.com/ish4ra/Orvix/releases/tag/v0.7.9) | Browse movies and shows across devices. Use your own licensed media sources and accounts. | 0.7.9 | 12.0 |
 | [osu!wave](https://github.com/tohrumeow/osu-wave/releases/tag/v3.0) | Play the music from your own osu! beatmaps and organize tracks into playlists. | 3.0.0 | 16.0 |
 | [Photos for Immich](https://github.com/Arrnav/photos-app/releases/tag/v0.8.8) | Browse a self-hosted Immich library alongside photos stored on your phone. | 0.8.8 | 18.0 |
 | [PhotosBackup](https://github.com/g8row/PhotosBackup/releases/tag/0.4.1) | Back up iPhone photos. Test a sample restore before relying on your backups. | 0.4.1 | 15.0 |
@@ -202,6 +259,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Resonus](https://github.com/juananzzz/resonus/releases/tag/v0.8.15) | Play local files or stream from Navidrome, Jellyfin or Ampache. Experimental iOS build. | 0.8.15 | 16.4 |
 | [Rhine Music Database](https://github.com/Rhine-Music-Database/Rhine-Music-Database/releases/tag/v2.3.25) | Explore local audio and Apple Music in a 3D library. | 2.3.25 | 18.0 |
 | [ScaleRemapper](https://github.com/xivilay/scale-remapper/releases/tag/v1.0.0) | Map the white keys of a MIDI keyboard to a chosen scale with an AUv3 effect. | 1.0.0 | 15.0 |
+| [Shaghal](https://github.com/UserJoo9/Shaghal/releases/tag/v1.0.2) | Browse and convert personal audio and video files from folders. | 1.0.2 | 15.0 |
 | [Shazarr](https://github.com/cstaelen/shazarr/releases/tag/v0.3.10) | Identify songs on the go and connect a supported music library manager. | 0.3.10 | 16.0 |
 | [SOLBE](https://github.com/shibten/SOLBE/releases/tag/v1.0.4) | Edit photos with simulated film color, grain and paper print effects. | 1.0.4 | 26.0 |
 | [Sonar](https://github.com/can4hou6joeng4/Sonar/releases/tag/v1.0.2) | Play local music, organize playlists and follow synchronized lyrics. | 1.0.2 | 17.0 |
@@ -212,6 +270,9 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Tigerest Theater](https://github.com/Tigerest/Tigerest-Theater/releases/tag/v3.5.1) | Play Emby or Jellyfin videos with mpv. Chinese-language project. | 3.5.1 | 26.0 |
 | [VisionMPV](https://github.com/sunweike/VisionMPV/releases/tag/v1.39.6) | Browse a poster wall and play videos from your media server or NAS. | 1.39.6 | 15.0 |
 | [Vleer](https://github.com/vleerapp/vleer/releases/tag/v0.4.2) | Browse local music files, play tracks and view lyrics. | 0.4.2 | 26.1 |
+| [VortX](https://github.com/VortXTV/VortX/releases/tag/v0.5.7) | Watch your personal media library with VortX. | 0.5.7 | 16.0 |
+| [Yapbuster](https://github.com/ASticker4Trying/Yapbuster/releases/tag/v2.7.2) | Find films and TV shows with audio descriptions and check which services carry them. | 2.7.2 | 17.0 |
+| [Zapp Next](https://github.com/YONN2222/zapp-next-ios/releases/tag/v2.0.1) | Watch German public broadcasters in one app. Programs are mainly in German and regional limits may apply. | 2.0.1 | 18.6 |
 | [Zyx](https://github.com/henrywizzrd/zyx/releases/tag/v1.5.0) | Play a personal music collection with live themes and a vinyl-style view. | 1.5.0 | 16.4 |
 
 ## Reading
@@ -222,6 +283,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Amgi](https://github.com/antigluten/amgi/releases/tag/v0.3.0) | Review Anki-compatible flashcards offline and sync with your server. | 0.3.0 | 18.0 |
 | [Anx Reader](https://github.com/Anxcye/anx-reader/releases/tag/v1.14.0) | Read EPUB and PDF books with highlights, notes and reading stats. | 1.14.0 | 15.2 |
 | [Audiobookshelf](https://github.com/advplyr/audiobookshelf-app/releases/tag/v0.14.3-beta) | Listen to audiobooks and podcasts from your Audiobookshelf server. iOS beta. | 0.14.3 | 14.0 |
+| [Bible Reading Challenge](https://github.com/Shir0o/bible-read/releases/tag/v1.56.1) | Plan daily Bible reading, check off chapters and track your progress alone or with a group. | 1.56.1 | 15.0 |
 | [BlindRSS](https://github.com/serrebidev/BlindRSS-iOS/releases/tag/v0.1.43) | Browse RSS feeds and listen to podcasts with a VoiceOver-first interface. | 0.1.43 | 17.0 |
 | [Breeze](https://github.com/breeze-project-org/Breeze/releases/tag/v3.1.5) | Customize your comic reading experience. Some sources require plugins. | 3.1.5 | 15.0 |
 | [Calibre Web Companion](https://github.com/doen1el/calibre-web-companion/releases/tag/v2.3.18) | Browse and manage your Calibre Web library. | 2.3.18 | 15.0 |
@@ -235,6 +297,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Jianshan](https://github.com/differance-dfhs/Jianshan-Offline/releases/tag/v1.6.8) | Read local ebooks offline with bookmarks and reading statistics. | 1.6.8 | 16.0 |
 | [KoreShelf](https://github.com/GabrieleTrovato01/KoreShelf/releases/tag/v4.0.0) | Browse EPUB and PDF books on a self-hosted KoreShelf server. | 4.0.0 | 14.0 |
 | [Lereader](https://github.com/desire668/Lereader/releases/tag/v1.2.8) | Import TXT and EPUB books and adjust fonts and themes. Saves reading progress locally. | 1.2.8 | 17.0 |
+| [Libra](https://github.com/drjohnasaad/Libra/releases/tag/v1.5) | Find and read free ebooks from public collections on your iPhone. | 1.5 | 18.0 |
 | [LightRead](https://github.com/yzfly/LightRead/releases/tag/ios-v3.2.13) | Read and annotate EPUB and PDF books offline. Installs as 轻阅. Back up your library first. | 3.2.13 | 15.0 |
 | [Lumina](https://github.com/MilkFeng/lumina/releases/tag/v0.2.5) | Read EPUB books. Alpha builds may require rebuilding your library. | 0.2.5 | 15.0 |
 | [Origo Reader](https://github.com/miloquinn/origo-reader/releases/tag/v3.3.4%2B261224109) | Read ebooks across devices in a Chinese-language reader. | 3.3.4 | 15.0 |
@@ -254,13 +317,16 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | --- | --- | --- | --- |
 | [A Better Taiko Hiroba](https://github.com/HicirTech/A-Better-Taiko-Hiroba/releases/tag/v0.10.1) | View arcade scores, ratings and progress with a Donder Hiroba account. | 0.10.1 | 17.5 |
 | [Aventuras](https://github.com/AventurasTeam/Aventuras/releases/tag/v0.7.14) | Write interactive stories with a local or hosted AI model. Provider fees may apply. | 0.7.14 | 26.0 |
+| [Bisca](https://github.com/matteocallegari26/BiscaGame/releases/tag/v1.4) | Bid on tricks in a pixel-art card game set in an Italian tavern. | 1.4 | 12.0 |
 | [Block Drop](https://github.com/brandonp2412/BlockDrop/releases/tag/v1.0.83) | Arrange falling blocks in a puzzle game with multiple visual themes. | 1.0.83 | 15.0 |
 | [Brarchive](https://github.com/wisebreeze/brarchive-flutter/releases/tag/v2.1.0) | Convert Minecraft Bedrock resource and behavior packs between ZIP, MCPACK and brarchive formats. | 2.1.0 | 13.0 |
+| [ControlTogether](https://github.com/Crypto90/ControlTogether/releases/tag/v1.4.7) | Share a multiplayer session with invited friends through remote controllers and voice chat. Requires iOS 16 or later. | 1.4.7 | 16.0 |
 | [CosmoU](https://github.com/Eryski/CosmoU/releases/tag/v0.15.1) | Organize your game library and launch titles in compatible emulators installed separately. | 0.15.1 | 15.0 |
 | [Delta](https://deltaemulator.com/) | Play your classic handheld and console games with saves and controller support. | 2.0.1 | 17.4 |
 | [Division 2 Build Tool](https://github.com/Division2BuildTool/division2buildtool.github.io/releases/tag/30.0.0) | Plan loadouts and compare equipment for The Division 2. | 30.0.0 | 14.2 |
 | [Dungeon Master Tool](https://github.com/elymsyr/dungeon-master-tool/releases/tag/stable-v20.0.1) | Build campaign worlds and manage tabletop role-playing sessions offline. | 20.0.1 | 15.0 |
 | [Empo](https://github.com/mateo-m/empo-app/releases/tag/v0.14.3) | Play your own compatible RPG Maker or PSDK projects. Game files are separate. | 0.14.3 | 17.0 |
+| [ExaTon](https://github.com/RimakiTaema/ExaTon/releases/tag/v1.7.2) | Start and stop your exaroton game servers and check their status from your phone. | 1.7.2 | 15.0 |
 | [Fallout 2 Community Edition](https://github.com/alexbatalov/fallout2-ce/releases/tag/v1.3.0) | Play Fallout 2 with a community engine. Requires your original game files. | 1.3.0 | 11.0 |
 | [Fallout Community Edition](https://github.com/alexbatalov/fallout1-ce/releases/tag/v1.1.0) | Play Fallout with your own game files. Release 1.1.0 shows 1.0.0 in the app. | 1.0.0 | 11.0 |
 | [fliwheel](https://github.com/xXJSONDeruloXx/fliwheel/releases/tag/v1.4.0) | Emulate iPod click-wheel games with your own compatible game files. | 1.4.0 | 15.0 |
@@ -268,14 +334,20 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [iDOS](https://github.com/litchie/dospad/releases/tag/2.1) | Run DOS games and programs with an on-screen keyboard. Archived iDOS 2 build. | 2.1 | 9.0 |
 | [iGreenLight](https://github.com/andreencar/iGreenLight/releases/tag/v0.8.0) | Stream Xbox games via Remote Play or cloud gaming. Requires a compatible account or console. | 0.8.0 | 18.0 |
 | [iPlay5](https://github.com/reefbarman/iPlay5/releases/tag/v0.14.6) | Stream games from your own PlayStation 5 to iPhone using Remote Play. | 0.14.6 | 17.0 |
+| [LunaONE](https://github.com/kazar-root/LunaONE/releases/tag/V2.1) | Independent Amazon Luna client for iOS 17 or later. Requires your own eligible Amazon account. | 2.1 | 17.0 |
 | [MAME4iOS](https://github.com/yoshisuga/MAME4iOS/releases/tag/2022.5) | Play compatible arcade titles with touch controls or a gamepad. Archived 2022 build with MAME 0.250. | 2022.5 | 13.4 |
 | [Masame](https://github.com/Slymaster/masame/releases/tag/v1.3.0) | Play Go offline, review games and study moves from SGF files. | 1.3.0 | 16.4 |
+| [Megamorphic Cube Solver](https://github.com/Zidan15/megamorphic-cube-solver/releases/tag/v1.7.6) | Scan a Mastermorphix puzzle with your camera and follow animated turns to solve it. | 1.7.6 | 13.0 |
 | [Nightjar](https://github.com/RamazanKara/nightjar/releases/tag/v8.3.0) | Stream PC games from a compatible host with this Moonlight client. | 8.3.0 | 16.0 |
 | [NS Vault](https://github.com/GuLu-Mi/NSVault/releases/tag/v0.6.0) | Track Switch game cartridges, purchase prices and wish lists. | 0.6.0 | 18.0 |
 | [OGPlay](https://github.com/poping520/OGPlay/releases/tag/0.7.0) | Run compatible older Android games from your own APK files. | 0.7.0 | 14.0 |
+| [OpenD2K](https://github.com/OpenD2K/opend2k/releases/tag/v0.0.8) | Strategy game engine that requires the original Dune 2000 files from a copy you own. | 0.0.8 | 17.0 |
+| [OpenStarbound Mobile](https://github.com/RohanBhattacharyya/oSBM/releases/tag/v1.1) | Run a mobile port of OpenStarbound with the game data from your own copy of Starbound. | 1.1 | 17.5 |
 | [osu!](https://github.com/ppy/osu/releases/tag/2026.1231.0-lazer) | Tap and slide along to beatmaps. Build 2026.1231.0-lazer shows version 1.0. | 1.0 | 15.0 |
+| [Pallanguzhi](https://github.com/pravinkumarravi/pallanguzhi/releases/tag/v1.2.1) | Play a traditional Tamil mancala game against the computer or a friend. | 1.2.1 | 15.0 |
 | [PepoMote](https://github.com/PepoTechYT/PepoMote/releases/tag/v1.13.3) | Use your phone as a motion controller for supported desktop emulators. | 1.13.3 | 15.0 |
 | [PiuLink](https://github.com/ATIpiu/PiuLink-Community/releases/tag/v0.8.6) | Stream games or control your desktop with a PiuLink host. Chinese-language project. | 0.8.6 | 15.0 |
+| [Playport](https://github.com/playportdev/playport/releases/tag/v0.5.0) | Run compatible Windows games you own on iPhone. Requires JIT and companion setup. | 0.5.0 | 26.0 |
 | [Pocket8](https://github.com/jevonlipsey/pico-ios/releases/tag/v2.1.0) | Play your PICO-8 cartridges with touch controls and save states. | 2.1.0 | 15.0 |
 | [PPSSPP](https://github.com/hrydgard/ppsspp/releases/tag/v2.0.2) | Play your PSP games with touch controls and save states. Release 2.0.2 shows 20000.2.0. | 20000.2.0 | 15.0 |
 | [Provenance](https://github.com/Provenance-Emu/Provenance/releases/tag/3.3.0) | Organize classic console and handheld games across systems. | 3.3.0 | 16.0 |
@@ -284,9 +356,13 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [rustudio](https://github.com/rustudio-org/rustudio/releases/tag/v0.11.5) | Edit and play your own Roblox projects in an independent editor. | 0.11.5 | 15.0 |
 | [SameBoy](https://github.com/LIJI32/SameBoy/releases/tag/v1.0.5) | Play Game Boy and Game Boy Color titles with display filters and rewind. | 1.0.5 | Unknown |
 | [ScummVM](https://www.scummvm.org/downloads/) | Play classic adventures with your game files. This build targets iOS 9 through 15.5. | 2026.4.0 | 9.0 |
+| [Super Joker](https://github.com/ck2004ck/super-joker/releases/tag/v1.0.11) | Play card games, mahjong and Chinese chess offline or with friends on the same network. | 1.0.11 | 14.0 |
+| [Tango](https://github.com/tangobattle/tango/releases/tag/v5.2.12) | Play compatible Mega Man Battle Network games online using your own files. Includes replay support. | 5.2.12 | 15.0 |
 | [Terraria Wiki Offline](https://github.com/BigBearKing/terraria-wiki-offline/releases/tag/v0.4.3) | Look up items and game mechanics in a Chinese-language offline guide. | 0.4.3 | 16.4 |
+| [Tidewater](https://github.com/nlwstein/tidewater/releases/tag/v0.12.1) | Early iOS engine for Warcraft II requiring your own game files. Publisher says it is outside the App Store. | 0.12.1 | 15.0 |
 | [VCMI](https://github.com/vcmi/vcmi/releases/tag/1.8.1) | Play Heroes of Might and Magic III with this open-source engine. Requires your own game data. | 1.8.1 | 12.0 |
 | [WiiMoteDSU](https://github.com/marcowindt/WiiMoteDSU/releases/tag/v0.9.1) | Use your phone as a motion controller with a compatible DSU or Cemuhook setup. | 0.9.1 | 13.0 |
+| [YDrive](https://github.com/yigit4451/YDrive-Emulator/releases/tag/ios-v1.0.5) | SEGA console emulator for iOS 26 or later. Bring your own games and any required BIOS files. | 1.0.5 | 26.0 |
 
 ## Social
 
@@ -303,9 +379,11 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Flectar Mail](https://github.com/flectar/mail/releases/tag/v0.1.0-beta.2) | Read and organize email. Review the early beta 2 release notes before adding an account. | 0.1.0 | 17.0 |
 | [FluxDO](https://github.com/Lingyan000/fluxdo/releases/tag/v0.2.33) | Read discussions and follow topics on Linux.do. | 0.2.33 | 15.0 |
 | [Forward Email](https://github.com/forwardemail/mail.forwardemail.net/releases/tag/v1.2.7) | Read and send mail using an existing Forward Email account. | 1.2.7 | 16.0 |
+| [gramX](https://github.com/daveragos/gramx/releases/tag/v1.1.0) | Read the Telegram channels you follow in a single timeline. Requires an account. | 1.1.0 | 15.0 |
 | [Helio](https://github.com/sozercan/helio/releases/tag/v0.3.0) | Independent Reddit client with keyword filters, translation and thread navigation. No iCloud sync in this build. | 0.3.0 | 26.0 |
 | [Hobo](https://github.com/ashshay/hobo/releases/tag/v2.1.5) | Read Weibo in an independent Flutter client with a translucent interface. | 2.1.5 | 15.0 |
 | [IIT Madras Student Activities](https://github.com/Student-Activities-IITM-BS/student-activities-app/releases/tag/v1.0.0) | Follow student events and activities in the IIT Madras BS community. | 1.0.0 | 13.0 |
+| [Kohera](https://github.com/Quantumheart/Kohera/releases/tag/v1.23.2) | Follow rooms and threaded conversations in a pixel-art client for your Matrix account. | 1.23.2 | 15.0 |
 | [LINUX DO](https://github.com/ruezo/LINUX-DO/releases/tag/v1.0.8) | Follow Linux DO forum discussions. Chinese-language beta. | 1.0.8 | 12.0 |
 | [Luker](https://github.com/funnycups/Luker/releases/tag/v2.10.0) | Organize AI conversations and customize model settings. | 2.10.0 | 16.0 |
 | [Mercury](https://github.com/Rhizomatica/mercury/releases/tag/v1.9.29) | Exchange messages and files over HF radio with suitable equipment and authorization. | 1.9.29 | 17.0 |
@@ -328,6 +406,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [TiebaFrosted](https://github.com/ashshay/TiebaFrosted/releases/tag/v2.1.1) | Browse Baidu Tieba forum threads with a Chinese-language client. | 2.1.1 | 15.0 |
 | [TiebaPure](https://github.com/infinityf4p/TiebaPure-iOS/releases/tag/v1.5.1) | Browse Baidu Tieba threads and save posts in a Chinese-language client. | 1.5.1 | 16.4 |
 | [Voyager](https://github.com/aeharding/voyager/releases/tag/2.49.1) | Browse Lemmy and PieFed with multiple accounts and custom gestures. Watch and sharing extensions are untested. | 2.49.1 | 15.0 |
+| [VRCM](https://github.com/vrcm-team/VRCM/releases/tag/1.1.7) | Unofficial VRChat companion with friend filters and account switching. Sign-in required. Check crash reporting before use. | 1.1.7 | 15.3 |
 | [Winston](https://github.com/lo-cafe/winston/releases/tag/v1.1.5) | Read Reddit with a native client. This older build requires Reddit API access. | 1.1.5 | 17.0 |
 | [Xiaoyu](https://github.com/hsuehly/xiaoyu/releases/tag/v0.1.0-build.8) | Talk to a digital avatar by voice and video. Chinese-language app using third-party services. | 0.1.0 | 15.0 |
 | [Zen](https://github.com/robertostrowskijagoda/Zen/releases/tag/v1.18.1) | Chat with friends, share posts and make group calls over a peer-to-peer network. | 1.18.1 | 15.0 |
