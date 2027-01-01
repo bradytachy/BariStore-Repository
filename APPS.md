@@ -1,10 +1,10 @@
-# All 383 apps in BR4DY App Picks 1.6.3
+# All 384 apps in BR4DY App Picks 1.6.4
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (180)](#tools) · [Media (81)](#media) · [Reading (31)](#reading) · [Games (48)](#games) · [Social (43)](#social)
+[Tools (181)](#tools) · [Media (81)](#media) · [Reading (31)](#reading) · [Games (48)](#games) · [Social (43)](#social)
 
 ## Tools
 
@@ -71,6 +71,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [IPA Watch](https://github.com/ahalotaibi/IPA-Watch/releases/tag/v1.4) | Follow stable GitHub app releases and track availability of iPhone builds. | 1.4 | 16.0 |
 | [iPhone Webcam](https://github.com/liamniou/iphone-webcam/releases/tag/v1.3.0) | Stream your iPhone camera over Wi-Fi to a companion app on Windows 11. | 1.3.0 | 16.0 |
 | [iSH](https://github.com/ish-app/ish/releases/tag/builds%2F494) | Explore a Linux shell and practice terminal commands. Archived build 494. | 1.3.2 | 11.0 |
+| [iTorrent](https://github.com/XITRIX/iTorrent/releases/tag/v2.3.0-1) | Manage authorized torrents and open downloads in Files. XITRIX supports sideloading only through AltStore or SideStore. | 2.3.0 | 16.0 |
 | [JAgentDesk](https://github.com/knoobdev/jagentdesk/releases/tag/v0.16.1) | Check on coding assistants running on your own computer through a self-hosted dashboard. | 0.16.1 | 16.4 |
 | [Kelivo](https://github.com/Chevey339/kelivo/releases/tag/v1.3.11) | Chat with multiple AI providers. Bring your own account and check usage fees. | 1.3.11 | 15.0 |
 | [Ketch](https://github.com/linroid/Ketch/releases/tag/v0.10.5) | Organize and manage downloads across devices. | 0.10.5 | 15.0 |
