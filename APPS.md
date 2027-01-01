@@ -1,10 +1,10 @@
-# All 390 apps in BR4DY App Picks 1.6.10
+# All 391 apps in BR4DY App Picks 1.6.11
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (185)](#tools) · [Media (81)](#media) · [Reading (33)](#reading) · [Games (48)](#games) · [Social (43)](#social)
+[Tools (185)](#tools) · [Media (82)](#media) · [Reading (33)](#reading) · [Games (48)](#games) · [Social (43)](#social)
 
 ## Tools
 
@@ -255,6 +255,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [OpenDeck DJ](https://github.com/audiodestrukt/freedj-3000/releases/tag/v1.0.3) | Use the iPhone companion for the OpenDeck DJ project. | 1.0.3 | 15.0 |
 | [Orvix](https://github.com/ish4ra/Orvix/releases/tag/v0.7.9) | Browse movies and shows across devices. Use your own licensed media sources and accounts. | 0.7.9 | 12.0 |
 | [osu!wave](https://github.com/tohrumeow/osu-wave/releases/tag/v3.0) | Play the music from your own osu! beatmaps and organize tracks into playlists. | 3.0.0 | 16.0 |
+| [Phoebe](https://github.com/j-roskopf/Phoebe/releases/tag/release/2026.1228.2047) | Play local music or stream from Plex, Jellyfin and compatible servers. Use trusted servers and networks. | 2026.1228.2047 | 26.0 |
 | [Photos for Immich](https://github.com/Arrnav/photos-app/releases/tag/v0.8.8) | Browse a self-hosted Immich library alongside photos stored on your phone. | 0.8.8 | 18.0 |
 | [PhotosBackup](https://github.com/g8row/PhotosBackup/releases/tag/0.4.1) | Back up iPhone photos. Test a sample restore before relying on your backups. | 0.4.1 | 15.0 |
 | [Pinna](https://github.com/ZASAonSK/Pinna/releases/tag/v1.12.2.1) | Adjust listening modes and check battery levels on supported Galaxy Buds. | 1.12.2.1 | 16.0 |
