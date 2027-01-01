@@ -2,7 +2,7 @@
 
 I started this because I kept looking for a good BariStore repo and coming up empty. I wanted one place where I could find a useful app, see what it does, and get back to the people who made it. If that sounds familiar, welcome!
 
-**385 iPhone apps in one module** · [Browse with icons](https://modules.bradytachy.com/apps/) · [Full app list](APPS.md) · [Releases](https://github.com/bradytachy/BariStore-Repository/releases/latest)
+**386 iPhone apps in one module** · [Browse with icons](https://modules.bradytachy.com/apps/) · [Full app list](APPS.md) · [Releases](https://github.com/bradytachy/BariStore-Repository/releases/latest)
 
 **Community review archive** · [App Picks 1.2.0 source, MIT license and rebuild steps](app-picks/1.2.0/README.md) · [1.2.0 module](https://modules.bradytachy.com/releases/1.2.0/BR4DY-App-Picks.bsm)
 
@@ -19,11 +19,13 @@ https://modules.bradytachy.com/catalog.json
 3. Choose **BR4DY App Picks**. Review the publisher and permissions, then install and enable the module.
 4. Open **Featured** or **Sources → BR4DY App Picks**. Pick the apps you want. Adding the module leaves app installation up to you.
 
-**Already subscribed?** App Picks 1.6.5 requires BariStore 1.6.8 or later. Go to **Options → Modules → BR4DY App Picks → Update** and review **1.6.5**. Keep your existing subscription, including one saved as `br4dy-modules.pages.dev`. If you're missing apps, update BariStore and scroll down to load the next batch.
+**Already subscribed?** App Picks 1.6.6 requires BariStore 1.6.8 or later. Go to **Options → Modules → BR4DY App Picks → Update** and review **1.6.6**. Keep your existing subscription, including one saved as `br4dy-modules.pages.dev`. If you're missing apps, update BariStore and scroll down to load the next batch.
 
 ## What’s inside
 
-**New in 1.6.5** · [Peerdeck 1.1.1](https://github.com/xheiop/Peerdeck/releases/tag/v1.1.1) lets you check transfers and manage queues on your own qBittorrent, Transmission or Flood server from iOS 17 or later. Use an HTTPS server address. The Share extension needs matching App Groups and Keychain access when signing. [See the listing](https://modules.bradytachy.com/apps/?new=1).
+**New in 1.6.6** · [T-Box 2.3.2](https://github.com/maniac75/t-box-for-torbox/releases/tag/v2.3.2) is an independent client for managing your files on TorBox. It requires a TorBox account and iOS 17.4 or later. The developer advises against LiveContainer because app extensions won’t load. Safari access is optional. [Review permissions](https://github.com/maniac75/t-box-for-torbox/blob/v2.3.2/PRIVACY.md). [See the listing](https://modules.bradytachy.com/apps/?new=1).
+
+[Peerdeck 1.1.1](https://github.com/xheiop/Peerdeck/releases/tag/v1.1.1) lets you check transfers and manage queues on your own qBittorrent, Transmission or Flood server from iOS 17 or later. Use an HTTPS server address. The Share extension needs matching App Groups and Keychain access when signing.
 
 [iTorrent 2.3.0](https://github.com/XITRIX/iTorrent/releases/tag/v2.3.0-1) manages authorized torrents on iOS 16 and later. Open downloads in Files or play videos in the app. XITRIX supports sideloading only through AltStore and SideStore. Widgets depend on signing. [The developer](https://github.com/XITRIX/iTorrent/tree/v2.3.0-1) discloses Firebase Analytics and Crashlytics.
 
@@ -33,7 +35,7 @@ https://modules.bradytachy.com/catalog.json
 
 [AnnoyingNoise by BR4DY](https://github.com/bradytachy/AnnoyingNoise/releases/tag/v1.0.0) is still available for iOS 17 or later. Swipe to tune a frequency or recall a named preset. Start with the volume low.
 
-Looking for **Sonic**? Open [Sonic by VonBruno](https://apps.apple.com/us/app/sonic-water-eject/id986999895) for tones and Water Eject. This separate App Store link is also in App Picks under **News**. It opens the current store release and is outside the 385 IPA listings.
+Looking for **Sonic**? Open [Sonic by VonBruno](https://apps.apple.com/us/app/sonic-water-eject/id986999895) for tones and Water Eject. This separate App Store link is also in App Picks under **News**. It opens the current store release and is outside the 386 IPA listings.
 
 I used [AppDB](https://appdb.to/) to find leads and ranked eligible third-party projects by GitHub stars, recent iPhone releases and confirmed AppDB matches. Those signals don’t measure installs. I checked English support in app resources, source or developer documentation. Some screens or content may use other languages. Downloads come from the developers.
 
@@ -41,7 +43,7 @@ New to the collection in 1.4.0 are **Helio** for Reddit, **NEFORUM** for cross-p
 
 | Category | Apps | A few to try |
 | --- | ---: | --- |
-| [Tools](APPS.md#tools) | 182 | TwinDesk, iSH, ServerBox, UTM SE |
+| [Tools](APPS.md#tools) | 183 | TwinDesk, iSH, ServerBox, UTM SE |
 | [Media](APPS.md#media) | 81 | Mornye, RawLab, Jellify, Streamyfin |
 | [Reading](APPS.md#reading) | 31 | Saber, Anx Reader, Git Writer, LightRead |
 | [Games](APPS.md#games) | 48 | Delta, PPSSPP, osu!, ScummVM |
@@ -68,6 +70,8 @@ A signature identifies the module publisher. It doesn’t certify an app’s saf
 For suggestions, send the app name and its official release link. Please keep personal details and device identifiers out of public issues.
 
 The original [MoviePilot icon](https://github.com/jxxghp/MoviePilot-App/blob/v2.2.3/apple/MoviePilot/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png) comes from [jxxghp’s MoviePilot App](https://github.com/jxxghp/MoviePilot-App/tree/v2.2.3) under [GPL v3](https://github.com/jxxghp/MoviePilot-App/blob/v2.2.3/LICENSE).
+
+The [T-Box icon](https://modules.bradytachy.com/apps/#tbox-artwork) comes from the original iPhone build. Copyright © 2026 maniac75 and contributors. See the [MIT license](https://github.com/maniac75/t-box-for-torbox/blob/v2.3.2/LICENSE).
 
 The [Peerdeck icon](https://github.com/xheiop/Peerdeck/blob/v1.1.1/assets/icon.png) comes from [xheiop’s Peerdeck 1.1.1](https://github.com/xheiop/Peerdeck/tree/v1.1.1) under [GPL v3](https://github.com/xheiop/Peerdeck/blob/v1.1.1/LICENSE).
 

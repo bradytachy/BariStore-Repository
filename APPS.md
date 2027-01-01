@@ -1,10 +1,10 @@
-# All 385 apps in BR4DY App Picks 1.6.5
+# All 386 apps in BR4DY App Picks 1.6.6
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (182)](#tools) · [Media (81)](#media) · [Reading (31)](#reading) · [Games (48)](#games) · [Social (43)](#social)
+[Tools (183)](#tools) · [Media (81)](#media) · [Reading (31)](#reading) · [Games (48)](#games) · [Social (43)](#social)
 
 ## Tools
 
@@ -164,6 +164,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Swipterm](https://github.com/swipt-automation/Swipterm/releases/tag/v0.2.5) | Use a Ghostty-based terminal with a container environment. | 0.2.5 | 15.0 |
 | [Switchboard](https://github.com/garfiec/Librechat-Mobile/releases/tag/v2026.12.0) | Chat through your LibreChat server. Provider fees may apply. | 2026.12.0 | 16.0 |
 | [Symptile](https://github.com/Loriage/Symptile/releases/tag/v1.0.0) | Log symptoms and review your personal history. This app does not provide medical advice. | 1.0.0 | 26.0 |
+| [T-Box](https://github.com/maniac75/t-box-for-torbox/releases/tag/v2.3.2) | Manage your own files with this independent TorBox client. Requires a TorBox account. The developer advises against LiveContainer. | 2.3.2 | 17.4 |
 | [Table Habit](https://github.com/FriesI23/mhabit/releases/tag/v1.27.30%2B219) | Track habits with scores, charts and optional WebDAV sync. | 1.27.30 | 15.0 |
 | [TailMesh](https://github.com/zxfccmm4/TailMesh/releases/tag/v0.7.0) | Headscale management dashboard for monitoring nodes and routes on iOS 26 or later. | 0.7.0 | 26.0 |
 | [Talaria](https://github.com/majorminorlabs/tools-talaria/releases/tag/v0.2.1) | Follow and manage Hermes tasks on your Mac from an iPhone. Requires the companion bridge. | 0.2.1 | 18.0 |
