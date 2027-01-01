@@ -1,10 +1,10 @@
-# All 424 apps in BR4DY App Picks 1.6.19
+# All 425 apps in BR4DY App Picks 1.6.20
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (188)](#tools) · [Media (83)](#media) · [Reading (33)](#reading) · [Games (76)](#games) · [Social (44)](#social)
+[Tools (188)](#tools) · [Media (83)](#media) · [Reading (33)](#reading) · [Games (77)](#games) · [Social (44)](#social)
 
 ## Tools
 
@@ -400,6 +400,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Terraria Wiki Offline](https://github.com/BigBearKing/terraria-wiki-offline/releases/tag/v0.4.3) | Look up items and game mechanics in a Chinese-language offline guide. | 0.4.3 | 16.4 |
 | [The Glory of Rome](https://github.com/dannyheskett/openbounty/releases/tag/release-48) | Lead an army through a turn-based campaign set in ancient Rome. The iPhone edition includes its own game pack and uses the OpenBounty engine. | 1.0.48 | 15.0 |
 | [Tidewater](https://github.com/nlwstein/tidewater/releases/tag/v0.12.1) | Early iOS engine for Warcraft II requiring your own game files. Publisher says it is outside the App Store. | 0.12.1 | 15.0 |
+| [Tomomix](https://github.com/Salvichito/tomomix/releases/tag/v1.5-build12) | Emulate virtual pets with your own legally obtained firmware. Local pairing and saving screenshots are optional. The widget needs a shared App Group. | 1.5 | 18.0 |
 | [VCMI](https://github.com/vcmi/vcmi/releases/tag/1.8.1) | Play Heroes of Might and Magic III with this open-source engine. Requires your own game data. | 1.8.1 | 12.0 |
 | [WhoTook](https://github.com/warreth/WhoTook/releases/tag/v1.16.0) | Guess who took each photo on local Wi-Fi. Review your photos before sharing them with players. Camera access supports room codes and selfies. | 1.16.0 | 15.0 |
 | [WiiMoteDSU](https://github.com/marcowindt/WiiMoteDSU/releases/tag/v0.9.1) | Use your phone as a motion controller with a compatible DSU or Cemuhook setup. | 0.9.1 | 13.0 |
