@@ -1,10 +1,10 @@
-# All 388 apps in BR4DY App Picks 1.6.8
+# All 389 apps in BR4DY App Picks 1.6.9
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (184)](#tools) · [Media (81)](#media) · [Reading (32)](#reading) · [Games (48)](#games) · [Social (43)](#social)
+[Tools (184)](#tools) · [Media (81)](#media) · [Reading (33)](#reading) · [Games (48)](#games) · [Social (43)](#social)
 
 ## Tools
 
@@ -314,6 +314,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Readlet](https://github.com/mapix/readlet/releases/tag/v1.0.0) | Read PDFs, EPUBs and web articles in a bilingual reader. | 1.0.0 | 17.0 |
 | [RustEpubReader](https://github.com/zhongbai2333/RustEpubReader/releases/tag/v2.1.1) | Open and read EPUB books locally. | 2.1.1 | 17.0 |
 | [Saber](https://github.com/saber-notes/saber/releases/tag/v1.38.0) | Handwrite notes, annotate PDFs and invert pages for dark mode. | 1.38.0 | 15.0 |
+| [Sumizuri](https://github.com/Sumizuri/sumizuri/releases/tag/0.6.0) | Read your own manga, comics and novels, or watch video. No content is included. | 0.6.0 | 15.0 |
 | [YAABSA](https://github.com/Vito0912/yaabsa/releases/tag/v1.20.0) | Connect to your Audiobookshelf library with an independent player. | 1.20.0 | 15.6 |
 | [Yomiru](https://github.com/hesitation-snow/Yomiru/releases/tag/1.7.0) | Read LightNovel books with adjustable typography. Chinese-language client, account required. | 1.7.0 | 15.0 |
 | [Yuyue](https://github.com/inokoru/yuyue/releases/tag/v0.3.2) | Read EPUB, PDF or text offline or use Calibre or Kavita. Chinese-language project. | 0.3.2 | 17.0 |
