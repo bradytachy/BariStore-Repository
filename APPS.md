@@ -1,10 +1,10 @@
-# All 384 apps in BR4DY App Picks 1.6.4
+# All 385 apps in BR4DY App Picks 1.6.5
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (181)](#tools) · [Media (81)](#media) · [Reading (31)](#reading) · [Games (48)](#games) · [Social (43)](#social)
+[Tools (182)](#tools) · [Media (81)](#media) · [Reading (31)](#reading) · [Games (48)](#games) · [Social (43)](#social)
 
 ## Tools
 
@@ -123,6 +123,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Pandy](https://github.com/gccammelli/pandy/releases/tag/v1.6.0) | Follow prints and check a compatible Bambu printer on your local network. This is an unofficial companion. | 1.6.0 | 14.1 |
 | [ParcelHelper](https://github.com/O96u/ParcelHelper/releases/tag/v1.3.10) | Track shipments and pickup reminders for supported Chinese delivery services. | 1.3.10 | 17.0 |
 | [PeakLLM](https://github.com/jbjfnb666/PeakLLM/releases/tag/v1.1.0) | Run local AI models on supported iPhones. Check hardware and model storage requirements. | 1.1.0 | 27.0 |
+| [Peerdeck](https://github.com/xheiop/Peerdeck/releases/tag/v1.1.1) | Manage your qBittorrent, Transmission or Flood server from iPhone. Use HTTPS. Sharing depends on signing. | 1.1.1 | 17.0 |
 | [PepoConnect](https://github.com/PepoTechYT/PepoConnect/releases/tag/v0.4.4) | Move photos, files and clipboard text between your phone and computers over local Wi-Fi. | 0.4.4 | 15.0 |
 | [Phasor](https://github.com/emo-xiaoyu/Phasor/releases/tag/v5.1.0) | Follow conversations and manage agent tasks from your Phasor desktop. | 5.1.0 | 17.0 |
 | [Pi Remote](https://github.com/Xpropel/Pi-Remote/releases/tag/v2.5.4) | Follow sessions running on your Pi coding agent. | 2.5.4 | 15.0 |
