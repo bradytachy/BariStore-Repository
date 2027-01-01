@@ -2,7 +2,7 @@
 
 I started this because I kept looking for a good BariStore repo and coming up empty. I wanted one place where I could find a useful app, see what it does, and get back to the people who made it. If that sounds familiar, welcome!
 
-**380 iPhone apps in one module** · [Browse with icons](https://modules.bradytachy.com/apps/) · [Full app list](APPS.md) · [Releases](https://github.com/bradytachy/BariStore-Repository/releases/latest)
+**381 iPhone apps in one module** · [Browse with icons](https://modules.bradytachy.com/apps/) · [Full app list](APPS.md) · [Releases](https://github.com/bradytachy/BariStore-Repository/releases/latest)
 
 **Community review archive** · [App Picks 1.2.0 source, MIT license and rebuild steps](app-picks/1.2.0/README.md) · [1.2.0 module](https://modules.bradytachy.com/releases/1.2.0/BR4DY-App-Picks.bsm)
 
@@ -19,21 +19,21 @@ https://modules.bradytachy.com/catalog.json
 3. Choose **BR4DY App Picks**. Review the publisher and permissions, then install and enable the module.
 4. Open **Featured** or **Sources → BR4DY App Picks**. Pick the apps you want. Adding the module leaves app installation up to you.
 
-**Already subscribed?** App Picks 1.6.0 requires BariStore 1.6.8 or later. Go to **Options → Modules → BR4DY App Picks → Update** and review **1.6.0**. Keep your existing subscription, including one saved as `br4dy-modules.pages.dev`. If you're missing apps, update BariStore and scroll down to load the next batch.
+**Already subscribed?** App Picks 1.6.1 requires BariStore 1.6.8 or later. Go to **Options → Modules → BR4DY App Picks → Update** and review **1.6.1**. Keep your existing subscription, including one saved as `br4dy-modules.pages.dev`. If you're missing apps, update BariStore and scroll down to load the next batch.
 
 ## What’s inside
 
-App Picks 1.6.0 adds [79 apps](https://modules.bradytachy.com/apps/?new=1). Try **Kumone** for music, **Bluebox** for your Plex or Jellyfin library, **AnkiBase** for flashcards, or **Rill** for offline AI. Check device and setup requirements on each developer's release page.
+**New in 1.6.1** · I made [AnnoyingNoise by BR4DY](https://github.com/bradytachy/AnnoyingNoise) so I could swipe to tune a frequency and bring back my favorite tones without an ad in the way. It runs offline on iOS 17 or later, with named presets, a stop timer and fine tuning in 0.1 Hz steps. Start with your device volume low. [Get the unsigned iPhone release](https://github.com/bradytachy/AnnoyingNoise/releases/tag/v1.0.0) or [see it in the directory](https://modules.bradytachy.com/apps/?new=1).
 
-Looking for **Sonic**? Open [Sonic by VonBruno](https://apps.apple.com/us/app/sonic-water-eject/id986999895) for tones and Water Eject. This separate App Store link is also in App Picks under **News**. It opens the current store release and is outside the 380 IPA listings.
+Looking for **Sonic**? Open [Sonic by VonBruno](https://apps.apple.com/us/app/sonic-water-eject/id986999895) for tones and Water Eject. This separate App Store link is also in App Picks under **News**. It opens the current store release and is outside the 381 IPA listings.
 
-I used [AppDB](https://appdb.to/) to find leads and ranked eligible projects by GitHub stars, recent iPhone releases and confirmed AppDB matches. Those signals don’t measure installs. I checked English support in app resources, source or developer documentation. Some screens or content may use other languages. Downloads come from the developers.
+I used [AppDB](https://appdb.to/) to find leads and ranked eligible third-party projects by GitHub stars, recent iPhone releases and confirmed AppDB matches. Those signals don’t measure installs. I checked English support in app resources, source or developer documentation. Some screens or content may use other languages. Downloads come from the developers.
 
 New to the collection in 1.4.0 are **Helio** for Reddit, **NEFORUM** for cross-posting, **AUTEVICO Mediaverse Feeds** for social feeds and RSS, and **Voyager** for Lemmy and PieFed. These are independent apps. Helio and Mediaverse Feeds require iOS 26. NEFORUM and Voyager list iOS 15 as their minimum. Device signing and extension support can vary.
 
 | Category | Apps | A few to try |
 | --- | ---: | --- |
-| [Tools](APPS.md#tools) | 179 | TwinDesk, iSH, ServerBox, UTM SE |
+| [Tools](APPS.md#tools) | 180 | TwinDesk, iSH, ServerBox, UTM SE |
 | [Media](APPS.md#media) | 80 | Mornye, RawLab, Jellify, Streamyfin |
 | [Reading](APPS.md#reading) | 31 | Saber, Anx Reader, Git Writer, LightRead |
 | [Games](APPS.md#games) | 48 | Delta, PPSSPP, osu!, ScummVM |
@@ -51,7 +51,7 @@ The subscription URL and signed `.bsm` modules use [BariStore’s module format]
 
 ## A quick disclaimer
 
-This is an independent collection of existing apps. I maintain the list and the BariStore modules. The apps, icons and names belong to their respective creators. I’m unaffiliated with BariStore and the app developers. All app downloads come from the original publishers.
+This is an independent collection of existing apps, plus AnnoyingNoise from BR4DY. I maintain the list and the modules. Each app, icon and name belongs to its creator. I am independent of BariStore and the other developers. App downloads come from their publishers.
 
 A signature identifies the module publisher. It doesn’t certify an app’s safety or guarantee it works on your device. Review the developer’s notes before installing. Some apps need an account, your own server or game files you own.
 

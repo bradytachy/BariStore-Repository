@@ -1,10 +1,10 @@
-# All 380 apps in BR4DY App Picks 1.6.0
+# All 381 apps in BR4DY App Picks 1.6.1
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (179)](#tools) · [Media (80)](#media) · [Reading (31)](#reading) · [Games (48)](#games) · [Social (42)](#social)
+[Tools (180)](#tools) · [Media (80)](#media) · [Reading (31)](#reading) · [Games (48)](#games) · [Social (42)](#social)
 
 ## Tools
 
@@ -17,6 +17,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Airhand](https://github.com/sqlpxc/airhand/releases/tag/v0.6.0) | View and control your computer through a low-latency remote desktop. | 0.6.0 | 17.0 |
 | [AmiSync](https://github.com/nuweshhh/amisync/releases/tag/v1.1.0) | Check class schedules, attendance and results with an Amity University Amizone account. | 1.1.0 | 15.0 |
 | [AnkiBase](https://github.com/Macro002/AnkiBase/releases/tag/v1.5.0) | Review imported study sets with flashcards and practice tests, including offline sessions. | 1.5.0 | 17.0 |
+| [AnnoyingNoise by BR4DY](https://github.com/bradytachy/AnnoyingNoise/releases/tag/v1.0.0) | Swipe to adjust a tone from 20 to 18,000 Hz, enter an exact frequency or save presets. No ads. Start at low volume. | 1.0.0 | 17.0 |
 | [Appwright](https://github.com/blackpaw-studio/appwright/releases/tag/v1.0%2B59) | Build SwiftUI projects on iPhone with an optional AI assistant. Check signing requirements. | 1.0 | 17.0 |
 | [APRSLocus](https://github.com/dariondong/APRSLocus/releases/tag/v2.3.11) | Map amateur radio stations and read messages using a configured APRS server. | 2.3.11 | 15.0 |
 | [Axolotl](https://github.com/nearbycoder/axolotl/releases/tag/v1.3.0) | Write and organize Markdown notes across your Apple devices. | 1.3.0 | 17.0 |
