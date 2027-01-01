@@ -1,10 +1,10 @@
-# All 387 apps in BR4DY App Picks 1.6.7
+# All 388 apps in BR4DY App Picks 1.6.8
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (183)](#tools) · [Media (81)](#media) · [Reading (32)](#reading) · [Games (48)](#games) · [Social (43)](#social)
+[Tools (184)](#tools) · [Media (81)](#media) · [Reading (32)](#reading) · [Games (48)](#games) · [Social (43)](#social)
 
 ## Tools
 
@@ -32,6 +32,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad/releases/tag/v2.1.2) | Follow OpenCode conversations and manage coding projects. | 2.1.2 | 16.0 |
 | [Crate](https://github.com/oneamendez/crate-ios/releases/tag/v0.2.1) | Manage a Linux environment on iPhone. Check device and signing compatibility first. | 0.2.1 | 18.0 |
 | [CrisperWeaver](https://github.com/CrispStrobe/CrisperWeaver/releases/tag/v1.1.0) | Transcribe speech into notes locally using an on-device speech model. | 1.1.0 | 15.0 |
+| [Custom RR](https://github.com/monsiu/Custom-RR/releases/tag/v1.6.0) | Browse Android device models, custom ROMs and recoveries from an iPhone. For research on compatible Android devices. | 1.6.0 | 15.0 |
 | [Daak](https://github.com/darshitpp/daak/releases/tag/v0.1.7) | Move photos, files and text between a phone and a computer. | 0.1.7 | 16.0 |
 | [Dabble](https://github.com/nearbycoder/dabble/releases/tag/v1.2.0) | Organize tasks and sync devices directly without a central server. | 1.2.0 | 18.0 |
 | [Davish](https://github.com/2hjaito/davish/releases/tag/v1.21.0) | Connect to your servers in a desktop-style SSH workspace. | 1.21.0 | 16.0 |
