@@ -1,10 +1,10 @@
-# All 397 apps in BR4DY App Picks 1.6.16
+# All 420 apps in BR4DY App Picks 1.6.17
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (188)](#tools) · [Media (83)](#media) · [Reading (33)](#reading) · [Games (49)](#games) · [Social (44)](#social)
+[Tools (188)](#tools) · [Media (83)](#media) · [Reading (33)](#reading) · [Games (72)](#games) · [Social (44)](#social)
 
 ## Tools
 
@@ -331,14 +331,20 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | --- | --- | --- | --- |
 | [A Better Taiko Hiroba](https://github.com/HicirTech/A-Better-Taiko-Hiroba/releases/tag/v0.10.1) | View arcade scores, ratings and progress with a Donder Hiroba account. | 0.10.1 | 17.5 |
 | [Aventuras](https://github.com/AventurasTeam/Aventuras/releases/tag/v0.7.14) | Write interactive stories with a local or hosted AI model. Provider fees may apply. | 0.7.14 | 26.0 |
+| [Big Tangle](https://github.com/nearbycoder/big-tangle/releases/tag/v1.1.0) | Untangle a giant ball of twine with a little moth. Requires Metal. | 1.1.0 | 16.0 |
 | [Bisca](https://github.com/matteocallegari26/BiscaGame/releases/tag/v1.4) | Bid on tricks in a pixel-art card game set in an Italian tavern. | 1.4 | 12.0 |
 | [Block Drop](https://github.com/brandonp2412/BlockDrop/releases/tag/v1.0.83) | Arrange falling blocks in a puzzle game with multiple visual themes. | 1.0.83 | 15.0 |
 | [Brarchive](https://github.com/wisebreeze/brarchive-flutter/releases/tag/v2.1.0) | Convert Minecraft Bedrock resource and behavior packs between ZIP, MCPACK and brarchive formats. | 2.1.0 | 13.0 |
+| [CivHaven](https://github.com/bward-dev1/CivHaven/releases/tag/v1.0.0) | Build cities, research technology and explore a new hex map in a turn-based strategy game. | 1.0.0 | 16.0 |
 | [ControlTogether](https://github.com/Crypto90/ControlTogether/releases/tag/v1.4.7) | Share a multiplayer session with invited friends through remote controllers and voice chat. Requires iOS 16 or later. | 1.4.7 | 16.0 |
+| [Cordite](https://github.com/Bassman8K/cordite/releases/tag/v0.3.1) | Play a single-player tactical shooter with six story chapters and touch or gamepad controls. | 0.3.1 | 15.0 |
 | [CosmoU](https://github.com/Eryski/CosmoU/releases/tag/v0.15.1) | Organize your game library and launch titles in compatible emulators installed separately. | 0.15.1 | 15.0 |
+| [Dare You](https://github.com/Vakajank-cy/drasiai/releases/tag/v1.3.0) | Create a private room and share its code for online Truth or Dare with friends. Choose English cards when setting up the game. | 1.3.0 | 13.0 |
+| [Decantra](https://github.com/chrisgleissner/decantra/releases/tag/1.5.3) | Pour colored liquids between bottles to sort them, solve puzzles and beat your score. Requires Metal. | 1.5.3 | 15.0 |
 | [Delta](https://deltaemulator.com/) | Play your classic handheld and console games with saves and controller support. | 2.0.1 | 17.4 |
 | [Division 2 Build Tool](https://github.com/Division2BuildTool/division2buildtool.github.io/releases/tag/30.0.0) | Plan loadouts and compare equipment for The Division 2. | 30.0.0 | 14.2 |
 | [Dungeon Master Tool](https://github.com/elymsyr/dungeon-master-tool/releases/tag/stable-v20.0.1) | Build campaign worlds and manage tabletop role-playing sessions offline. | 20.0.1 | 15.0 |
+| [Ebbfall](https://github.com/nearbycoder/ebbfall/releases/tag/v1.0.1) | Command vehicles across a drained seabed in a turn-based tactics campaign. Requires Metal. | 1.0.1 | 16.0 |
 | [Empo](https://github.com/mateo-m/empo-app/releases/tag/v0.14.5) | Play your own compatible RPG Maker or PSDK projects. Game files are separate. | 0.14.5 | 17.0 |
 | [ExaTon](https://github.com/RimakiTaema/ExaTon/releases/tag/v1.7.2) | Start and stop your exaroton game servers and check their status from your phone. | 1.7.2 | 15.0 |
 | [Fallout 2 Community Edition](https://github.com/alexbatalov/fallout2-ce/releases/tag/v1.3.0) | Play Fallout 2 with a community engine. Requires your original game files. | 1.3.0 | 11.0 |
@@ -348,35 +354,52 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [iDOS](https://github.com/litchie/dospad/releases/tag/2.1) | Run DOS games and programs with an on-screen keyboard. Archived iDOS 2 build. | 2.1 | 9.0 |
 | [iGreenLight](https://github.com/andreencar/iGreenLight/releases/tag/v0.8.0) | Stream Xbox games via Remote Play or cloud gaming. Requires a compatible account or console. | 0.8.0 | 18.0 |
 | [iPlay5](https://github.com/reefbarman/iPlay5/releases/tag/v0.14.6) | Stream games from your own PlayStation 5 to iPhone using Remote Play. | 0.14.6 | 17.0 |
+| [Joe’s Towing](https://github.com/nearbycoder/joes-towing/releases/tag/v1.6.0) | Drive a tow truck, line up your hook and haul vehicles across town. Requires Metal. | 1.6.0 | 15.0 |
+| [LexiDrop](https://github.com/krabople/lexidrop-game/releases/tag/v1.0.0) | Connect letters in a falling grid and plan your next word as the tiles settle. | 1.0 | 14.0 |
 | [Liq2048](https://github.com/sobhanmohammadi-dev/liq2048/releases/tag/v2.0.1) | Drop and merge matching numbers in a physics puzzle. Play solo or allow local network access for Battle matches with friends on the same Wi-Fi. | 2.0.1 | 13.0 |
 | [LunaONE](https://github.com/kazar-root/LunaONE/releases/tag/V2.1) | Independent Amazon Luna client for iOS 17 or later. Requires your own eligible Amazon account. | 2.1 | 17.0 |
+| [Make No Mistakes](https://github.com/nearbycoder/make-no-mistakes/releases/tag/v2.0.0) | Explore an office tower in a first-person comedy about a night at work. Requires Metal. | 2.0.0 | 16.0 |
 | [MAME4iOS](https://github.com/yoshisuga/MAME4iOS/releases/tag/2022.5) | Play compatible arcade titles with touch controls or a gamepad. Archived 2022 build with MAME 0.250. | 2022.5 | 13.4 |
+| [Margin & Mustard](https://github.com/VeigaPunk/margin-and-mustard/releases/tag/v1.0.1) | Run a supply chain from pasture to profit and keep four departments working together in a corporate satire. | 1.0.1 | 16.0 |
 | [Masame](https://github.com/Slymaster/masame/releases/tag/v1.3.0) | Play Go offline, review games and study moves from SGF files. | 1.3.0 | 16.4 |
 | [Megamorphic Cube Solver](https://github.com/Zidan15/megamorphic-cube-solver/releases/tag/v1.7.6) | Scan a Mastermorphix puzzle with your camera and follow animated turns to solve it. | 1.7.6 | 13.0 |
 | [Nightjar](https://github.com/RamazanKara/nightjar/releases/tag/v8.3.0) | Stream PC games from a compatible host with this Moonlight client. | 8.3.0 | 16.0 |
 | [NS Vault](https://github.com/GuLu-Mi/NSVault/releases/tag/v0.6.0) | Track Switch game cartridges, purchase prices and wish lists. | 0.6.0 | 18.0 |
 | [OGPlay](https://github.com/poping520/OGPlay/releases/tag/0.7.0) | Run compatible older Android games from your own APK files. | 0.7.0 | 14.0 |
 | [OpenD2K](https://github.com/OpenD2K/opend2k/releases/tag/v0.0.8) | Strategy game engine that requires the original Dune 2000 files from a copy you own. | 0.0.8 | 17.0 |
+| [OpenKlondike](https://github.com/dannyheskett/openklondike/releases/tag/release-28) | Play classic Klondike solitaire with touch controls, scoring and resumable games. | 1.0.28 | 15.0 |
 | [OpenStarbound Mobile](https://github.com/RohanBhattacharyya/oSBM/releases/tag/v1.1) | Run a mobile port of OpenStarbound with the game data from your own copy of Starbound. | 1.1 | 17.5 |
 | [osu!](https://github.com/ppy/osu/releases/tag/2026.1231.0-lazer) | Tap and slide along to beatmaps. Build 2026.1231.0-lazer shows version 1.0. | 1.0 | 15.0 |
+| [Overwound](https://github.com/AieatAssam/overwound/releases/tag/v2026.12.27.1) | Layer instruments on different beats and collect rewards as their rhythms line up. Requires Metal. | 2026.12.27 | 15.0 |
 | [Pallanguzhi](https://github.com/pravinkumarravi/pallanguzhi/releases/tag/v1.2.1) | Play a traditional Tamil mancala game against the computer or a friend. | 1.2.1 | 15.0 |
 | [PepoMote](https://github.com/PepoTechYT/PepoMote/releases/tag/v1.13.3) | Use your phone as a motion controller for supported desktop emulators. | 1.13.3 | 15.0 |
 | [PiuLink](https://github.com/ATIpiu/PiuLink-Community/releases/tag/v0.8.6) | Stream games or control your desktop with a PiuLink host. Chinese-language project. | 0.8.6 | 15.0 |
+| [Plastic Board Got Fingered](https://github.com/jjivany/plastic-board-got-fingered/releases/tag/v0.4.0-ultra-3d) | Land fingerboard tricks and chain combos in a skatepark. Start in 2D or switch to a stereoscopic view. | 0.4.0 | 15.0 |
 | [Playport](https://github.com/playportdev/playport/releases/tag/v0.5.0) | Run compatible Windows games you own on iPhone. Requires JIT and companion setup. | 0.5.0 | 26.0 |
 | [Pocket8](https://github.com/jevonlipsey/pico-ios/releases/tag/v2.1.0) | Play your PICO-8 cartridges with touch controls and save states. | 2.1.0 | 15.0 |
 | [PPSSPP](https://github.com/hrydgard/ppsspp/releases/tag/v2.0.2) | Play your PSP games with touch controls and save states. Release 2.0.2 shows 20000.2.0. | 20000.2.0 | 15.0 |
 | [Provenance](https://github.com/Provenance-Emu/Provenance/releases/tag/3.3.0) | Organize classic console and handheld games across systems. | 3.3.0 | 16.0 |
+| [Puck Clash](https://github.com/c12n/puck-clash/releases/tag/v1.2.4) | Collect hockey cards, build a team under a salary cap and compete in fantasy matches. Live player stats require internet access. | 1.2.4 | 17.0 |
+| [Reti Chess](https://github.com/z1d0v/reti-chess/releases/tag/v1.2.3) | Play offline chess against a computer, solve puzzles or pass the phone between two players. | 1.2.3 | 16.0 |
 | [RetroArch](https://www.retroarch.com/?page=platforms) | Organize classic games and use consistent controller settings across systems. | 1.22.2 | 12.0 |
 | [RetroBug](https://github.com/Yebot32/Retro-bug/releases/tag/v0.1.4) | Try your own 32-bit Android games on iPhone with this experimental compatibility layer. | 0.1.4 | 15.0 |
+| [Rift and the Storybook of Life](https://github.com/AieatAssam/letter-game/releases/tag/v2026.12.26.4) | Recover missing words by running and spelling. Requires an A12 chip or newer. The developer states camera, microphone and photos are unused. | 2026.12.26 | 15.0 |
 | [rustudio](https://github.com/rustudio-org/rustudio/releases/tag/v0.11.5) | Edit and play your own Roblox projects in an independent editor. | 0.11.5 | 15.0 |
 | [SameBoy](https://github.com/LIJI32/SameBoy/releases/tag/v1.0.5) | Play Game Boy and Game Boy Color titles with display filters and rewind. | 1.0.5 | Unknown |
+| [Santa Game](https://github.com/brenocooler98/Santa-Game/releases/tag/v0.1.0) | Play a Christmas arcade game, adjust haptics and save your progress. English, Portuguese and Spanish are available. | 0.1.0 | 12.0 |
+| [Scorchline](https://github.com/hengne/scorchline/releases/tag/v1.0.0) | Play offline five-on-five tactical matches with computer teammates and opponents. | 1.0.0 | 15.0 |
 | [ScummVM](https://www.scummvm.org/downloads/) | Play classic adventures with your game files. This build targets iOS 9 through 15.5. | 2026.4.0 | 9.0 |
+| [Sky Trident](https://github.com/hengne/SkyTrident/releases/tag/v1.0.0) | Fly combat missions with different aircraft, switch weapons to suit each target or test your skills in endless mode. | 1.0.0 | 15.0 |
+| [STRATA 2062](https://github.com/AieatAssam/cyber-race/releases/tag/v2026.12.31.2) | Race through a futuristic campaign with touch controls. Requires an A12 chip or newer. The developer states camera, microphone and photos are unused. | 2026.12.31 | 17.0 |
+| [Super A’Can Emulator](https://github.com/second-save/superacan-emulator/releases/tag/v3.3) | Import your own legally obtained Super A’Can .bin games and use touch controls and save states. Game files are sold or supplied separately. | 3.3 | 15.0 |
 | [Super Joker](https://github.com/ck2004ck/super-joker/releases/tag/v1.0.11) | Play card games, mahjong and Chinese chess offline or with friends on the same network. | 1.0.11 | 14.0 |
 | [Tango](https://github.com/tangobattle/tango/releases/tag/v5.2.12) | Play compatible Mega Man Battle Network games online using your own files. Includes replay support. | 5.2.12 | 15.0 |
 | [Terraria Wiki Offline](https://github.com/BigBearKing/terraria-wiki-offline/releases/tag/v0.4.3) | Look up items and game mechanics in a Chinese-language offline guide. | 0.4.3 | 16.4 |
 | [Tidewater](https://github.com/nlwstein/tidewater/releases/tag/v0.12.1) | Early iOS engine for Warcraft II requiring your own game files. Publisher says it is outside the App Store. | 0.12.1 | 15.0 |
 | [VCMI](https://github.com/vcmi/vcmi/releases/tag/1.8.1) | Play Heroes of Might and Magic III with this open-source engine. Requires your own game data. | 1.8.1 | 12.0 |
+| [WhoTook](https://github.com/warreth/WhoTook/releases/tag/v1.16.0) | Guess who took each photo on local Wi-Fi. Review your photos before sharing them with players. Camera access supports room codes and selfies. | 1.16.0 | 15.0 |
 | [WiiMoteDSU](https://github.com/marcowindt/WiiMoteDSU/releases/tag/v0.9.1) | Use your phone as a motion controller with a compatible DSU or Cemuhook setup. | 0.9.1 | 13.0 |
+| [Xadrez](https://github.com/batatinhafcbatatinha-pixel/lingochess/releases/tag/v0.4.0) | Play chess with animated pieces and spoken moves. Choose English or Brazilian Portuguese. | 0.4.0 | 15.0 |
 | [YDrive](https://github.com/yigit4451/YDrive-Emulator/releases/tag/ios-v1.0.5) | SEGA console emulator for iOS 26 or later. Bring your own games and any required BIOS files. | 1.0.5 | 26.0 |
 
 ## Social
