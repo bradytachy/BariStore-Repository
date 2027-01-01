@@ -1,10 +1,10 @@
-# All 393 apps in BR4DY App Picks 1.6.13
+# All 394 apps in BR4DY App Picks 1.6.14
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (186)](#tools) · [Media (82)](#media) · [Reading (33)](#reading) · [Games (48)](#games) · [Social (44)](#social)
+[Tools (187)](#tools) · [Media (82)](#media) · [Reading (33)](#reading) · [Games (48)](#games) · [Social (44)](#social)
 
 ## Tools
 
@@ -94,6 +94,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Masterpiece](https://github.com/bonninr/masterpiece/releases/tag/v0.11.0) | Pipe organ sampler for iPhone and iPad. Bring compatible sample sets you have permission to use. | 0.11.0 | 15.0 |
 | [MDSLens](https://github.com/Wu-Kuan-Yee/MDSLens/releases/tag/v0.4.2) | View and compare signal waveforms from experiments stored in MDSplus. | 0.4.2 | 13.0 |
 | [Medusa Admin](https://github.com/mllrr96/Medusa-Admin-Flutter/releases/tag/v2.0.1) | Manage products and orders in your Medusa v2 store. | 2.0.1 | 13.0 |
+| [MemeDock](https://github.com/grtsinry43/MemeDock/releases/tag/v0.3.0) | Organize personal stickers with tags and notes, then export or share them from your iPhone. | 0.3.0 | 18.0 |
 | [MewHub](https://github.com/mizaawa/mewhub/releases/tag/v2.10.0) | Chat with models from multiple providers. Model access may require an account. | 2.10.0 | 15.0 |
 | [MGHolidayAlarm](https://github.com/LYM-mg/MGHolidayAlarm/releases/tag/v1.0.5) | Schedule alarms around holidays and working days across supported regions. | 1.0.5 | 26.0 |
 | [MiBand Pulse](https://github.com/chiehmin/miband-pulse/releases/tag/v0.2.7) | Review sleep and activity history from a compatible Xiaomi Mi Band. | 0.2.7 | 15.0 |
