@@ -1,10 +1,10 @@
-# All 395 apps in BR4DY App Picks 1.6.15
+# All 397 apps in BR4DY App Picks 1.6.16
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (187)](#tools) · [Media (83)](#media) · [Reading (33)](#reading) · [Games (48)](#games) · [Social (44)](#social)
+[Tools (188)](#tools) · [Media (83)](#media) · [Reading (33)](#reading) · [Games (49)](#games) · [Social (44)](#social)
 
 ## Tools
 
@@ -173,6 +173,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Talaria](https://github.com/majorminorlabs/tools-talaria/releases/tag/v0.2.1) | Follow and manage Hermes tasks on your Mac from an iPhone. Requires the companion bridge. | 0.2.1 | 18.0 |
 | [Tamio](https://github.com/zxfccmm4/tamio/releases/tag/v1.1.3) | Work with your own servers using SSH, SFTP and live resource charts. | 1.1.3 | 17.0 |
 | [Tarkh](https://github.com/RubenTorney/tarkh/releases/tag/v2.5.1) | Run compatible AI models locally. Check each model’s memory requirements first. | 2.5.1 | 16.0 |
+| [TendieMaker](https://github.com/mikevillarroel/tendiemaker/releases/tag/v1.0.9) | Build and preview .tendies wallpaper files from video. Classic 1.0.9 build. Newer editions can have a different app ID. | 1.0.9 | 17.0 |
 | [Termoso](https://github.com/termoso/termoso/releases/tag/v0.12.1) | Connect to your own hosts and files over SSH and SFTP from an iPhone. | 0.12.1 | 17.0 |
 | [Tethercam](https://github.com/duhbinci/tethercam/releases/tag/v0.1.19) | Use an iPhone as a USB webcam with the matching Windows or Linux app. | 0.1.19 | 16.0 |
 | [TieZ](https://github.com/jimuzhe/tiez-mobile/releases/tag/v1.1.1) | Sync clipboard items and transfer files to and from your own TieZ desktop. | 1.1.1 | 15.1 |
@@ -347,6 +348,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [iDOS](https://github.com/litchie/dospad/releases/tag/2.1) | Run DOS games and programs with an on-screen keyboard. Archived iDOS 2 build. | 2.1 | 9.0 |
 | [iGreenLight](https://github.com/andreencar/iGreenLight/releases/tag/v0.8.0) | Stream Xbox games via Remote Play or cloud gaming. Requires a compatible account or console. | 0.8.0 | 18.0 |
 | [iPlay5](https://github.com/reefbarman/iPlay5/releases/tag/v0.14.6) | Stream games from your own PlayStation 5 to iPhone using Remote Play. | 0.14.6 | 17.0 |
+| [Liq2048](https://github.com/sobhanmohammadi-dev/liq2048/releases/tag/v2.0.1) | Drop and merge matching numbers in a physics puzzle. Play solo or allow local network access for Battle matches with friends on the same Wi-Fi. | 2.0.1 | 13.0 |
 | [LunaONE](https://github.com/kazar-root/LunaONE/releases/tag/V2.1) | Independent Amazon Luna client for iOS 17 or later. Requires your own eligible Amazon account. | 2.1 | 17.0 |
 | [MAME4iOS](https://github.com/yoshisuga/MAME4iOS/releases/tag/2022.5) | Play compatible arcade titles with touch controls or a gamepad. Archived 2022 build with MAME 0.250. | 2022.5 | 13.4 |
 | [Masame](https://github.com/Slymaster/masame/releases/tag/v1.3.0) | Play Go offline, review games and study moves from SGF files. | 1.3.0 | 16.4 |
