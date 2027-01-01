@@ -1,10 +1,10 @@
-# All 420 apps in BR4DY App Picks 1.6.17
+# All 421 apps in BR4DY App Picks 1.6.18
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (188)](#tools) · [Media (83)](#media) · [Reading (33)](#reading) · [Games (72)](#games) · [Social (44)](#social)
+[Tools (188)](#tools) · [Media (83)](#media) · [Reading (33)](#reading) · [Games (73)](#games) · [Social (44)](#social)
 
 ## Tools
 
@@ -395,6 +395,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Super Joker](https://github.com/ck2004ck/super-joker/releases/tag/v1.0.11) | Play card games, mahjong and Chinese chess offline or with friends on the same network. | 1.0.11 | 14.0 |
 | [Tango](https://github.com/tangobattle/tango/releases/tag/v5.2.12) | Play compatible Mega Man Battle Network games online using your own files. Includes replay support. | 5.2.12 | 15.0 |
 | [Terraria Wiki Offline](https://github.com/BigBearKing/terraria-wiki-offline/releases/tag/v0.4.3) | Look up items and game mechanics in a Chinese-language offline guide. | 0.4.3 | 16.4 |
+| [The Glory of Rome](https://github.com/dannyheskett/openbounty/releases/tag/release-48) | Lead an army through a turn-based campaign set in ancient Rome. The iPhone edition includes its own game pack and uses the OpenBounty engine. | 1.0.48 | 15.0 |
 | [Tidewater](https://github.com/nlwstein/tidewater/releases/tag/v0.12.1) | Early iOS engine for Warcraft II requiring your own game files. Publisher says it is outside the App Store. | 0.12.1 | 15.0 |
 | [VCMI](https://github.com/vcmi/vcmi/releases/tag/1.8.1) | Play Heroes of Might and Magic III with this open-source engine. Requires your own game data. | 1.8.1 | 12.0 |
 | [WhoTook](https://github.com/warreth/WhoTook/releases/tag/v1.16.0) | Guess who took each photo on local Wi-Fi. Review your photos before sharing them with players. Camera access supports room codes and selfies. | 1.16.0 | 15.0 |
@@ -406,7 +407,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 
 | App | What it does | Version | Min. iOS |
 | --- | --- | --- | --- |
-| [AiPBX](https://github.com/mahirgul/AiPBX-ios/releases/tag/v1.86.3) | Make calls, review your call history and chat through your own AiPBX server. | 1.86.3 | 16.0 |
+| [AiPBX](https://github.com/mahirgul/AiPBX-ios/releases/tag/v1.87.0) | Make calls, review your call history and chat through your own AiPBX server. | 1.87.0 | 16.0 |
 | [Anagram](https://github.com/lnbits/anagram/releases/tag/v0.13.0) | Exchange Nostr messages, join group chats and make voice or video calls. | 0.13.0 | 15.0 |
 | [Aria](https://github.com/poppingmoon/aria/releases/tag/v1.5.17) | Follow timelines and conversations on Misskey. | 1.5.17 | 15.0 |
 | [AUTEVICO Mediaverse Feeds](https://github.com/Chrisski333/Feeds/releases/tag/v3.0.6) | Combine Bluesky, Mastodon and RSS feeds. Bluesky needs an app password. Sign in to each network separately. | 3.0.6 | 26.0 |
