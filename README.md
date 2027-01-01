@@ -2,7 +2,7 @@
 
 I started this because I kept looking for a good BariStore repo and coming up empty. I wanted one place where I could find a useful app, see what it does, and get back to the people who made it. If that sounds familiar, welcome!
 
-**382 iPhone apps in one module** · [Browse with icons](https://modules.bradytachy.com/apps/) · [Full app list](APPS.md) · [Releases](https://github.com/bradytachy/BariStore-Repository/releases/latest)
+**383 iPhone apps in one module** · [Browse with icons](https://modules.bradytachy.com/apps/) · [Full app list](APPS.md) · [Releases](https://github.com/bradytachy/BariStore-Repository/releases/latest)
 
 **Community review archive** · [App Picks 1.2.0 source, MIT license and rebuild steps](app-picks/1.2.0/README.md) · [1.2.0 module](https://modules.bradytachy.com/releases/1.2.0/BR4DY-App-Picks.bsm)
 
@@ -19,15 +19,17 @@ https://modules.bradytachy.com/catalog.json
 3. Choose **BR4DY App Picks**. Review the publisher and permissions, then install and enable the module.
 4. Open **Featured** or **Sources → BR4DY App Picks**. Pick the apps you want. Adding the module leaves app installation up to you.
 
-**Already subscribed?** App Picks 1.6.2 requires BariStore 1.6.8 or later. Go to **Options → Modules → BR4DY App Picks → Update** and review **1.6.2**. Keep your existing subscription, including one saved as `br4dy-modules.pages.dev`. If you're missing apps, update BariStore and scroll down to load the next batch.
+**Already subscribed?** App Picks 1.6.3 requires BariStore 1.6.8 or later. Go to **Options → Modules → BR4DY App Picks → Update** and review **1.6.3**. Keep your existing subscription, including one saved as `br4dy-modules.pages.dev`. If you're missing apps, update BariStore and scroll down to load the next batch.
 
 ## What’s inside
 
-**New in 1.6.2** · [Hackers 5.7.0](https://github.com/weiran/Hackers/releases/tag/v5.7.0%2B183) is an independent Hacker News reader for iOS 26 or later. Follow threaded discussions, bookmark stories and read with VoiceOver or Dynamic Type. Voting requires a Hacker News account. Widgets and sharing may need separate signing. [Find Hackers in the directory](https://modules.bradytachy.com/apps/?new=1).
+**New in 1.6.3** · [MoviePilot 2.2.3](https://github.com/jxxghp/MoviePilot-App/releases/tag/v2.2.3) lets you browse a MoviePilot V3 server and manage subscriptions from your iPhone. This is the standard iOS 17.4+ build. Widgets need matching App Groups, and native passkeys depend on the signing setup. [See the listing](https://modules.bradytachy.com/apps/?new=1).
+
+[Hackers 5.7.0](https://github.com/weiran/Hackers/releases/tag/v5.7.0%2B183) is an independent Hacker News reader for iOS 26 or later. Follow threaded discussions, bookmark stories and read with VoiceOver or Dynamic Type. Voting requires a Hacker News account. Widgets and sharing may need separate signing.
 
 [AnnoyingNoise by BR4DY](https://github.com/bradytachy/AnnoyingNoise/releases/tag/v1.0.0) is still available for iOS 17 or later. Swipe to tune a frequency or recall a named preset. Start with the volume low.
 
-Looking for **Sonic**? Open [Sonic by VonBruno](https://apps.apple.com/us/app/sonic-water-eject/id986999895) for tones and Water Eject. This separate App Store link is also in App Picks under **News**. It opens the current store release and is outside the 382 IPA listings.
+Looking for **Sonic**? Open [Sonic by VonBruno](https://apps.apple.com/us/app/sonic-water-eject/id986999895) for tones and Water Eject. This separate App Store link is also in App Picks under **News**. It opens the current store release and is outside the 383 IPA listings.
 
 I used [AppDB](https://appdb.to/) to find leads and ranked eligible third-party projects by GitHub stars, recent iPhone releases and confirmed AppDB matches. Those signals don’t measure installs. I checked English support in app resources, source or developer documentation. Some screens or content may use other languages. Downloads come from the developers.
 
@@ -36,7 +38,7 @@ New to the collection in 1.4.0 are **Helio** for Reddit, **NEFORUM** for cross-p
 | Category | Apps | A few to try |
 | --- | ---: | --- |
 | [Tools](APPS.md#tools) | 180 | TwinDesk, iSH, ServerBox, UTM SE |
-| [Media](APPS.md#media) | 80 | Mornye, RawLab, Jellify, Streamyfin |
+| [Media](APPS.md#media) | 81 | Mornye, RawLab, Jellify, Streamyfin |
 | [Reading](APPS.md#reading) | 31 | Saber, Anx Reader, Git Writer, LightRead |
 | [Games](APPS.md#games) | 48 | Delta, PPSSPP, osu!, ScummVM |
 | [Social](APPS.md#social) | 43 | Session, Thunder, Rocket.Chat, Flectar Mail |
@@ -60,6 +62,8 @@ A signature identifies the module publisher. It doesn’t certify an app’s saf
 [Check the publisher](https://modules.bradytachy.com/#verify) · [Report a broken listing or suggest an app](https://github.com/bradytachy/BariStore-Repository/issues/new)
 
 For suggestions, send the app name and its official release link. Please keep personal details and device identifiers out of public issues.
+
+The original [MoviePilot icon](https://github.com/jxxghp/MoviePilot-App/blob/v2.2.3/apple/MoviePilot/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png) comes from [jxxghp’s MoviePilot App](https://github.com/jxxghp/MoviePilot-App/tree/v2.2.3) under [GPL v3](https://github.com/jxxghp/MoviePilot-App/blob/v2.2.3/LICENSE).
 
 The [Hackers icon](https://modules.bradytachy.com/apps/#hackers-artwork) comes from the developer’s original build. Copyright © 2018 Weiran Zhang. See the [MIT license](https://github.com/weiran/Hackers/blob/v5.7.0%2B183/LICENSE).
 

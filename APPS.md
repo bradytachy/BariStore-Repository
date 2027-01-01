@@ -1,10 +1,10 @@
-# All 382 apps in BR4DY App Picks 1.6.2
+# All 383 apps in BR4DY App Picks 1.6.3
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (180)](#tools) · [Media (80)](#media) · [Reading (31)](#reading) · [Games (48)](#games) · [Social (43)](#social)
+[Tools (180)](#tools) · [Media (81)](#media) · [Reading (31)](#reading) · [Games (48)](#games) · [Social (43)](#social)
 
 ## Tools
 
@@ -240,6 +240,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [mLabeler](https://github.com/Megageorgio/mlabeler/releases/tag/v0.1.3) | Label phonemes, words, notes and pitch in singing voice recordings. | 0.1.3 | 15.0 |
 | [Moonfin](https://github.com/Moonfin-Client/Moonfin-Core/releases/tag/3.2.0) | Browse and play media from Plex, Jellyfin, Emby or Silo. | 3.2.0 | 18.0 |
 | [Mornye](https://github.com/mornyeapp/Mornye/releases/tag/v5.6.1) | Organize and play your music library across devices. | 5.6.1 | 15.0 |
+| [MoviePilot](https://github.com/jxxghp/MoviePilot-App/releases/tag/v2.2.3) | Browse your library and manage subscriptions on a MoviePilot V3 server. Widgets and passkeys depend on signing. | 2.2.3 | 17.4 |
 | [mpv Studio](https://github.com/ales-drnz/mpv_studio/releases/tag/v0.6.5) | Play local audio or connect to Jellyfin, Plex and Samba libraries. | 0.6.5 | 15.6 |
 | [Musly](https://github.com/dddevid/Musly/releases/tag/v2.1.0) | Play local audio and browse self-hosted music libraries. | 2.1.0 | 15.0 |
 | [MyPlayerGO](https://github.com/WhiteBr1ck/MyPlayerGO/releases/tag/v0.2.5) | Play videos from a network share, Plex, Jellyfin or Emby. | 0.2.5 | 26.0 |
