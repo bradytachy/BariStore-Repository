@@ -2,7 +2,7 @@
 
 I started this because I kept looking for a good BariStore repo and coming up empty. I wanted one place where I could find a useful app, see what it does, and get back to the people who made it. If that sounds familiar, welcome!
 
-**392 iPhone apps in one module** · [Browse with icons](https://modules.bradytachy.com/apps/) · [Full app list](APPS.md) · [Releases](https://github.com/bradytachy/BariStore-Repository/releases/latest)
+**393 iPhone apps in one module** · [Browse with icons](https://modules.bradytachy.com/apps/) · [Full app list](APPS.md) · [Releases](https://github.com/bradytachy/BariStore-Repository/releases/latest)
 
 **Community review archive** · [App Picks 1.2.0 source, MIT license and rebuild steps](app-picks/1.2.0/README.md) · [1.2.0 module](https://modules.bradytachy.com/releases/1.2.0/BR4DY-App-Picks.bsm)
 
@@ -19,11 +19,13 @@ https://modules.bradytachy.com/catalog.json
 3. Choose **BR4DY App Picks**. Review the publisher and permissions, then install and enable the module.
 4. Open **Featured** or **Sources → BR4DY App Picks**. Pick the apps you want. Adding the module leaves app installation up to you.
 
-**Already subscribed?** App Picks 1.6.12 requires BariStore 1.6.8 or later. Go to **Options → Modules → BR4DY App Picks → Update** and review **1.6.12**. Keep your existing subscription, including one saved as `br4dy-modules.pages.dev`. If you're missing apps, update BariStore and scroll down to load the next batch.
+**Already subscribed?** App Picks 1.6.13 requires BariStore 1.6.8 or later. Go to **Options → Modules → BR4DY App Picks → Update** and review **1.6.13**. Keep your existing subscription, including one saved as `br4dy-modules.pages.dev`. If you're missing apps, update BariStore and scroll down to load the next batch.
 
 ## What’s inside
 
-**New in 1.6.12** · [DD-Remote 0.5.1](https://github.com/ybblab/DD-Remote/releases/tag/v0.5.1) lets you control your own paired Android device from an iPhone running iOS 16 or later. Install DD-Remote Host on Android first. The iPhone controller uses the local network for discovery, the camera to scan a pairing code and Face ID to unlock the remote screen. [TiebaPure 1.5.2](https://github.com/infinityf4p/TiebaPure-iOS/releases/tag/v1.5.2) adds views for replies and drafts. The developer warns that posting, replying and deleting replies through unofficial interfaces can put your account at risk. [See the listing](https://modules.bradytachy.com/apps/?new=1).
+**New in 1.6.13** · [Tsdm Client 1.71.1](https://github.com/Carinoasd/tsdm_client/releases/tag/v1.71.1) lets you follow threads on the TSDM anime forum, bookmark individual replies and switch between accounts. The interface supports English. Most posts are in Chinese. The app requires iOS 13 or later. Its optional widget needs iOS 14 and signing that supports App Groups. You can use Face ID to unlock the app and the camera to attach photos. The app can also save a donation QR code to Photos and play audio in the background. The developer reports that this unsigned iOS build has not been tested on a physical device. [See the listing](https://modules.bradytachy.com/apps/?new=1).
+
+[DD-Remote 0.5.1](https://github.com/ybblab/DD-Remote/releases/tag/v0.5.1) lets you control your own paired Android device from an iPhone running iOS 16 or later. Install DD-Remote Host on Android first. The iPhone controller uses the local network for discovery, the camera to scan a pairing code and Face ID to unlock the remote screen. [TiebaPure 1.5.2](https://github.com/infinityf4p/TiebaPure-iOS/releases/tag/v1.5.2) adds views for replies and drafts. The developer warns that posting, replying and deleting replies through unofficial interfaces can put your account at risk.
 
 [Phoebe 2026.1228.2047](https://github.com/j-roskopf/Phoebe/releases/tag/release/2026.1228.2047) plays local music and streams from Plex, Jellyfin and other compatible servers on iOS 26 or later. Use a trusted network and server because Phoebe allows unencrypted streams. Bluetooth and local network access support device discovery. Location is optional for finding nearby radio stations.
 
@@ -47,7 +49,7 @@ https://modules.bradytachy.com/catalog.json
 
 [AnnoyingNoise by BR4DY](https://github.com/bradytachy/AnnoyingNoise/releases/tag/v1.0.0) is still available for iOS 17 or later. Swipe to tune a frequency or recall a named preset. Start with the volume low.
 
-Looking for **Sonic**? Open [Sonic by VonBruno](https://apps.apple.com/us/app/sonic-water-eject/id986999895) for tones and Water Eject. This separate App Store link is also in App Picks under **News**. It opens the current store release and is outside the 392 IPA listings.
+Looking for **Sonic**? Open [Sonic by VonBruno](https://apps.apple.com/us/app/sonic-water-eject/id986999895) for tones and Water Eject. This separate App Store link is also in App Picks under **News**. It opens the current store release and is outside the 393 IPA listings.
 
 I used [AppDB](https://appdb.to/) to find leads and ranked eligible third-party projects by GitHub stars, recent iPhone releases and confirmed AppDB matches. Those signals don’t measure installs. I checked English support in app resources, source or developer documentation. Some screens or content may use other languages. Downloads come from the developers.
 
@@ -59,7 +61,7 @@ New to the collection in 1.4.0 are **Helio** for Reddit, **NEFORUM** for cross-p
 | [Media](APPS.md#media) | 82 | Mornye, RawLab, Jellify, Streamyfin |
 | [Reading](APPS.md#reading) | 33 | Saber, Anx Reader, Git Writer, LightRead |
 | [Games](APPS.md#games) | 48 | Delta, PPSSPP, osu!, ScummVM |
-| [Social](APPS.md#social) | 43 | Session, Thunder, Rocket.Chat, Flectar Mail |
+| [Social](APPS.md#social) | 44 | Session, Thunder, Rocket.Chat, Flectar Mail |
 
 [See every app, version, minimum iOS and developer link](APPS.md) or [browse the latest additions](https://modules.bradytachy.com/apps/?new=1). I check for new apps hourly and review existing listings daily for releases from their developers. A new build may stay on hold while I check a changed download or compatibility requirement.
 
@@ -96,6 +98,8 @@ The [ZCashflow icon](https://github.com/TheHolyOneZ/ZCashflow/blob/v1.8.16/src-t
 The [Phoebe icon](https://github.com/j-roskopf/Phoebe/blob/release/2026.1228.2047/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/Icon-60%402x.png) comes from the original iPhone release. Copyright © 2026 j-roskopf. Read the [MIT license](https://github.com/j-roskopf/Phoebe/blob/release/2026.1228.2047/LICENSE) or [view the full notice in the directory](https://modules.bradytachy.com/apps/#phoebe-artwork).
 
 The original [DD-Remote icon](https://github.com/ybblab/DD-Remote/blob/v0.5.1/controller/ios/DDRemote/Assets.xcassets/AppIcon.appiconset/AppIcon.png) is copyright 2026 ybblab. See the [Apache 2.0 license](https://github.com/ybblab/DD-Remote/blob/v0.5.1/LICENSE), [NOTICE](https://github.com/ybblab/DD-Remote/blob/v0.5.1/NOTICE) and [full texts in the directory](https://modules.bradytachy.com/apps/#dd-remote-artwork).
+
+The original [Tsdm Client icon](https://github.com/Carinoasd/tsdm_client/blob/v1.71.1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60%402x.png) comes from the iPhone release. Copyright © 2023 realth000 and © 2026 Carinoasd. See the [MIT license](https://github.com/Carinoasd/tsdm_client/blob/v1.71.1/LICENSE) and [full notice](https://modules.bradytachy.com/apps/#tsdm-artwork).
 
 The [Peerdeck icon](https://github.com/xheiop/Peerdeck/blob/v1.1.1/assets/icon.png) comes from [xheiop’s Peerdeck 1.1.1](https://github.com/xheiop/Peerdeck/tree/v1.1.1) under [GPL v3](https://github.com/xheiop/Peerdeck/blob/v1.1.1/LICENSE).
 

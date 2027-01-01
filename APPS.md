@@ -1,10 +1,10 @@
-# All 392 apps in BR4DY App Picks 1.6.12
+# All 393 apps in BR4DY App Picks 1.6.13
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (186)](#tools) · [Media (82)](#media) · [Reading (33)](#reading) · [Games (48)](#games) · [Social (43)](#social)
+[Tools (186)](#tools) · [Media (82)](#media) · [Reading (33)](#reading) · [Games (48)](#games) · [Social (44)](#social)
 
 ## Tools
 
@@ -417,6 +417,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Thunder](https://github.com/thunder-app/thunder/releases/tag/0.9.1) | Browse Lemmy and PieFed communities in one place. | 0.9.1 | 15.0 |
 | [TiebaFrosted](https://github.com/ashshay/TiebaFrosted/releases/tag/v2.1.1) | Browse Baidu Tieba forum threads with a Chinese-language client. | 2.1.1 | 15.0 |
 | [TiebaPure](https://github.com/infinityf4p/TiebaPure-iOS/releases/tag/v1.5.2) | Browse Baidu Tieba threads and save posts in a Chinese-language client. | 1.5.2 | 16.4 |
+| [Tsdm Client](https://github.com/Carinoasd/tsdm_client/releases/tag/v1.71.1) | Read the TSDM anime forum with bookmarks and multiple accounts. The interface supports English. Most discussions are in Chinese. | 1.71.1 | 13.0 |
 | [Voyager](https://github.com/aeharding/voyager/releases/tag/2.49.1) | Browse Lemmy and PieFed with multiple accounts and custom gestures. Watch and sharing extensions are untested. | 2.49.1 | 15.0 |
 | [VRCM](https://github.com/vrcm-team/VRCM/releases/tag/1.1.7) | Unofficial VRChat companion with friend filters and account switching. Sign-in required. Check crash reporting before use. | 1.1.7 | 15.3 |
 | [Winston](https://github.com/lo-cafe/winston/releases/tag/v1.1.5) | Read Reddit with a native client. This older build requires Reddit API access. | 1.1.5 | 17.0 |
