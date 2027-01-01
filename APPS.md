@@ -1,10 +1,10 @@
-# All 389 apps in BR4DY App Picks 1.6.9
+# All 390 apps in BR4DY App Picks 1.6.10
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (184)](#tools) · [Media (81)](#media) · [Reading (33)](#reading) · [Games (48)](#games) · [Social (43)](#social)
+[Tools (185)](#tools) · [Media (81)](#media) · [Reading (33)](#reading) · [Games (48)](#games) · [Social (43)](#social)
 
 ## Tools
 
@@ -192,6 +192,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Wear OS Bridge](https://github.com/codemastervy/galaxy-bridge/releases/tag/v1.2.0) | Connect a compatible Wear OS watch to your iPhone and manage notifications and watch faces. | 1.2.0 | 17.0 |
 | [XPENC](https://github.com/PATILYASHH/XPENC/releases/tag/v1.6.8) | Record income, expenses and transfers and keep track of budgets and money owed offline. | 1.6.8 | 15.0 |
 | [YABus](https://github.com/YetAnotherBusDeveloper/yetanotherbusapp/releases/tag/0.6.0) | Check Taiwan bus routes and arrival information in a Chinese-language interface. | 0.6.0 | 15.0 |
+| [ZCashflow](https://github.com/TheHolyOneZ/ZCashflow/releases/tag/v1.8.16) | Track spending, scan receipts and plan budgets. Some permission prompts are in German. | 1.8.16 | 15.0 |
 | [ZLinker](https://github.com/opensymph/ZLinker/releases/tag/v2.6.0) | View your ZCode devices and continue conversations from a mobile remote. | 2.6.0 | 15.0 |
 | [ZRemote](https://github.com/pjpv/zremote/releases/tag/v1.7.0) | Work with your ZCode desktop session from a companion mobile interface. | 1.7.0 | 13.0 |
 
@@ -267,7 +268,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [ScaleRemapper](https://github.com/xivilay/scale-remapper/releases/tag/v1.0.0) | Map the white keys of a MIDI keyboard to a chosen scale with an AUv3 effect. | 1.0.0 | 15.0 |
 | [Shaghal](https://github.com/UserJoo9/Shaghal/releases/tag/v1.0.2) | Browse and convert personal audio and video files from folders. | 1.0.2 | 15.0 |
 | [Shazarr](https://github.com/cstaelen/shazarr/releases/tag/v0.3.10) | Identify songs on the go and connect a supported music library manager. | 0.3.10 | 16.0 |
-| [SOLBE](https://github.com/shibten/SOLBE/releases/tag/v1.1.0) | Edit photos with simulated film color, grain and paper print effects. | 1.1.0 | 26.0 |
+| [SOLBE](https://github.com/shibten/SOLBE/releases/tag/v1.2.1) | Edit photos with simulated film color, grain and paper print effects. | 1.2.1 | 26.0 |
 | [Sonar](https://github.com/can4hou6joeng4/Sonar/releases/tag/v1.0.2) | Play local music, organize playlists and follow synchronized lyrics. | 1.0.2 | 17.0 |
 | [Songloft](https://github.com/songloft-org/songloft/releases/tag/v2.13.17) | Listen to your collection from a self-hosted Songloft server. | 2.13.17 | 15.0 |
 | [Stable Action](https://github.com/scienceLabwork/Stable-Action/releases/tag/V1.0.1) | Keep the horizon level while filming. Release 1.0.1 shows 1.0 in the app. | 1.0 | 26.2 |
