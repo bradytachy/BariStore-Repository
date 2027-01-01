@@ -1,10 +1,10 @@
-# All 427 apps in BR4DY App Picks 1.6.21
+# All 429 apps in BR4DY App Picks 1.6.22
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (188)](#tools) · [Media (83)](#media) · [Reading (33)](#reading) · [Games (79)](#games) · [Social (44)](#social)
+[Tools (188)](#tools) · [Media (83)](#media) · [Reading (33)](#reading) · [Games (81)](#games) · [Social (44)](#social)
 
 ## Tools
 
@@ -394,6 +394,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Santa Game](https://github.com/brenocooler98/Santa-Game/releases/tag/v0.1.0) | Play a Christmas arcade game, adjust haptics and save your progress. English, Portuguese and Spanish are available. | 0.1.0 | 12.0 |
 | [Scorchline](https://github.com/hengne/scorchline/releases/tag/v1.0.0) | Play offline five-on-five tactical matches with computer teammates and opponents. | 1.0.0 | 15.0 |
 | [ScummVM](https://www.scummvm.org/downloads/) | Play classic adventures with your game files. This build targets iOS 9 through 15.5. | 2026.4.0 | 9.0 |
+| [Sky Dodger](https://github.com/NiveshJankee3009/Sky_dodger/releases/tag/v1.3.0) | Steer your ship past falling rocks and collect coins as the pace picks up. The online leaderboard uses Google sign-in. | 1.3.0 | 15.0 |
 | [Sky Trident](https://github.com/hengne/SkyTrident/releases/tag/v1.0.0) | Fly combat missions with different aircraft, switch weapons to suit each target or test your skills in endless mode. | 1.0.0 | 15.0 |
 | [STRATA 2062](https://github.com/AieatAssam/cyber-race/releases/tag/v2026.12.31.2) | Race through a futuristic campaign with touch controls. Requires an A12 chip or newer. The developer states camera, microphone and photos are unused. | 2026.12.31 | 17.0 |
 | [Super A’Can Emulator](https://github.com/second-save/superacan-emulator/releases/tag/v3.3) | Import your own legally obtained Super A’Can .bin games and use touch controls and save states. Game files are sold or supplied separately. | 3.3 | 15.0 |
@@ -404,6 +405,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Tidewater](https://github.com/nlwstein/tidewater/releases/tag/v0.12.1) | Early iOS engine for Warcraft II requiring your own game files. Publisher says it is outside the App Store. | 0.12.1 | 15.0 |
 | [Tomomix](https://github.com/Salvichito/tomomix/releases/tag/v1.5-build12) | Emulate virtual pets with your own legally obtained firmware. Local pairing and saving screenshots are optional. The widget needs a shared App Group. | 1.5 | 18.0 |
 | [VCMI](https://github.com/vcmi/vcmi/releases/tag/1.8.1) | Play Heroes of Might and Magic III with this open-source engine. Requires your own game data. | 1.8.1 | 12.0 |
+| [ViChess](https://github.com/Eskimo04/ViChess/releases/tag/v1.0.0) | Play Stockfish offline, review games and drill openings. The build declares Face ID, microphone access and background audio. | 1.0.0 | 16.4 |
 | [WhoTook](https://github.com/warreth/WhoTook/releases/tag/v1.16.0) | Guess who took each photo on local Wi-Fi. Review your photos before sharing them with players. Camera access supports room codes and selfies. | 1.16.0 | 15.0 |
 | [WiiMoteDSU](https://github.com/marcowindt/WiiMoteDSU/releases/tag/v0.9.1) | Use your phone as a motion controller with a compatible DSU or Cemuhook setup. | 0.9.1 | 13.0 |
 | [Xadrez](https://github.com/batatinhafcbatatinha-pixel/lingochess/releases/tag/v0.4.0) | Play chess with animated pieces and spoken moves. Choose English or Brazilian Portuguese. | 0.4.0 | 15.0 |
