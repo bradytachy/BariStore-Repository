@@ -2,7 +2,7 @@
 
 I started this because I kept looking for a good BariStore repo and coming up empty. I wanted one place where I could find a useful app, see what it does, and get back to the people who made it. If that sounds familiar, welcome!
 
-**425 iPhone apps in one module** · [Browse with icons](https://modules.bradytachy.com/apps/) · [Full app list](APPS.md) · [Releases](https://github.com/bradytachy/BariStore-Repository/releases/latest)
+**427 iPhone apps in one module** · [Browse with icons](https://modules.bradytachy.com/apps/) · [Full app list](APPS.md) · [Releases](https://github.com/bradytachy/BariStore-Repository/releases/latest)
 
 **Community review archive** · [App Picks 1.2.0 source, MIT license and rebuild steps](app-picks/1.2.0/README.md) · [1.2.0 module](https://modules.bradytachy.com/releases/1.2.0/BR4DY-App-Picks.bsm)
 
@@ -19,15 +19,17 @@ https://modules.bradytachy.com/catalog.json
 3. Choose **BR4DY App Picks**. Review the publisher and permissions, then install and enable the module.
 4. Open **Featured** or **Sources → BR4DY App Picks**. Pick the apps you want. Adding the module leaves app installation up to you.
 
-**Already subscribed?** App Picks 1.6.20 requires BariStore 1.6.8 or later. Go to **Options → Modules → BR4DY App Picks → Update** and review **1.6.20**. Keep your existing subscription, including one saved as `br4dy-modules.pages.dev`. If you're missing apps, update BariStore and scroll down to load the next batch.
+**Already subscribed?** App Picks 1.6.21 requires BariStore 1.6.8 or later. Go to **Options → Modules → BR4DY App Picks → Update** and review **1.6.21**. Keep your existing subscription, including one saved as `br4dy-modules.pages.dev`. If you're missing apps, update BariStore and scroll down to load the next batch.
 
 ## What’s inside
 
-**New in 1.6.20** · [Tomomix 1.5](https://github.com/Salvichito/tomomix/releases/tag/v1.5-build12) emulates virtual pets on iPhone. Bring legally obtained firmware from your own device. The app includes no firmware.
+**New in 1.6.21** · [Pocket Chess 1.3.0](https://github.com/Usle/pocket-chess/releases/tag/v1.3.0) offers five AI levels and pass-and-play matches. In [BlockBreak 0.1.1](https://github.com/justacalico/blockbreak/releases/tag/v0.1.1), mine blocks across 12 biomes and craft stronger pickaxes.
 
 [TendieMaker 1.0.9](https://github.com/mikevillarroel/tendiemaker/releases/tag/v1.0.9) turns a video into a .tendies wallpaper file on iOS 17 or later. This classic edition keeps the original bundle ID. [Version 1.1.2](https://github.com/mikevillarroel/tendiemaker/releases/tag/v1.1.2) uses a different ID and installs separately. Export your work before switching.
 
 [Liq2048 2.0.1](https://github.com/sobhanmohammadi-dev/liq2048/releases/tag/v2.0.1) is a number puzzle with bouncing droplets. Play solo on iOS 13 or later, or allow local network access for a Battle match on the same Wi-Fi.
+
+Pocket Chess requires iOS 17 or later. You can play on one phone or host a match over local Wi-Fi. Direct Match requires iOS 26, an iPhone 12 or newer and a signing profile with Wi-Fi Aware support. See the [developer’s setup guide](https://github.com/Usle/pocket-chess/blob/v1.3.0/README.md). BlockBreak requires iOS 13 or later.
 
 [Tomomix 1.5, build 12](https://github.com/Salvichito/tomomix/releases/tag/v1.5-build12) requires iOS 18 or later. The [developer’s feed](https://raw.githubusercontent.com/Salvichito/tomomix/main/apps.json) supports AltStore and SideStore. Signing the app and widget uses two App IDs. A shared App Group lets the widget read pet updates. Local network access connects nearby pets and Photos access saves screenshots. The app can fetch updates in the background.
 
@@ -70,7 +72,7 @@ New to the collection in 1.4.0 are **Helio** for Reddit, **NEFORUM** for cross-p
 | [Tools](APPS.md#tools) | 188 | TwinDesk, iSH, ServerBox, UTM SE |
 | [Media](APPS.md#media) | 83 | Mornye, RawLab, Jellify, Streamyfin |
 | [Reading](APPS.md#reading) | 33 | Saber, Anx Reader, Git Writer, LightRead |
-| [Games](APPS.md#games) | 77 | Delta, PPSSPP, osu!, ScummVM |
+| [Games](APPS.md#games) | 79 | Delta, PPSSPP, osu!, ScummVM |
 | [Social](APPS.md#social) | 44 | Session, Thunder, Rocket.Chat, Flectar Mail |
 
 [See every app, version, minimum iOS and developer link](APPS.md) or [browse the latest additions](https://modules.bradytachy.com/apps/?new=1). I check for new apps hourly and review existing listings daily for releases from their developers. A new build may stay on hold while I check a changed download or compatibility requirement.
@@ -117,6 +119,8 @@ The original [DD-Remote icon](https://github.com/ybblab/DD-Remote/blob/v0.5.1/co
 The original [Tsdm Client icon](https://github.com/Carinoasd/tsdm_client/blob/v1.71.1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60%402x.png) comes from the iPhone release. Copyright © 2023 realth000 and © 2026 Carinoasd. See the [MIT license](https://github.com/Carinoasd/tsdm_client/blob/v1.71.1/LICENSE) and [full notice](https://modules.bradytachy.com/apps/#tsdm-artwork).
 
 The [MemeDock icon](https://github.com/grtsinry43/MemeDock/blob/v0.3.0/apps/linux/data/icons/hicolor/scalable/apps/com.grtsinry43.memedock.svg) comes from the iPhone build. Its [icon generator](https://github.com/grtsinry43/MemeDock/blob/v0.3.0/tools/ios/make-assets.sh) uses the shared artwork. Copyright © 2026 grtsinry43. See the [MIT license](https://github.com/grtsinry43/MemeDock/blob/v0.3.0/LICENSE) and [full notice](https://modules.bradytachy.com/apps/#memedock-artwork).
+
+The [Pocket Chess icon by Usle](https://modules.bradytachy.com/apps/#pocket-chess-artwork) comes from the [original artwork](https://github.com/Usle/pocket-chess/blob/v1.3.0/PocketChess/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png) under the [MIT license](https://github.com/Usle/pocket-chess/blob/v1.3.0/LICENSE). The [BlockBreak icon by justacalico](https://modules.bradytachy.com/apps/#blockbreak-artwork) comes from the [original artwork](https://github.com/justacalico/blockbreak/blob/v0.1.1/assets/icon/icon.svg) under [AGPLv3](https://github.com/justacalico/blockbreak/blob/v0.1.1/LICENSE).
 
 The [Tomomix icon](https://modules.bradytachy.com/apps/#tomomix-artwork) by fluorescente comes from the original iPhone build. See the [icon source](https://github.com/Salvichito/tomomix/tree/v1.5-build12/TamaEmu/Resources/TamaEmu.icon), [GPLv3 license](https://github.com/Salvichito/tomomix/blob/v1.5-build12/LICENSE) and [credits](https://github.com/Salvichito/tomomix/blob/v1.5-build12/NOTICE.md).
 

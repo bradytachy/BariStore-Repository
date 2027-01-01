@@ -1,10 +1,10 @@
-# All 425 apps in BR4DY App Picks 1.6.20
+# All 427 apps in BR4DY App Picks 1.6.21
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (188)](#tools) · [Media (83)](#media) · [Reading (33)](#reading) · [Games (77)](#games) · [Social (44)](#social)
+[Tools (188)](#tools) · [Media (83)](#media) · [Reading (33)](#reading) · [Games (79)](#games) · [Social (44)](#social)
 
 ## Tools
 
@@ -334,6 +334,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Big Tangle](https://github.com/nearbycoder/big-tangle/releases/tag/v1.1.0) | Untangle a giant ball of twine with a little moth. Requires Metal. | 1.1.0 | 16.0 |
 | [Bisca](https://github.com/matteocallegari26/BiscaGame/releases/tag/v1.4) | Bid on tricks in a pixel-art card game set in an Italian tavern. | 1.4 | 12.0 |
 | [Block Drop](https://github.com/brandonp2412/BlockDrop/releases/tag/v1.0.83) | Arrange falling blocks in a puzzle game with multiple visual themes. | 1.0.83 | 15.0 |
+| [BlockBreak](https://github.com/justacalico/blockbreak/releases/tag/v0.1.1) | Mine blocks, craft pickaxes and unlock 12 biomes. Equip gear to keep mining while the game is closed. | 0.1.1 | 13.0 |
 | [Brarchive](https://github.com/wisebreeze/brarchive-flutter/releases/tag/v2.1.0) | Convert Minecraft Bedrock resource and behavior packs between ZIP, MCPACK and brarchive formats. | 2.1.0 | 13.0 |
 | [CivHaven](https://github.com/bward-dev1/CivHaven/releases/tag/v1.0.0) | Build cities, research technology and explore a new hex map in a turn-based strategy game. | 1.0.0 | 16.0 |
 | [ControlTogether](https://github.com/Crypto90/ControlTogether/releases/tag/v1.4.7) | Share a multiplayer session with invited friends through remote controllers and voice chat. Requires iOS 16 or later. | 1.4.7 | 16.0 |
@@ -378,6 +379,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [PiuLink](https://github.com/ATIpiu/PiuLink-Community/releases/tag/v0.8.6) | Stream games or control your desktop with a PiuLink host. Chinese-language project. | 0.8.6 | 15.0 |
 | [Plastic Board Got Fingered](https://github.com/jjivany/plastic-board-got-fingered/releases/tag/v0.4.0-ultra-3d) | Land fingerboard tricks and chain combos in a skatepark. Start in 2D or switch to a stereoscopic view. | 0.4.0 | 15.0 |
 | [Playport](https://github.com/playportdev/playport/releases/tag/v0.5.0) | Run compatible Windows games you own on iPhone. Requires JIT and companion setup. | 0.5.0 | 26.0 |
+| [Pocket Chess](https://github.com/Usle/pocket-chess/releases/tag/v1.3.0) | Play chess against five AI levels or a friend on one phone or over Wi-Fi. Direct Match needs iOS 26, iPhone 12 or later and Wi-Fi Aware signing. | 1.3.0 | 17.0 |
 | [Pocket8](https://github.com/jevonlipsey/pico-ios/releases/tag/v2.1.0) | Play your PICO-8 cartridges with touch controls and save states. | 2.1.0 | 15.0 |
 | [PPSSPP](https://github.com/hrydgard/ppsspp/releases/tag/v2.0.2) | Play your PSP games with touch controls and save states. Release 2.0.2 shows 20000.2.0. | 20000.2.0 | 15.0 |
 | [Provenance](https://github.com/Provenance-Emu/Provenance/releases/tag/3.3.0) | Organize classic console and handheld games across systems. | 3.3.0 | 16.0 |
