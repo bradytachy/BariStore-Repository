@@ -1,10 +1,10 @@
-# All 381 apps in BR4DY App Picks 1.6.1
+# All 382 apps in BR4DY App Picks 1.6.2
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (180)](#tools) · [Media (80)](#media) · [Reading (31)](#reading) · [Games (48)](#games) · [Social (42)](#social)
+[Tools (180)](#tools) · [Media (80)](#media) · [Reading (31)](#reading) · [Games (48)](#games) · [Social (43)](#social)
 
 ## Tools
 
@@ -381,6 +381,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [FluxDO](https://github.com/Lingyan000/fluxdo/releases/tag/v0.2.33) | Read discussions and follow topics on Linux.do. | 0.2.33 | 15.0 |
 | [Forward Email](https://github.com/forwardemail/mail.forwardemail.net/releases/tag/v1.2.7) | Read and send mail using an existing Forward Email account. | 1.2.7 | 16.0 |
 | [gramX](https://github.com/daveragos/gramx/releases/tag/v1.1.0) | Read the Telegram channels you follow in a single timeline. Requires an account. | 1.1.0 | 15.0 |
+| [Hackers](https://github.com/weiran/Hackers/releases/tag/v5.7.0%2B183) | Read Hacker News with VoiceOver, Dynamic Type and bookmarks. Voting requires an account. Widgets and sharing may need separate signing. | 5.7.0 | 26.0 |
 | [Helio](https://github.com/sozercan/helio/releases/tag/v0.3.0) | Independent Reddit client with keyword filters, translation and thread navigation. No iCloud sync in this build. | 0.3.0 | 26.0 |
 | [Hobo](https://github.com/ashshay/hobo/releases/tag/v2.1.5) | Read Weibo in an independent Flutter client with a translucent interface. | 2.1.5 | 15.0 |
 | [IIT Madras Student Activities](https://github.com/Student-Activities-IITM-BS/student-activities-app/releases/tag/v1.0.0) | Follow student events and activities in the IIT Madras BS community. | 1.0.0 | 13.0 |
