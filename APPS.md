@@ -1,10 +1,10 @@
-# All 421 apps in BR4DY App Picks 1.6.18
+# All 424 apps in BR4DY App Picks 1.6.19
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (188)](#tools) · [Media (83)](#media) · [Reading (33)](#reading) · [Games (73)](#games) · [Social (44)](#social)
+[Tools (188)](#tools) · [Media (83)](#media) · [Reading (33)](#reading) · [Games (76)](#games) · [Social (44)](#social)
 
 ## Tools
 
@@ -275,7 +275,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [SOLBE](https://github.com/shibten/SOLBE/releases/tag/v1.2.2) | Edit photos with simulated film color, grain and paper print effects. | 1.2.2 | 26.0 |
 | [Sonar](https://github.com/can4hou6joeng4/Sonar/releases/tag/v1.0.2) | Play local music, organize playlists and follow synchronized lyrics. | 1.0.2 | 17.0 |
 | [Songloft](https://github.com/songloft-org/songloft/releases/tag/v2.13.17) | Listen to your collection from a self-hosted Songloft server. | 2.13.17 | 15.0 |
-| [Spektra Cam](https://github.com/HLyu3/SpektraCam/releases/tag/v2.2.6) | Shoot photos with film simulations, develop them in a virtual darkroom and export prints to Photos. | 2.2.6 | 18.0 |
+| [Spektra Cam](https://github.com/HLyu3/SpektraCam/releases/tag/v2.2.7) | Edit photos on iOS 17 or later. The film camera, darkroom and HDR require iOS 18. The developer has yet to test iOS 17 on a device. | 2.2.7 | 17.0 |
 | [Stable Action](https://github.com/scienceLabwork/Stable-Action/releases/tag/V1.0.1) | Keep the horizon level while filming. Release 1.0.1 shows 1.0 in the app. | 1.0 | 26.2 |
 | [Streamyfin](https://github.com/streamyfin/streamyfin/releases/tag/v0.56.0) | Play video from Jellyfin 10.10 or newer. Requires iOS 16.4 or later. | 0.56.0 | 16.4 |
 | [SyncTV](https://github.com/synctv-org/synctv-app/releases/tag/v1.1.37) | Watch media together using a compatible SyncTV server. | 1.1.37 | 17.4 |
@@ -339,12 +339,14 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [ControlTogether](https://github.com/Crypto90/ControlTogether/releases/tag/v1.4.7) | Share a multiplayer session with invited friends through remote controllers and voice chat. Requires iOS 16 or later. | 1.4.7 | 16.0 |
 | [Cordite](https://github.com/Bassman8K/cordite/releases/tag/v0.3.1) | Play a single-player tactical shooter with six story chapters and touch or gamepad controls. | 0.3.1 | 15.0 |
 | [CosmoU](https://github.com/Eryski/CosmoU/releases/tag/v0.15.1) | Organize your game library and launch titles in compatible emulators installed separately. | 0.15.1 | 15.0 |
+| [Dandy Drift](https://github.com/AdityaMalu/dandy-drift/releases/tag/v1.8.0) | Draw springy vines to bounce a dandelion through the air. Joining the online leaderboard shares your chosen name, scores and a random player ID. | 1.8.0 | 15.0 |
 | [Dare You](https://github.com/Vakajank-cy/drasiai/releases/tag/v1.3.0) | Create a private room and share its code for online Truth or Dare with friends. Choose English cards when setting up the game. | 1.3.0 | 13.0 |
 | [Decantra](https://github.com/chrisgleissner/decantra/releases/tag/1.5.3) | Pour colored liquids between bottles to sort them, solve puzzles and beat your score. Requires Metal. | 1.5.3 | 15.0 |
 | [Delta](https://deltaemulator.com/) | Play your classic handheld and console games with saves and controller support. | 2.0.1 | 17.4 |
 | [Division 2 Build Tool](https://github.com/Division2BuildTool/division2buildtool.github.io/releases/tag/30.0.0) | Plan loadouts and compare equipment for The Division 2. | 30.0.0 | 14.2 |
 | [Dungeon Master Tool](https://github.com/elymsyr/dungeon-master-tool/releases/tag/stable-v20.0.1) | Build campaign worlds and manage tabletop role-playing sessions offline. | 20.0.1 | 15.0 |
 | [Ebbfall](https://github.com/nearbycoder/ebbfall/releases/tag/v1.0.1) | Command vehicles across a drained seabed in a turn-based tactics campaign. Requires Metal. | 1.0.1 | 16.0 |
+| [Echoes](https://github.com/roshangupta00750/echoes/releases/tag/v1.5) | Dodge the echoes of your previous runs. Local network access supports multiplayer. Sharing a score card may request permission to save it to Photos. | 1.5 | 14.0 |
 | [Empo](https://github.com/mateo-m/empo-app/releases/tag/v0.14.5) | Play your own compatible RPG Maker or PSDK projects. Game files are separate. | 0.14.5 | 17.0 |
 | [ExaTon](https://github.com/RimakiTaema/ExaTon/releases/tag/v1.7.2) | Start and stop your exaroton game servers and check their status from your phone. | 1.7.2 | 15.0 |
 | [Fallout 2 Community Edition](https://github.com/alexbatalov/fallout2-ce/releases/tag/v1.3.0) | Play Fallout 2 with a community engine. Requires your original game files. | 1.3.0 | 11.0 |
@@ -384,6 +386,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [RetroArch](https://www.retroarch.com/?page=platforms) | Organize classic games and use consistent controller settings across systems. | 1.22.2 | 12.0 |
 | [RetroBug](https://github.com/Yebot32/Retro-bug/releases/tag/v0.1.4) | Try your own 32-bit Android games on iPhone with this experimental compatibility layer. | 0.1.4 | 15.0 |
 | [Rift and the Storybook of Life](https://github.com/AieatAssam/letter-game/releases/tag/v2026.12.26.4) | Recover missing words by running and spelling. Requires an A12 chip or newer. The developer states camera, microphone and photos are unused. | 2026.12.26 | 15.0 |
+| [Roads of Europe](https://github.com/Vakajank-cy/europos-keliai/releases/tag/v9.4.0) | Run a transport company, haul cargo and drive buses between European cities. Choose English in the pause menu. | 9.4 | 14.0 |
 | [rustudio](https://github.com/rustudio-org/rustudio/releases/tag/v0.11.5) | Edit and play your own Roblox projects in an independent editor. | 0.11.5 | 15.0 |
 | [SameBoy](https://github.com/LIJI32/SameBoy/releases/tag/v1.0.5) | Play Game Boy and Game Boy Color titles with display filters and rewind. | 1.0.5 | Unknown |
 | [Santa Game](https://github.com/brenocooler98/Santa-Game/releases/tag/v0.1.0) | Play a Christmas arcade game, adjust haptics and save your progress. English, Portuguese and Spanish are available. | 0.1.0 | 12.0 |
