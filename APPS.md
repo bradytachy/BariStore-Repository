@@ -1,10 +1,10 @@
-# All 391 apps in BR4DY App Picks 1.6.11
+# All 392 apps in BR4DY App Picks 1.6.12
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (185)](#tools) · [Media (82)](#media) · [Reading (33)](#reading) · [Games (48)](#games) · [Social (43)](#social)
+[Tools (186)](#tools) · [Media (82)](#media) · [Reading (33)](#reading) · [Games (48)](#games) · [Social (43)](#social)
 
 ## Tools
 
@@ -36,6 +36,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Daak](https://github.com/darshitpp/daak/releases/tag/v0.1.7) | Move photos, files and text between a phone and a computer. | 0.1.7 | 16.0 |
 | [Dabble](https://github.com/nearbycoder/dabble/releases/tag/v1.2.0) | Organize tasks and sync devices directly without a central server. | 1.2.0 | 18.0 |
 | [Davish](https://github.com/2hjaito/davish/releases/tag/v1.21.0) | Connect to your servers in a desktop-style SSH workspace. | 1.21.0 | 16.0 |
+| [DD-Remote](https://github.com/ybblab/DD-Remote/releases/tag/v0.5.1) | Use your iPhone to control your own paired Android device. Requires the DD-Remote Host app on Android. | 0.5.1 | 16.0 |
 | [DeskPeer](https://github.com/Syngnat/deskpeer/releases/tag/v0.1.74) | Use a paired device to reach your own desktop. Needs a compatible host. | 0.1.74 | 16.0 |
 | [Dietry CE](https://github.com/tcriess/dietry/releases/tag/v1.10.5) | Log meals, nutrients and workouts with a self-hosted Dietry server. The iPhone build is experimental. | 1.10.5 | 15.5 |
 | [Doory Offline](https://github.com/abzgif/doory-offline/releases/tag/v0.1.5) | Create and edit graphics offline with local background removal and image upscaling. | 0.1.5 | 15.0 |
@@ -415,7 +416,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [StickerDrawer](https://github.com/MashiroCodfish/StickerDrawer/releases/tag/v1.0) | Use Telegram sticker packs in a custom keyboard. Requires a Telegram account and a shared App Group. | 1.0 | 16.0 |
 | [Thunder](https://github.com/thunder-app/thunder/releases/tag/0.9.1) | Browse Lemmy and PieFed communities in one place. | 0.9.1 | 15.0 |
 | [TiebaFrosted](https://github.com/ashshay/TiebaFrosted/releases/tag/v2.1.1) | Browse Baidu Tieba forum threads with a Chinese-language client. | 2.1.1 | 15.0 |
-| [TiebaPure](https://github.com/infinityf4p/TiebaPure-iOS/releases/tag/v1.5.1) | Browse Baidu Tieba threads and save posts in a Chinese-language client. | 1.5.1 | 16.4 |
+| [TiebaPure](https://github.com/infinityf4p/TiebaPure-iOS/releases/tag/v1.5.2) | Browse Baidu Tieba threads and save posts in a Chinese-language client. | 1.5.2 | 16.4 |
 | [Voyager](https://github.com/aeharding/voyager/releases/tag/2.49.1) | Browse Lemmy and PieFed with multiple accounts and custom gestures. Watch and sharing extensions are untested. | 2.49.1 | 15.0 |
 | [VRCM](https://github.com/vrcm-team/VRCM/releases/tag/1.1.7) | Unofficial VRChat companion with friend filters and account switching. Sign-in required. Check crash reporting before use. | 1.1.7 | 15.3 |
 | [Winston](https://github.com/lo-cafe/winston/releases/tag/v1.1.5) | Read Reddit with a native client. This older build requires Reddit API access. | 1.1.5 | 17.0 |

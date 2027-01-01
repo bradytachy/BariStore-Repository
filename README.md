@@ -2,7 +2,7 @@
 
 I started this because I kept looking for a good BariStore repo and coming up empty. I wanted one place where I could find a useful app, see what it does, and get back to the people who made it. If that sounds familiar, welcome!
 
-**391 iPhone apps in one module** · [Browse with icons](https://modules.bradytachy.com/apps/) · [Full app list](APPS.md) · [Releases](https://github.com/bradytachy/BariStore-Repository/releases/latest)
+**392 iPhone apps in one module** · [Browse with icons](https://modules.bradytachy.com/apps/) · [Full app list](APPS.md) · [Releases](https://github.com/bradytachy/BariStore-Repository/releases/latest)
 
 **Community review archive** · [App Picks 1.2.0 source, MIT license and rebuild steps](app-picks/1.2.0/README.md) · [1.2.0 module](https://modules.bradytachy.com/releases/1.2.0/BR4DY-App-Picks.bsm)
 
@@ -19,11 +19,13 @@ https://modules.bradytachy.com/catalog.json
 3. Choose **BR4DY App Picks**. Review the publisher and permissions, then install and enable the module.
 4. Open **Featured** or **Sources → BR4DY App Picks**. Pick the apps you want. Adding the module leaves app installation up to you.
 
-**Already subscribed?** App Picks 1.6.11 requires BariStore 1.6.8 or later. Go to **Options → Modules → BR4DY App Picks → Update** and review **1.6.11**. Keep your existing subscription, including one saved as `br4dy-modules.pages.dev`. If you're missing apps, update BariStore and scroll down to load the next batch.
+**Already subscribed?** App Picks 1.6.12 requires BariStore 1.6.8 or later. Go to **Options → Modules → BR4DY App Picks → Update** and review **1.6.12**. Keep your existing subscription, including one saved as `br4dy-modules.pages.dev`. If you're missing apps, update BariStore and scroll down to load the next batch.
 
 ## What’s inside
 
-**New in 1.6.11** · [Phoebe 2026.1228.2047](https://github.com/j-roskopf/Phoebe/releases/tag/release/2026.1228.2047) plays local music and streams from Plex, Jellyfin and other compatible servers on iOS 26 or later. Use a trusted network and server because Phoebe allows unencrypted streams. Bluetooth and local network access support device discovery. Location is optional for finding nearby radio stations. [See the listing](https://modules.bradytachy.com/apps/?new=1).
+**New in 1.6.12** · [DD-Remote 0.5.1](https://github.com/ybblab/DD-Remote/releases/tag/v0.5.1) lets you control your own paired Android device from an iPhone running iOS 16 or later. Install DD-Remote Host on Android first. The iPhone controller uses the local network for discovery, the camera to scan a pairing code and Face ID to unlock the remote screen. [TiebaPure 1.5.2](https://github.com/infinityf4p/TiebaPure-iOS/releases/tag/v1.5.2) adds views for replies and drafts. The developer warns that posting, replying and deleting replies through unofficial interfaces can put your account at risk. [See the listing](https://modules.bradytachy.com/apps/?new=1).
+
+[Phoebe 2026.1228.2047](https://github.com/j-roskopf/Phoebe/releases/tag/release/2026.1228.2047) plays local music and streams from Plex, Jellyfin and other compatible servers on iOS 26 or later. Use a trusted network and server because Phoebe allows unencrypted streams. Bluetooth and local network access support device discovery. Location is optional for finding nearby radio stations.
 
 [ZCashflow 1.8.16](https://github.com/TheHolyOneZ/ZCashflow/releases/tag/v1.8.16) helps you track spending, scan receipts and plan budgets on iOS 15 or later. The app supports English. Its camera, Photos and local network prompts are in German. [SOLBE 1.2.1](https://github.com/shibten/SOLBE/releases/tag/v1.2.1) updates the photo editor’s layout on iOS 26 or later.
 
@@ -45,7 +47,7 @@ https://modules.bradytachy.com/catalog.json
 
 [AnnoyingNoise by BR4DY](https://github.com/bradytachy/AnnoyingNoise/releases/tag/v1.0.0) is still available for iOS 17 or later. Swipe to tune a frequency or recall a named preset. Start with the volume low.
 
-Looking for **Sonic**? Open [Sonic by VonBruno](https://apps.apple.com/us/app/sonic-water-eject/id986999895) for tones and Water Eject. This separate App Store link is also in App Picks under **News**. It opens the current store release and is outside the 391 IPA listings.
+Looking for **Sonic**? Open [Sonic by VonBruno](https://apps.apple.com/us/app/sonic-water-eject/id986999895) for tones and Water Eject. This separate App Store link is also in App Picks under **News**. It opens the current store release and is outside the 392 IPA listings.
 
 I used [AppDB](https://appdb.to/) to find leads and ranked eligible third-party projects by GitHub stars, recent iPhone releases and confirmed AppDB matches. Those signals don’t measure installs. I checked English support in app resources, source or developer documentation. Some screens or content may use other languages. Downloads come from the developers.
 
@@ -53,7 +55,7 @@ New to the collection in 1.4.0 are **Helio** for Reddit, **NEFORUM** for cross-p
 
 | Category | Apps | A few to try |
 | --- | ---: | --- |
-| [Tools](APPS.md#tools) | 185 | TwinDesk, iSH, ServerBox, UTM SE |
+| [Tools](APPS.md#tools) | 186 | TwinDesk, iSH, ServerBox, UTM SE |
 | [Media](APPS.md#media) | 82 | Mornye, RawLab, Jellify, Streamyfin |
 | [Reading](APPS.md#reading) | 33 | Saber, Anx Reader, Git Writer, LightRead |
 | [Games](APPS.md#games) | 48 | Delta, PPSSPP, osu!, ScummVM |
@@ -92,6 +94,8 @@ The original [Sumizuri icon](https://github.com/Sumizuri/sumizuri/blob/0.6.0/ios
 The [ZCashflow icon](https://github.com/TheHolyOneZ/ZCashflow/blob/v1.8.16/src-tauri/icons/ios/AppIcon-60x60%402x.png) comes from [ZCashflow 1.8.16](https://github.com/TheHolyOneZ/ZCashflow/tree/v1.8.16) under [GPL v3 or later](https://github.com/TheHolyOneZ/ZCashflow/blob/v1.8.16/LICENSE).
 
 The [Phoebe icon](https://github.com/j-roskopf/Phoebe/blob/release/2026.1228.2047/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/Icon-60%402x.png) comes from the original iPhone release. Copyright © 2026 j-roskopf. Read the [MIT license](https://github.com/j-roskopf/Phoebe/blob/release/2026.1228.2047/LICENSE) or [view the full notice in the directory](https://modules.bradytachy.com/apps/#phoebe-artwork).
+
+The original [DD-Remote icon](https://github.com/ybblab/DD-Remote/blob/v0.5.1/controller/ios/DDRemote/Assets.xcassets/AppIcon.appiconset/AppIcon.png) is copyright 2026 ybblab. See the [Apache 2.0 license](https://github.com/ybblab/DD-Remote/blob/v0.5.1/LICENSE), [NOTICE](https://github.com/ybblab/DD-Remote/blob/v0.5.1/NOTICE) and [full texts in the directory](https://modules.bradytachy.com/apps/#dd-remote-artwork).
 
 The [Peerdeck icon](https://github.com/xheiop/Peerdeck/blob/v1.1.1/assets/icon.png) comes from [xheiop’s Peerdeck 1.1.1](https://github.com/xheiop/Peerdeck/tree/v1.1.1) under [GPL v3](https://github.com/xheiop/Peerdeck/blob/v1.1.1/LICENSE).
 
