@@ -4,8 +4,8 @@
     {
       "id": "com.bradytachy.picks",
       "name": "BR4DY App Picks",
-      "url": "https://modules.bradytachy.com/releases/1.6.6/BR4DY-App-Picks.bsm",
-      "sha256": "5bd4e7b5e99da3ea5d45a6be06ffde2dfff3bf1c1ffc54672f87add2461b5c90"
+      "url": "https://modules.bradytachy.com/releases/1.6.7/BR4DY-App-Picks.bsm",
+      "sha256": "10edd7d640fb99d49ab0335fae6de178ff02d9eeffcc9a70e4d74a2d096a1a21"
     },
     {
       "id": "com.bradytachy.news",
@@ -22,8 +22,8 @@
     {
       "id": "com.bradytachy.reading",
       "name": "Offline Reading",
-      "url": "https://modules.bradytachy.com/releases/1.0.1/Offline-Reading.bsm",
-      "sha256": "63438b373ce1b07dbbf73090325b63666b42da519503f5aeadc43c0c2de9bfac"
+      "url": "https://modules.bradytachy.com/releases/1.0.2/Offline-Reading.bsm",
+      "sha256": "8a72f34fb5b4ef9f69e7a3ed7ea30ec5cf5918374aaffc83398920430e181411"
     },
     {
       "id": "com.bradytachy.gameday",
