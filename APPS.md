@@ -1,10 +1,10 @@
-# All 394 apps in BR4DY App Picks 1.6.14
+# All 395 apps in BR4DY App Picks 1.6.15
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (187)](#tools) · [Media (82)](#media) · [Reading (33)](#reading) · [Games (48)](#games) · [Social (44)](#social)
+[Tools (187)](#tools) · [Media (83)](#media) · [Reading (33)](#reading) · [Games (48)](#games) · [Social (44)](#social)
 
 ## Tools
 
@@ -271,9 +271,10 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [ScaleRemapper](https://github.com/xivilay/scale-remapper/releases/tag/v1.0.0) | Map the white keys of a MIDI keyboard to a chosen scale with an AUv3 effect. | 1.0.0 | 15.0 |
 | [Shaghal](https://github.com/UserJoo9/Shaghal/releases/tag/v1.0.2) | Browse and convert personal audio and video files from folders. | 1.0.2 | 15.0 |
 | [Shazarr](https://github.com/cstaelen/shazarr/releases/tag/v0.3.10) | Identify songs on the go and connect a supported music library manager. | 0.3.10 | 16.0 |
-| [SOLBE](https://github.com/shibten/SOLBE/releases/tag/v1.2.1) | Edit photos with simulated film color, grain and paper print effects. | 1.2.1 | 26.0 |
+| [SOLBE](https://github.com/shibten/SOLBE/releases/tag/v1.2.2) | Edit photos with simulated film color, grain and paper print effects. | 1.2.2 | 26.0 |
 | [Sonar](https://github.com/can4hou6joeng4/Sonar/releases/tag/v1.0.2) | Play local music, organize playlists and follow synchronized lyrics. | 1.0.2 | 17.0 |
 | [Songloft](https://github.com/songloft-org/songloft/releases/tag/v2.13.17) | Listen to your collection from a self-hosted Songloft server. | 2.13.17 | 15.0 |
+| [Spektra Cam](https://github.com/HLyu3/SpektraCam/releases/tag/v2.2.6) | Shoot photos with film simulations, develop them in a virtual darkroom and export prints to Photos. | 2.2.6 | 18.0 |
 | [Stable Action](https://github.com/scienceLabwork/Stable-Action/releases/tag/V1.0.1) | Keep the horizon level while filming. Release 1.0.1 shows 1.0 in the app. | 1.0 | 26.2 |
 | [Streamyfin](https://github.com/streamyfin/streamyfin/releases/tag/v0.56.0) | Play video from Jellyfin 10.10 or newer. Requires iOS 16.4 or later. | 0.56.0 | 16.4 |
 | [SyncTV](https://github.com/synctv-org/synctv-app/releases/tag/v1.1.37) | Watch media together using a compatible SyncTV server. | 1.1.37 | 17.4 |
