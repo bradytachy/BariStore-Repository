@@ -1,10 +1,10 @@
-# All 465 apps in BR4DY App Picks 1.6.37
+# All 466 apps in BR4DY App Picks 1.6.38
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (188)](#tools) · [Media (83)](#media) · [Reading (34)](#reading) · [Games (115)](#games) · [Social (45)](#social)
+[Tools (189)](#tools) · [Media (83)](#media) · [Reading (34)](#reading) · [Games (115)](#games) · [Social (45)](#social)
 
 ## Tools
 
@@ -140,6 +140,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [PulseLoop](https://github.com/saksham2001/PulseLoopiOS/releases/tag/v2.7.0-beta.1) | Track sleep and activity from compatible Bluetooth rings. Beta 2.7.0 shows 2.6.0. | 2.6.0 | 18.0 |
 | [QuantumIDE](https://github.com/Lesorub361/quantum_ide/releases/tag/v2.9.43) | Edit web projects with optional AI assistance in this experimental iPhone code editor. | 2.9.43 | 15.0 |
 | [QuickCover](https://github.com/zxfccmm4/QuickCover/releases/tag/v1.3-10) | Cover personal details in screenshots and photos with colored mosaics and markup tools. | 1.3 | 26.0 |
+| [Readout](https://github.com/leeyenkai/Readout/releases/tag/v0.7.0) | View sensor readings and log routes with optional motion, location, camera and microphone access. Active journeys can use background location. | 0.7.0 | 26.0 |
 | [Relay](https://github.com/elin66alpha/Relay/releases/tag/v0.2.2) | Follow coding tasks and chat with AI agents running on your own computer through Relay. | 0.2.2 | 15.0 |
 | [RelaySync](https://github.com/jakemoura/relaysync/releases/tag/sideload-1.5.13) | View activity from a compatible WHOOP strap and sync selected readings to Apple Health. | 1.5.13 | 17.0 |
 | [Remote Control](https://github.com/Peteroooooooo/remote-control/releases/tag/v1.5.7) | View your computer remotely. Match the desktop and mobile client versions. | 1.5.7 | 16.0 |
@@ -172,7 +173,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [TailMesh](https://github.com/zxfccmm4/TailMesh/releases/tag/v0.7.0) | Headscale management dashboard for monitoring nodes and routes on iOS 26 or later. | 0.7.0 | 26.0 |
 | [Talaria](https://github.com/majorminorlabs/tools-talaria/releases/tag/v0.2.1) | Follow and manage Hermes tasks on your Mac from an iPhone. Requires the companion bridge. | 0.2.1 | 18.0 |
 | [Tamio](https://github.com/zxfccmm4/tamio/releases/tag/v1.1.3) | Work with your own servers using SSH, SFTP and live resource charts. | 1.1.3 | 17.0 |
-| [Tarkh](https://github.com/RubenTorney/tarkh/releases/tag/v2.5.4) | Run compatible AI models locally. Check each model’s memory requirements first. | 2.5.4 | 16.0 |
+| [Tarkh](https://github.com/RubenTorney/tarkh/releases/tag/v2.5.5) | Run compatible AI models locally. Check each model’s memory requirements first. | 2.5.5 | 16.0 |
 | [TendieMaker](https://github.com/mikevillarroel/tendiemaker/releases/tag/v1.0.9) | Build and preview .tendies wallpaper files from video. Classic 1.0.9 build. Newer editions can have a different app ID. | 1.0.9 | 17.0 |
 | [Termoso](https://github.com/termoso/termoso/releases/tag/v0.12.1) | Connect to your own hosts and files over SSH and SFTP from an iPhone. | 0.12.1 | 17.0 |
 | [Tethercam](https://github.com/duhbinci/tethercam/releases/tag/v0.1.19) | Use an iPhone as a USB webcam with the matching Windows or Linux app. | 0.1.19 | 16.0 |
@@ -310,7 +311,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [KoreShelf](https://github.com/GabrieleTrovato01/KoreShelf/releases/tag/v4.0.0) | Browse EPUB and PDF books on a self-hosted KoreShelf server. | 4.0.0 | 14.0 |
 | [Lereader](https://github.com/desire668/Lereader/releases/tag/v1.2.8) | Import TXT and EPUB books and adjust fonts and themes. Saves reading progress locally. | 1.2.8 | 17.0 |
 | [Libra](https://github.com/drjohnasaad/Libra/releases/tag/v1.5) | Find and read free ebooks from public collections on your iPhone. | 1.5 | 18.0 |
-| [LightRead](https://github.com/yzfly/LightRead/releases/tag/ios-v3.3.3) | Read and annotate EPUB and PDF books offline. Installs as 轻阅. Back up your library first. | 3.3.3 | 15.0 |
+| [LightRead](https://github.com/yzfly/LightRead/releases/tag/ios-v3.3.5) | Read and annotate EPUB and PDF books offline. Installs as 轻阅. Back up your library first. | 3.3.5 | 15.0 |
 | [Lumina](https://github.com/MilkFeng/lumina/releases/tag/v0.2.5) | Read EPUB books. Alpha builds may require rebuilding your library. | 0.2.5 | 15.0 |
 | [Origo Reader](https://github.com/miloquinn/origo-reader/releases/tag/v3.3.4%2B261224109) | Read ebooks across devices in a Chinese-language reader. | 3.3.4 | 15.0 |
 | [Panache](https://github.com/SXP-Simon/Panache/releases/tag/v1.30.2) | Turn text and equations into handwritten pages with custom ink and paper. | 1.30.2 | 15.0 |

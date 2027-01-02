@@ -2,7 +2,7 @@
 
 I started this because I kept looking for a good BariStore repo and coming up empty. I wanted one place where I could find a useful app, see what it does, and get back to the people who made it. If that sounds familiar, welcome!
 
-**465 iPhone apps in one module** · [Browse with icons](https://modules.bradytachy.com/apps/) · [Full app list](APPS.md) · [Releases](https://github.com/bradytachy/BariStore-Repository/releases/latest)
+**466 iPhone apps in one module** · [Browse with icons](https://modules.bradytachy.com/apps/) · [Full app list](APPS.md) · [Releases](https://github.com/bradytachy/BariStore-Repository/releases/latest)
 
 **Community review archive** · [App Picks 1.2.0 source, MIT license and rebuild steps](app-picks/1.2.0/README.md) · [1.2.0 module](https://modules.bradytachy.com/releases/1.2.0/BR4DY-App-Picks.bsm)
 
@@ -19,11 +19,17 @@ https://modules.bradytachy.com/catalog.json
 3. Choose **BR4DY App Picks**. Review the publisher and permissions, then install and enable the module.
 4. Open **Featured** or **Sources → BR4DY App Picks**. Pick the apps you want. Adding the module leaves app installation up to you.
 
-**Already subscribed?** App Picks 1.6.37 requires BariStore 1.6.8 or later. Go to **Options → Modules → BR4DY App Picks → Update** and review **1.6.37**. Keep your existing subscription, including one saved as `br4dy-modules.pages.dev`. If you're missing apps, update BariStore and scroll down to load the next batch.
+**Already subscribed?** App Picks 1.6.38 requires BariStore 1.6.8 or later. Go to **Options → Modules → BR4DY App Picks → Update** and review **1.6.38**. Keep your existing subscription, including one saved as `br4dy-modules.pages.dev`. If you're missing apps, update BariStore and scroll down to load the next batch.
 
 ## What’s inside
 
-**New in 1.6.37** · [Mikage Next 0.3.0](https://github.com/Mikage-Next/Mikage-Next/releases/tag/v0.3.0) plays visual novels you own on iPhone and iPad with iOS 16 or later. Bring your own game files. The [developer guide](https://github.com/Mikage-Next/Mikage-Next/blob/v0.3.0/README.en.md) lists compatible engines and experimental features. Re-sign the unsigned app before installing. File sharing and opening files in place are enabled. The app can fetch covers and metadata online. Physical iPhone testing is pending.
+**New in 1.6.38** · [Readout 0.7.0](https://github.com/leeyenkai/Readout/releases/tag/v0.7.0) charts live sensor data and records routes on iPhone with iOS 26 or later. Re-sign the unsigned build before installing. Some readings need motion, camera, microphone or location access. A journey can keep using location in the background. The developer has yet to confirm the earlier crash fix and new features on a physical iPhone.
+
+**Updated apps** · [Tarkh 2.5.5](https://github.com/RubenTorney/tarkh/releases/tag/v2.5.5), [LightRead 3.3.5](https://github.com/yzfly/LightRead/releases/tag/ios-v3.3.5).
+
+Skip [MoviePilot 2.3.0](https://github.com/jxxghp/MoviePilot-App/releases/tag/v2.3.0) and [Hitfinity 2.0.1](https://github.com/RootSebastian/Hitfinity/releases/tag/v2.0.1). The files changed at their original URLs and no longer match the signed sizes or SHA-256 values.
+
+**Earlier in 1.6.37** · [Mikage Next 0.3.0](https://github.com/Mikage-Next/Mikage-Next/releases/tag/v0.3.0) plays visual novels you own on iPhone and iPad with iOS 16 or later. Bring your own game files. The [developer guide](https://github.com/Mikage-Next/Mikage-Next/blob/v0.3.0/README.en.md) lists compatible engines and experimental features. Re-sign the unsigned app before installing. File sharing and opening files in place are enabled. The app can fetch covers and metadata online. Physical iPhone testing is pending.
 
 **Updated apps** · [T-Box 2.3.3](https://github.com/maniac75/t-box-for-torbox/releases/tag/v2.3.3), [Empo 0.15.1](https://github.com/mateo-m/empo-app/releases/tag/v0.15.1), [Everyfin 0.17.0](https://github.com/ungodlyhour/everyfin/releases/tag/v0.17.0).
 
@@ -125,7 +131,7 @@ New to the collection in 1.4.0 are **Helio** for Reddit, **NEFORUM** for cross-p
 
 | Category | Apps | A few to try |
 | --- | ---: | --- |
-| [Tools](APPS.md#tools) | 188 | TwinDesk, iSH, ServerBox, UTM SE |
+| [Tools](APPS.md#tools) | 189 | TwinDesk, iSH, ServerBox, UTM SE |
 | [Media](APPS.md#media) | 83 | Mornye, RawLab, Jellify, Streamyfin |
 | [Reading](APPS.md#reading) | 34 | Saber, Anx Reader, Git Writer, LightRead |
 | [Games](APPS.md#games) | 115 | Delta, PPSSPP, osu!, ScummVM |
@@ -175,6 +181,8 @@ The original [DD-Remote icon](https://github.com/ybblab/DD-Remote/blob/v0.5.1/co
 The original [Tsdm Client icon](https://github.com/Carinoasd/tsdm_client/blob/v1.71.1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60%402x.png) comes from the iPhone release. Copyright © 2023 realth000 and © 2026 Carinoasd. See the [MIT license](https://github.com/Carinoasd/tsdm_client/blob/v1.71.1/LICENSE) and [full notice](https://modules.bradytachy.com/apps/#tsdm-artwork).
 
 The [MemeDock icon](https://github.com/grtsinry43/MemeDock/blob/v0.3.0/apps/linux/data/icons/hicolor/scalable/apps/com.grtsinry43.memedock.svg) comes from the iPhone build. Its [icon generator](https://github.com/grtsinry43/MemeDock/blob/v0.3.0/tools/ios/make-assets.sh) uses the shared artwork. Copyright © 2026 grtsinry43. See the [MIT license](https://github.com/grtsinry43/MemeDock/blob/v0.3.0/LICENSE) and [full notice](https://modules.bradytachy.com/apps/#memedock-artwork).
+
+The [Readout icon](https://modules.bradytachy.com/apps/#Readout-artwork) by Lee Yen Kai comes from the [iPhone release](https://github.com/leeyenkai/Readout/releases/tag/v0.7.0). We decoded the app icon to standard PNG for display. See the [developer’s preview](https://github.com/leeyenkai/Readout/blob/v0.7.0/docs/assets/icon.png), [project guide](https://github.com/leeyenkai/Readout/blob/v0.7.0/README.md) and [MIT license](https://github.com/leeyenkai/Readout/blob/v0.7.0/LICENSE).
 
 The [Mikage Next icon](https://modules.bradytachy.com/apps/#Mikage-Next-artwork) by Mikage-Next is the unchanged [original PNG](https://github.com/Mikage-Next/Mikage-Next/blob/v0.3.0/docs/source/icon.png) used in the [developer feed](https://raw.githubusercontent.com/Mikage-Next/Mikage-Next/source/apps.json). See the [GPL-3.0-or-later license](https://github.com/Mikage-Next/Mikage-Next/blob/v0.3.0/LICENSE) and [runtime notices](https://github.com/Mikage-Next/Mikage-Next/blob/v0.3.0/README.en.md).
 
