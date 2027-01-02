@@ -2,7 +2,7 @@
 
 I started this because I kept looking for a good BariStore repo and coming up empty. I wanted one place where I could find a useful app, see what it does, and get back to the people who made it. If that sounds familiar, welcome!
 
-**432 iPhone apps in one module** · [Browse with icons](https://modules.bradytachy.com/apps/) · [Full app list](APPS.md) · [Releases](https://github.com/bradytachy/BariStore-Repository/releases/latest)
+**437 iPhone apps in one module** · [Browse with icons](https://modules.bradytachy.com/apps/) · [Full app list](APPS.md) · [Releases](https://github.com/bradytachy/BariStore-Repository/releases/latest)
 
 **Community review archive** · [App Picks 1.2.0 source, MIT license and rebuild steps](app-picks/1.2.0/README.md) · [1.2.0 module](https://modules.bradytachy.com/releases/1.2.0/BR4DY-App-Picks.bsm)
 
@@ -19,17 +19,27 @@ https://modules.bradytachy.com/catalog.json
 3. Choose **BR4DY App Picks**. Review the publisher and permissions, then install and enable the module.
 4. Open **Featured** or **Sources → BR4DY App Picks**. Pick the apps you want. Adding the module leaves app installation up to you.
 
-**Already subscribed?** App Picks 1.6.24 requires BariStore 1.6.8 or later. Go to **Options → Modules → BR4DY App Picks → Update** and review **1.6.24**. Keep your existing subscription, including one saved as `br4dy-modules.pages.dev`. If you're missing apps, update BariStore and scroll down to load the next batch.
+**Already subscribed?** App Picks 1.6.25 requires BariStore 1.6.8 or later. Go to **Options → Modules → BR4DY App Picks → Update** and review **1.6.25**. Keep your existing subscription, including one saved as `br4dy-modules.pages.dev`. If you're missing apps, update BariStore and scroll down to load the next batch.
 
 ## What’s inside
 
-**New in 1.6.24** · [OpenTrail 1.0.11](https://github.com/dannyheskett/opentrail/releases/tag/release-11) puts you in charge of a wagon party. [Flag Guesser 1.0.0](https://github.com/VinceRanches/flag-guesser/releases/tag/v1.0.0) tests your knowledge of 195 flags. [Plastic Board Got Fingered 0.5.0](https://github.com/jjivany/plastic-board-got-fingered/releases/tag/v0.5.0) adds a park builder and replays.
+**New in 1.6.25** · Five games by Dan Heskett for iOS 15 or later.
+
+- [openrackem 1.0.44](https://github.com/dannyheskett/openrackem/releases/tag/release-44) · Arrange ten cards in ascending order against the computer. Online rooms require a player name.
+- [opencheckers 1.0.20](https://github.com/dannyheskett/opencheckers/releases/tag/release-20) · Play American checkers against the computer. Jump opposing pieces and crown your own.
+- [openjack 1.0.19](https://github.com/dannyheskett/openjack/releases/tag/release-19) · Play blackjack against the dealer and track hands won or lost, with no betting.
+- [openpairs 1.0.11](https://github.com/dannyheskett/openpairs/releases/tag/release-11) · Flip cards to match pairs at your own pace, without a timer or score.
+- [opensweeper 1.0.24](https://github.com/dannyheskett/opensweeper/releases/tag/release-24) · Reveal safe squares and flag hidden mines using the numbers on the board.
+
+All five developer builds come signed and may need re-signing. Installation on a physical iPhone is untested.
+
+**Download on hold** · Skip [Plastic Board Got Fingered 0.5.0](https://github.com/jjivany/plastic-board-got-fingered/releases/tag/v0.5.0). The developer replaced the file at the same address. Its size and SHA-256 changed. App Picks still requires the original file.
 
 [TendieMaker 1.0.9](https://github.com/mikevillarroel/tendiemaker/releases/tag/v1.0.9) turns a video into a .tendies wallpaper file on iOS 17 or later. This classic edition keeps the original bundle ID. [Version 1.1.2](https://github.com/mikevillarroel/tendiemaker/releases/tag/v1.1.2) uses a different ID and installs separately. Export your work before switching.
 
 [Liq2048 2.0.1](https://github.com/sobhanmohammadi-dev/liq2048/releases/tag/v2.0.1) is a number puzzle with bouncing droplets. Play solo on iOS 13 or later, or allow local network access for a Battle match on the same Wi-Fi.
 
-OpenTrail requires iOS 15 or later. The developer’s release-11 comes signed and may need re-signing. Installation on a physical iPhone is untested. Flag Guesser requires iOS 17 or later. In Plastic Board Got Fingered, the developer calls version 0.5.0 the 5.0 edition. Its online menu offers optional IRC connections for multiplayer and sharing parks.
+OpenTrail requires iOS 15 or later. The developer’s release-11 comes signed and may need re-signing. Installation on a physical iPhone is untested. Flag Guesser requires iOS 17 or later. In Plastic Board Got Fingered, the developer calls version 0.5.0 the 5.0 edition. Its online menu offers optional IRC connections for multiplayer and sharing parks. The replacement download is on hold.
 
 openblocks requires iOS 15 or later. The developer publishes version 1.0.89 as [release-89](https://github.com/dannyheskett/openblocks/releases/tag/release-89). The iPhone build comes signed and may need re-signing. Installation on a physical iPhone is untested.
 
@@ -78,7 +88,7 @@ New to the collection in 1.4.0 are **Helio** for Reddit, **NEFORUM** for cross-p
 | [Tools](APPS.md#tools) | 188 | TwinDesk, iSH, ServerBox, UTM SE |
 | [Media](APPS.md#media) | 83 | Mornye, RawLab, Jellify, Streamyfin |
 | [Reading](APPS.md#reading) | 33 | Saber, Anx Reader, Git Writer, LightRead |
-| [Games](APPS.md#games) | 84 | Delta, PPSSPP, osu!, ScummVM |
+| [Games](APPS.md#games) | 89 | Delta, PPSSPP, osu!, ScummVM |
 | [Social](APPS.md#social) | 44 | Session, Thunder, Rocket.Chat, Flectar Mail |
 
 [See every app, version, minimum iOS and developer link](APPS.md) or [browse the latest additions](https://modules.bradytachy.com/apps/?new=1). I check for new apps hourly and review existing listings daily for releases from their developers. A new build may stay on hold while I check a changed download or compatibility requirement.
@@ -125,6 +135,14 @@ The original [DD-Remote icon](https://github.com/ybblab/DD-Remote/blob/v0.5.1/co
 The original [Tsdm Client icon](https://github.com/Carinoasd/tsdm_client/blob/v1.71.1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60%402x.png) comes from the iPhone release. Copyright © 2023 realth000 and © 2026 Carinoasd. See the [MIT license](https://github.com/Carinoasd/tsdm_client/blob/v1.71.1/LICENSE) and [full notice](https://modules.bradytachy.com/apps/#tsdm-artwork).
 
 The [MemeDock icon](https://github.com/grtsinry43/MemeDock/blob/v0.3.0/apps/linux/data/icons/hicolor/scalable/apps/com.grtsinry43.memedock.svg) comes from the iPhone build. Its [icon generator](https://github.com/grtsinry43/MemeDock/blob/v0.3.0/tools/ios/make-assets.sh) uses the shared artwork. Copyright © 2026 grtsinry43. See the [MIT license](https://github.com/grtsinry43/MemeDock/blob/v0.3.0/LICENSE) and [full notice](https://modules.bradytachy.com/apps/#memedock-artwork).
+
+Dan Heskett made the icons for these five games. Each link includes the original artwork source and notice.
+
+- [openrackem icon](https://modules.bradytachy.com/apps/#openrackem-artwork) · [MIT license](https://github.com/dannyheskett/openrackem/blob/release-44/LICENSE) · [Project notices](https://github.com/dannyheskett/openrackem/blob/release-44/NOTICE)
+- [opencheckers icon](https://modules.bradytachy.com/apps/#opencheckers-artwork) · [MIT license](https://github.com/dannyheskett/opencheckers/blob/release-20/LICENSE) · [Project notices](https://github.com/dannyheskett/opencheckers/blob/release-20/NOTICE)
+- [openjack icon](https://modules.bradytachy.com/apps/#openjack-artwork) · [MIT license](https://github.com/dannyheskett/openjack/blob/release-19/LICENSE) · [Project notices](https://github.com/dannyheskett/openjack/blob/release-19/NOTICE)
+- [openpairs icon](https://modules.bradytachy.com/apps/#openpairs-artwork) · [MIT license](https://github.com/dannyheskett/openpairs/blob/release-11/LICENSE) · [Project notices](https://github.com/dannyheskett/openpairs/blob/release-11/NOTICE)
+- [opensweeper icon](https://modules.bradytachy.com/apps/#opensweeper-artwork) · [MIT license](https://github.com/dannyheskett/opensweeper/blob/release-24/LICENSE) · [Project notices](https://github.com/dannyheskett/opensweeper/blob/release-24/NOTICE)
 
 The [OpenTrail icon](https://modules.bradytachy.com/apps/#opentrail-artwork) by Dan Heskett is part of the modern artwork under the [MIT license](https://github.com/dannyheskett/opentrail/blob/release-11/LICENSE). The developer publishes the original game content under [separate permission](https://github.com/dannyheskett/opentrail/blob/release-11/NOTICE). The [Flag Guesser icon](https://modules.bradytachy.com/apps/#flag-guesser-artwork) by Vince Ranches uses the [MIT license](https://github.com/VinceRanches/flag-guesser/blob/v1.0.0/LICENSE). See the updated [Plastic Board Got Fingered icon](https://modules.bradytachy.com/apps/#game-18-1617-artwork) and [GPLv3 license](https://github.com/jjivany/plastic-board-got-fingered/blob/v0.5.0/LICENSE).
 

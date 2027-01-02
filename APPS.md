@@ -1,10 +1,10 @@
-# All 432 apps in BR4DY App Picks 1.6.24
+# All 437 apps in BR4DY App Picks 1.6.25
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (188)](#tools) · [Media (83)](#media) · [Reading (33)](#reading) · [Games (84)](#games) · [Social (44)](#social)
+[Tools (188)](#tools) · [Media (83)](#media) · [Reading (33)](#reading) · [Games (89)](#games) · [Social (44)](#social)
 
 ## Tools
 
@@ -371,16 +371,21 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [NS Vault](https://github.com/GuLu-Mi/NSVault/releases/tag/v0.6.0) | Track Switch game cartridges, purchase prices and wish lists. | 0.6.0 | 18.0 |
 | [OGPlay](https://github.com/poping520/OGPlay/releases/tag/0.7.0) | Run compatible older Android games from your own APK files. | 0.7.0 | 14.0 |
 | [openblocks](https://github.com/dannyheskett/openblocks/releases/tag/release-89) | Tap to rotate, drag to move and flick down to drop pieces in a falling-block puzzle. This signed build may require re-signing. | 1.0.89 | 15.0 |
+| [opencheckers](https://github.com/dannyheskett/opencheckers/releases/tag/release-20) | Play American checkers against the computer. Jump opposing pieces and crown your own. The signed build may need re-signing. | 1.0.20 | 15.0 |
 | [OpenD2K](https://github.com/OpenD2K/opend2k/releases/tag/v0.0.8) | Strategy game engine that requires the original Dune 2000 files from a copy you own. | 0.0.8 | 17.0 |
+| [openjack](https://github.com/dannyheskett/openjack/releases/tag/release-19) | Play blackjack against the dealer and track hands won or lost, with no betting. The signed build may need re-signing. | 1.0.19 | 15.0 |
 | [OpenKlondike](https://github.com/dannyheskett/openklondike/releases/tag/release-28) | Play classic Klondike solitaire with touch controls, scoring and resumable games. | 1.0.28 | 15.0 |
+| [openpairs](https://github.com/dannyheskett/openpairs/releases/tag/release-11) | Flip cards to match pairs at your own pace, without a timer or score. The signed build may need re-signing. | 1.0.11 | 15.0 |
+| [openrackem](https://github.com/dannyheskett/openrackem/releases/tag/release-44) | Arrange ten cards in ascending order against the computer. Online rooms require a player name. The signed build may need re-signing. | 1.0.44 | 15.0 |
 | [OpenStarbound Mobile](https://github.com/RohanBhattacharyya/oSBM/releases/tag/v1.1) | Run a mobile port of OpenStarbound with the game data from your own copy of Starbound. | 1.1 | 17.5 |
+| [opensweeper](https://github.com/dannyheskett/opensweeper/releases/tag/release-24) | Reveal safe squares and flag hidden mines using the numbers on the board. The signed build may need re-signing. | 1.0.24 | 15.0 |
 | [OpenTrail](https://github.com/dannyheskett/opentrail/releases/tag/release-11) | Manage supplies, cross rivers and guide a wagon party west using touch controls. The signed iPhone build may need re-signing. | 1.0.11 | 15.0 |
 | [osu!](https://github.com/ppy/osu/releases/tag/2026.1231.0-lazer) | Tap and slide along to beatmaps. Build 2026.1231.0-lazer shows version 1.0. | 1.0 | 15.0 |
 | [Overwound](https://github.com/AieatAssam/overwound/releases/tag/v2026.12.27.1) | Layer instruments on different beats and collect rewards as their rhythms line up. Requires Metal. | 2026.12.27 | 15.0 |
 | [Pallanguzhi](https://github.com/pravinkumarravi/pallanguzhi/releases/tag/v1.2.1) | Play a traditional Tamil mancala game against the computer or a friend. | 1.2.1 | 15.0 |
 | [PepoMote](https://github.com/PepoTechYT/PepoMote/releases/tag/v1.13.3) | Use your phone as a motion controller for supported desktop emulators. | 1.13.3 | 15.0 |
 | [PiuLink](https://github.com/ATIpiu/PiuLink-Community/releases/tag/v0.8.6) | Stream games or control your desktop with a PiuLink host. Chinese-language project. | 0.8.6 | 15.0 |
-| [Plastic Board Got Fingered](https://github.com/jjivany/plastic-board-got-fingered/releases/tag/v0.5.0) | Land fingerboard tricks and chain combos in a skatepark. Start in 2D or switch to a stereoscopic view. | 0.5.0 | 15.0 |
+| [Plastic Board Got Fingered](https://github.com/jjivany/plastic-board-got-fingered/releases/tag/v0.5.0) | Fingerboarding game. Skip this download. The developer replaced the file for 0.5.0 and the new file does not match the verified SHA-256. | 0.5.0 | 15.0 |
 | [Playport](https://github.com/playportdev/playport/releases/tag/v0.5.0) | Run compatible Windows games you own on iPhone. Requires JIT and companion setup. | 0.5.0 | 26.0 |
 | [Pocket Chess](https://github.com/Usle/pocket-chess/releases/tag/v1.3.0) | Play chess against five AI levels or a friend on one phone or over Wi-Fi. Direct Match needs iOS 26, iPhone 12 or later and Wi-Fi Aware signing. | 1.3.0 | 17.0 |
 | [Pocket8](https://github.com/jevonlipsey/pico-ios/releases/tag/v2.1.0) | Play your PICO-8 cartridges with touch controls and save states. | 2.1.0 | 15.0 |
