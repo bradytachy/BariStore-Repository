@@ -2,7 +2,7 @@
 
 I started this because I kept looking for a good BariStore repo and coming up empty. I wanted one place where I could find a useful app, see what it does, and get back to the people who made it. If that sounds familiar, welcome!
 
-**457 iPhone apps in one module** · [Browse with icons](https://modules.bradytachy.com/apps/) · [Full app list](APPS.md) · [Releases](https://github.com/bradytachy/BariStore-Repository/releases/latest)
+**458 iPhone apps in one module** · [Browse with icons](https://modules.bradytachy.com/apps/) · [Full app list](APPS.md) · [Releases](https://github.com/bradytachy/BariStore-Repository/releases/latest)
 
 **Community review archive** · [App Picks 1.2.0 source, MIT license and rebuild steps](app-picks/1.2.0/README.md) · [1.2.0 module](https://modules.bradytachy.com/releases/1.2.0/BR4DY-App-Picks.bsm)
 
@@ -19,11 +19,13 @@ https://modules.bradytachy.com/catalog.json
 3. Choose **BR4DY App Picks**. Review the publisher and permissions, then install and enable the module.
 4. Open **Featured** or **Sources → BR4DY App Picks**. Pick the apps you want. Adding the module leaves app installation up to you.
 
-**Already subscribed?** App Picks 1.6.30 requires BariStore 1.6.8 or later. Go to **Options → Modules → BR4DY App Picks → Update** and review **1.6.30**. Keep your existing subscription, including one saved as `br4dy-modules.pages.dev`. If you're missing apps, update BariStore and scroll down to load the next batch.
+**Already subscribed?** App Picks 1.6.31 requires BariStore 1.6.8 or later. Go to **Options → Modules → BR4DY App Picks → Update** and review **1.6.31**. Keep your existing subscription, including one saved as `br4dy-modules.pages.dev`. If you're missing apps, update BariStore and scroll down to load the next batch.
 
 ## What’s inside
 
-**New in 1.6.30** · [EMBERLINE 0.8.0](https://github.com/1446525/emberline/releases/tag/v0.8.0) lets you explore Port Caligo on foot or drive 36 vehicles. The native iPhone build supports touch controls and controllers. It requires iOS 17 or later, Metal and re-signing. This [milestone build](https://github.com/1446525/emberline/blob/v0.8.0/docs/NATIVE_IOS.md) has no missions, audio or saves. Physical iPhone testing is pending.
+**New in 1.6.31** · [NULLROUTE 0.2.0](https://github.com/jesseaims/nullroute/releases/tag/v0.2.0) is an offline idle game for iOS 18 or later. Start with one laptop, upgrade your rigs and earn badges as you play. The game supports English and Italian, local save backups and file sharing. The unsigned iPhone build requires re-signing. Physical iPhone testing is pending.
+
+**Earlier in 1.6.30** · [EMBERLINE 0.8.0](https://github.com/1446525/emberline/releases/tag/v0.8.0) lets you explore Port Caligo on foot or drive 36 vehicles. The native iPhone build supports touch controls and controllers. It requires iOS 17 or later, Metal and re-signing. This [milestone build](https://github.com/1446525/emberline/blob/v0.8.0/docs/NATIVE_IOS.md) has no missions, audio or saves. Physical iPhone testing is pending.
 
 **Earlier in 1.6.29** · [RChat 0.9.2](https://github.com/RobbyV2/RChat/releases/tag/0.9.2) brings threaded conversations, voice channels and video calls to a self-hosted RChat server. You need a server address, iOS 16.4 or later and Metal. Calls can use the microphone and camera. Local servers can request local network access. The developer’s sideload build includes a share extension. Signing can affect sharing. Physical iPhone testing is pending.
 
@@ -96,7 +98,7 @@ New to the collection in 1.4.0 are **Helio** for Reddit, **NEFORUM** for cross-p
 | [Tools](APPS.md#tools) | 188 | TwinDesk, iSH, ServerBox, UTM SE |
 | [Media](APPS.md#media) | 83 | Mornye, RawLab, Jellify, Streamyfin |
 | [Reading](APPS.md#reading) | 33 | Saber, Anx Reader, Git Writer, LightRead |
-| [Games](APPS.md#games) | 108 | Delta, PPSSPP, osu!, ScummVM |
+| [Games](APPS.md#games) | 109 | Delta, PPSSPP, osu!, ScummVM |
 | [Social](APPS.md#social) | 45 | Session, Thunder, Rocket.Chat, Flectar Mail |
 
 [See every app, version, minimum iOS and developer link](APPS.md) or [browse the latest additions](https://modules.bradytachy.com/apps/?new=1). I check for new apps hourly and review existing listings daily for releases from their developers. A new build may stay on hold while I check a changed download or compatibility requirement.
@@ -143,6 +145,8 @@ The original [DD-Remote icon](https://github.com/ybblab/DD-Remote/blob/v0.5.1/co
 The original [Tsdm Client icon](https://github.com/Carinoasd/tsdm_client/blob/v1.71.1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60%402x.png) comes from the iPhone release. Copyright © 2023 realth000 and © 2026 Carinoasd. See the [MIT license](https://github.com/Carinoasd/tsdm_client/blob/v1.71.1/LICENSE) and [full notice](https://modules.bradytachy.com/apps/#tsdm-artwork).
 
 The [MemeDock icon](https://github.com/grtsinry43/MemeDock/blob/v0.3.0/apps/linux/data/icons/hicolor/scalable/apps/com.grtsinry43.memedock.svg) comes from the iPhone build. Its [icon generator](https://github.com/grtsinry43/MemeDock/blob/v0.3.0/tools/ios/make-assets.sh) uses the shared artwork. Copyright © 2026 grtsinry43. See the [MIT license](https://github.com/grtsinry43/MemeDock/blob/v0.3.0/LICENSE) and [full notice](https://modules.bradytachy.com/apps/#memedock-artwork).
+
+The [NULLROUTE icon](https://modules.bradytachy.com/apps/#NULLROUTE-artwork) by jesseaims is available under [CC0 1.0](https://github.com/jesseaims/nullroute/blob/v0.2.0/CREDITS.md). See the [original icon](https://github.com/jesseaims/nullroute/blob/v0.2.0/assets/icons/icon.png), [game release](https://github.com/jesseaims/nullroute/releases/tag/v0.2.0) and [GPL-3.0 license for the code](https://github.com/jesseaims/nullroute/blob/v0.2.0/LICENSE).
 
 The [EMBERLINE icon](https://modules.bradytachy.com/apps/#EMBERLINE-artwork) by the Port Caligo contributors comes from the native iPhone build. See the [original icon](https://github.com/1446525/emberline/blob/v0.8.0/ios-native/Emberline/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png) and [MIT license](https://github.com/1446525/emberline/blob/v0.8.0/LICENSE).
 
