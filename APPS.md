@@ -1,10 +1,10 @@
-# All 466 apps in BR4DY App Picks 1.6.38
+# All 467 apps in BR4DY App Picks 1.6.39
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (189)](#tools) · [Media (83)](#media) · [Reading (34)](#reading) · [Games (115)](#games) · [Social (45)](#social)
+[Tools (189)](#tools) · [Media (83)](#media) · [Reading (34)](#reading) · [Games (116)](#games) · [Social (45)](#social)
 
 ## Tools
 
@@ -37,7 +37,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Dabble](https://github.com/nearbycoder/dabble/releases/tag/v1.2.0) | Organize tasks and sync devices directly without a central server. | 1.2.0 | 18.0 |
 | [Davish](https://github.com/2hjaito/davish/releases/tag/v1.21.0) | Connect to your servers in a desktop-style SSH workspace. | 1.21.0 | 16.0 |
 | [DD-Remote](https://github.com/ybblab/DD-Remote/releases/tag/v0.5.1) | Use your iPhone to control your own paired Android device. Requires the DD-Remote Host app on Android. | 0.5.1 | 16.0 |
-| [DeskPeer](https://github.com/Syngnat/deskpeer/releases/tag/v0.1.75) | Use a paired device to reach your own desktop. Needs a compatible host. | 0.1.75 | 16.0 |
+| [DeskPeer](https://github.com/Syngnat/deskpeer/releases/tag/v0.1.76) | Use a paired device to reach your own desktop. Needs a compatible host. | 0.1.76 | 16.0 |
 | [Dietry CE](https://github.com/tcriess/dietry/releases/tag/v1.10.5) | Log meals, nutrients and workouts with a self-hosted Dietry server. The iPhone build is experimental. | 1.10.5 | 15.5 |
 | [Doory Offline](https://github.com/abzgif/doory-offline/releases/tag/v0.1.5) | Create and edit graphics offline with local background removal and image upscaling. | 0.1.5 | 15.0 |
 | [Dragon Agent](https://github.com/mamad7202202/dragon-agent-mobile/releases/tag/v1.5.0) | Resume conversations with a configured AI provider and keep reusable notes on your device. | 1.5.0 | 15.0 |
@@ -159,7 +159,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [ServerBox](https://github.com/lollipopkit/ServerBox/releases/tag/v1.0.2304) | Track system health on Linux, Unix and Windows servers. | 1.0.2304 | 15.0 |
 | [Shapecraft](https://github.com/jackharvest/shapecraft/releases/tag/v0.15.2) | Work with 3D models in a local CAD workspace. | 0.15.2 | 15.0 |
 | [ShareGo](https://github.com/MehdiMamas/ShareGo/releases/tag/v2.0.2) | Send a short note between two devices on the same Wi-Fi network using a pairing code. | 2.0.2 | 15.0 |
-| [SlapRF](https://github.com/kaack/SlapRF/releases/tag/v0.6.3) | Track FPV racing laps and section times with compatible timing hardware. | 0.6.3 | 16.0 |
+| [SlapRF](https://github.com/kaack/SlapRF/releases/tag/v0.6.4) | Track FPV racing laps and section times with compatible timing hardware. | 0.6.4 | 16.0 |
 | [Spor](https://github.com/gwj0323/spor-app/releases/tag/v1.5.1) | Plan journeys in Denmark with live departures, platform details and route suggestions. | 1.5.1 | 15.0 |
 | [Sshairy](https://github.com/Marchen-orz/Sshairy/releases/tag/v0.6.1) | Manage your own servers from a mobile SSH client. Check the iOS feature list before setup. | 0.6.1 | 15.0 |
 | [StevePinyin](https://github.com/zxfccmm4/StevePinyin/releases/tag/v3.0.4) | Contact organizer with pinyin annotation, duplicate detection and T9 indexing. | 3.0.4 | 27.0 |
@@ -376,6 +376,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Make No Mistakes](https://github.com/nearbycoder/make-no-mistakes/releases/tag/v2.0.0) | Explore an office tower in a first-person comedy about a night at work. Requires Metal. | 2.0.0 | 16.0 |
 | [MAME4iOS](https://github.com/yoshisuga/MAME4iOS/releases/tag/2022.5) | Play compatible arcade titles with touch controls or a gamepad. Archived 2022 build with MAME 0.250. | 2022.5 | 13.4 |
 | [Margin & Mustard](https://github.com/VeigaPunk/margin-and-mustard/releases/tag/v1.0.1) | Run a supply chain from pasture to profit and keep four departments working together in a corporate satire. | 1.0.1 | 16.0 |
+| [Marks](https://github.com/tvvrgamesmeta-pixel/Marks/releases/tag/1.0.6) | Play a turn-based board game with six types of pieces against bots or other players. Online matches use an account and store moves on Supabase. | 1.0.6 | 14.0 |
 | [Masame](https://github.com/Slymaster/masame/releases/tag/v1.3.1) | Play Go offline, review games and study moves from SGF files. | 1.3.1 | 16.4 |
 | [mdemu](https://github.com/emuforge/mdemu/releases/tag/0.1.2) | Emulate Mega Drive and Genesis games on iPhone. Bring your own legal dumps. Requires Metal. Early build, compatibility varies. | 0.1.2 | 16.0 |
 | [Megamorphic Cube Solver](https://github.com/Zidan15/megamorphic-cube-solver/releases/tag/v1.7.6) | Scan a Mastermorphix puzzle with your camera and follow animated turns to solve it. | 1.7.6 | 13.0 |
@@ -481,7 +482,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Otraku](https://github.com/lotusprey/otraku/releases/tag/v1.14.2) | Track titles and update your AniList watchlist. | 1.14.2 | 15.8.8 |
 | [PiPixiv](https://github.com/darriousliu/PiPixiv/releases/tag/v2.9.3) | Browse artists, illustrations and collections in an independent Pixiv client. | 2.9.3 | 18.0 |
 | [PixAP](https://github.com/Duke486/PixAP/releases/tag/v3.0.4) | Browse Pixiv artwork, creators and novels with a native third-party reader. | 3.0.4 | 26.0 |
-| [Pixiv SwiftUI](https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/tag/v0.17.2) | Browse illustrations, artist profiles and reading lists in an experimental Pixiv client. | 0.17.2 | 17.0 |
+| [Pixiv SwiftUI](https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/tag/v0.18.0) | Browse illustrations, artist profiles and reading lists in an experimental Pixiv client. | 0.18.0 | 17.0 |
 | [RChat](https://github.com/RobbyV2/RChat/releases/tag/0.9.2) | Join a self-hosted RChat server for threaded chats, voice channels and video calls. Requires Metal. | 0.9.2 | 16.4 |
 | [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat.ReactNative/releases/tag/4.80.0) | Join your Rocket.Chat workspace. Push alerts depend on signing and server settings. | 4.80.0 | 16.4 |
 | [Say](https://github.com/svanichkin/say/releases/tag/v3.1.1) | Make peer-to-peer voice and video calls over Yggdrasil. | 3.1.1 | 16.0 |
