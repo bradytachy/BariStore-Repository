@@ -1,10 +1,10 @@
-# All 463 apps in BR4DY App Picks 1.6.35
+# All 464 apps in BR4DY App Picks 1.6.36
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (188)](#tools) · [Media (83)](#media) · [Reading (34)](#reading) · [Games (113)](#games) · [Social (45)](#social)
+[Tools (188)](#tools) · [Media (83)](#media) · [Reading (34)](#reading) · [Games (114)](#games) · [Social (45)](#social)
 
 ## Tools
 
@@ -138,7 +138,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [PrivAI](https://github.com/leonickson1/localLLM/releases/tag/v1.1.0) | Run supported language models on your phone. Models need free storage. | 1.1.0 | 17.0 |
 | [PSLab](https://github.com/fossasia/pslab-app/releases/tag/v4.67.41) | Collect and chart sensor readings with a Pocket Science Lab board. | 4.67.41 | 15.6 |
 | [PulseLoop](https://github.com/saksham2001/PulseLoopiOS/releases/tag/v2.7.0-beta.1) | Track sleep and activity from compatible Bluetooth rings. Beta 2.7.0 shows 2.6.0. | 2.6.0 | 18.0 |
-| [QuantumIDE](https://github.com/Lesorub361/quantum_ide/releases/tag/v2.9.42) | Edit web projects with optional AI assistance in this experimental iPhone code editor. | 2.9.42 | 15.0 |
+| [QuantumIDE](https://github.com/Lesorub361/quantum_ide/releases/tag/v2.9.43) | Edit web projects with optional AI assistance in this experimental iPhone code editor. | 2.9.43 | 15.0 |
 | [QuickCover](https://github.com/zxfccmm4/QuickCover/releases/tag/v1.3-10) | Cover personal details in screenshots and photos with colored mosaics and markup tools. | 1.3 | 26.0 |
 | [Relay](https://github.com/elin66alpha/Relay/releases/tag/v0.2.2) | Follow coding tasks and chat with AI agents running on your own computer through Relay. | 0.2.2 | 15.0 |
 | [RelaySync](https://github.com/jakemoura/relaysync/releases/tag/sideload-1.5.13) | View activity from a compatible WHOOP strap and sync selected readings to Apple Health. | 1.5.13 | 17.0 |
@@ -156,9 +156,9 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [SAND](https://github.com/rohit0709/sand-app/releases/tag/v0.2.0) | Review sleep and activity data from a WHOOP 4.0 or 5.0 strap in this early beta. | 0.2.0 | 15.0 |
 | [Scripta](https://github.com/rizzonicola/Scripta/releases/tag/v1.3.7) | Offline Markdown notebook with optional self-hosted sync. | 1.3.7 | 15.0 |
 | [ServerBox](https://github.com/lollipopkit/ServerBox/releases/tag/v1.0.2304) | Track system health on Linux, Unix and Windows servers. | 1.0.2304 | 15.0 |
-| [Shapecraft](https://github.com/jackharvest/shapecraft/releases/tag/v0.15.1) | Work with 3D models in a local CAD workspace. | 0.15.1 | 15.0 |
+| [Shapecraft](https://github.com/jackharvest/shapecraft/releases/tag/v0.15.2) | Work with 3D models in a local CAD workspace. | 0.15.2 | 15.0 |
 | [ShareGo](https://github.com/MehdiMamas/ShareGo/releases/tag/v2.0.2) | Send a short note between two devices on the same Wi-Fi network using a pairing code. | 2.0.2 | 15.0 |
-| [SlapRF](https://github.com/kaack/SlapRF/releases/tag/v0.6.2) | Track FPV racing laps and section times with compatible timing hardware. | 0.6.2 | 16.0 |
+| [SlapRF](https://github.com/kaack/SlapRF/releases/tag/v0.6.3) | Track FPV racing laps and section times with compatible timing hardware. | 0.6.3 | 16.0 |
 | [Spor](https://github.com/gwj0323/spor-app/releases/tag/v1.5.1) | Plan journeys in Denmark with live departures, platform details and route suggestions. | 1.5.1 | 15.0 |
 | [Sshairy](https://github.com/Marchen-orz/Sshairy/releases/tag/v0.6.1) | Manage your own servers from a mobile SSH client. Check the iOS feature list before setup. | 0.6.1 | 15.0 |
 | [StevePinyin](https://github.com/zxfccmm4/StevePinyin/releases/tag/v3.0.4) | Contact organizer with pinyin annotation, duplicate detection and T9 indexing. | 3.0.4 | 27.0 |
@@ -387,6 +387,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [NULLROUTE](https://github.com/jesseaims/nullroute/releases/tag/v0.2.0) | Build a computer network in this offline idle game. Upgrade rigs, earn badges and keep making progress while the game is closed. | 0.2.0 | 18.0 |
 | [odemu](https://github.com/emuforge/odemu/releases/tag/0.1.2) | Emulate Odyssey 2 and Philips Videopac games on iPhone. Supply your own legal game files. Requires Metal. Compatibility varies. | 0.1.2 | 16.0 |
 | [OGPlay](https://github.com/poping520/OGPlay/releases/tag/0.7.0) | Run compatible older Android games from your own APK files. | 0.7.0 | 14.0 |
+| [One Room, 100 Monsters](https://github.com/Lukayara/One-room-100-monsters./releases/tag/v1.0.1) | Survive waves of monsters offline with twin-stick touch controls. Play in landscape on iPhone. Release v1.0.1 contains app 1.0 and requires re-signing. | 1.0 | 15.0 |
 | [openblocks](https://github.com/dannyheskett/openblocks/releases/tag/release-89) | Tap to rotate, drag to move and flick down to drop pieces in a falling-block puzzle. This signed build may require re-signing. | 1.0.89 | 15.0 |
 | [opencheckers](https://github.com/dannyheskett/opencheckers/releases/tag/release-20) | Play American checkers against the computer. Jump opposing pieces and crown your own. The signed build may need re-signing. | 1.0.20 | 15.0 |
 | [OpenD2K](https://github.com/OpenD2K/opend2k/releases/tag/v0.0.8) | Strategy game engine that requires the original Dune 2000 files from a copy you own. | 0.0.8 | 17.0 |
