@@ -1,10 +1,10 @@
-# All 467 apps in BR4DY App Picks 1.6.39
+# All 468 apps in BR4DY App Picks 1.6.40
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (189)](#tools) · [Media (83)](#media) · [Reading (34)](#reading) · [Games (116)](#games) · [Social (45)](#social)
+[Tools (189)](#tools) · [Media (83)](#media) · [Reading (34)](#reading) · [Games (117)](#games) · [Social (45)](#social)
 
 ## Tools
 
@@ -391,6 +391,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [odemu](https://github.com/emuforge/odemu/releases/tag/0.1.2) | Emulate Odyssey 2 and Philips Videopac games on iPhone. Supply your own legal game files. Requires Metal. Compatibility varies. | 0.1.2 | 16.0 |
 | [OGPlay](https://github.com/poping520/OGPlay/releases/tag/0.7.0) | Run compatible older Android games from your own APK files. | 0.7.0 | 14.0 |
 | [One Room, 100 Monsters](https://github.com/Lukayara/One-room-100-monsters./releases/tag/v1.0.1) | Survive waves of monsters offline with twin-stick touch controls. Play in landscape on iPhone. Release v1.0.1 contains app 1.0 and requires re-signing. | 1.0 | 15.0 |
+| [Open Sekai Atlas](https://github.com/Whirlw/opensekai-atlas/releases/tag/v1.1.6) | Play falling-note charts and practice tricky sections. Use charts and music you have permission to play. Requires Metal. | 1.1.6 | 16.0 |
 | [openblocks](https://github.com/dannyheskett/openblocks/releases/tag/release-89) | Tap to rotate, drag to move and flick down to drop pieces in a falling-block puzzle. This signed build may require re-signing. | 1.0.89 | 15.0 |
 | [opencheckers](https://github.com/dannyheskett/opencheckers/releases/tag/release-20) | Play American checkers against the computer. Jump opposing pieces and crown your own. The signed build may need re-signing. | 1.0.20 | 15.0 |
 | [OpenD2K](https://github.com/OpenD2K/opend2k/releases/tag/v0.0.8) | Strategy game engine that requires the original Dune 2000 files from a copy you own. | 0.0.8 | 17.0 |
@@ -407,7 +408,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [pcemu](https://github.com/emuforge/pcemu/releases/tag/0.1.2) | Emulate PC Engine, TurboGrafx-16 and SuperGrafx games on iPhone. Supply your own legal game files. Requires Metal. Compatibility varies. | 0.1.2 | 16.0 |
 | [PepoMote](https://github.com/PepoTechYT/PepoMote/releases/tag/v1.13.3) | Use your phone as a motion controller for supported desktop emulators. | 1.13.3 | 15.0 |
 | [PiuLink](https://github.com/ATIpiu/PiuLink-Community/releases/tag/v0.8.6) | Stream games or control your desktop with a PiuLink host. Chinese-language project. | 0.8.6 | 15.0 |
-| [Plastic Board Got Fingered](https://github.com/jjivany/plastic-board-got-fingered/releases/tag/v0.6.0) | Land fingerboard tricks and build skate parks. The online menu offers optional IRC for multiplayer and sharing parks. | 0.6.0 | 15.0 |
+| [Plastic Board Got Fingered](https://github.com/jjivany/plastic-board-got-fingered/releases/tag/v0.7.0) | Land fingerboard tricks and build skate parks. The online menu offers optional IRC for multiplayer and sharing parks. | 0.7.0 | 15.0 |
 | [Playport](https://github.com/playportdev/playport/releases/tag/v0.5.0) | Run compatible Windows games you own on iPhone. Requires JIT and companion setup. | 0.5.0 | 26.0 |
 | [Pocket Chess](https://github.com/Usle/pocket-chess/releases/tag/v1.3.0) | Play chess against five AI levels or a friend on one phone or over Wi-Fi. Direct Match needs iOS 26, iPhone 12 or later and Wi-Fi Aware signing. | 1.3.0 | 17.0 |
 | [Pocket8](https://github.com/jevonlipsey/pico-ios/releases/tag/v2.1.0) | Play your PICO-8 cartridges with touch controls and save states. | 2.1.0 | 15.0 |

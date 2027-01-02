@@ -2,7 +2,7 @@
 
 I started this because I kept looking for a good BariStore repo and coming up empty. I wanted one place where I could find a useful app, see what it does, and get back to the people who made it. If that sounds familiar, welcome!
 
-**467 iPhone apps in one module** · [Browse with icons](https://modules.bradytachy.com/apps/) · [Full app list](APPS.md) · [Releases](https://github.com/bradytachy/BariStore-Repository/releases/latest)
+**468 iPhone apps in one module** · [Browse with icons](https://modules.bradytachy.com/apps/) · [Full app list](APPS.md) · [Releases](https://github.com/bradytachy/BariStore-Repository/releases/latest)
 
 **Community review archive** · [App Picks 1.2.0 source, MIT license and rebuild steps](app-picks/1.2.0/README.md) · [1.2.0 module](https://modules.bradytachy.com/releases/1.2.0/BR4DY-App-Picks.bsm)
 
@@ -19,11 +19,17 @@ https://modules.bradytachy.com/catalog.json
 3. Choose **BR4DY App Picks**. Review the publisher and permissions, then install and enable the module.
 4. Open **Featured** or **Sources → BR4DY App Picks**. Pick the apps you want. Adding the module leaves app installation up to you.
 
-**Already subscribed?** App Picks 1.6.39 requires BariStore 1.6.8 or later. Go to **Options → Modules → BR4DY App Picks → Update** and review **1.6.39**. Keep your existing subscription, including one saved as `br4dy-modules.pages.dev`. If you're missing apps, update BariStore and scroll down to load the next batch.
+**Already subscribed?** App Picks 1.6.40 requires BariStore 1.6.8 or later. Go to **Options → Modules → BR4DY App Picks → Update** and review **1.6.40**. Keep your existing subscription, including one saved as `br4dy-modules.pages.dev`. If you're missing apps, update BariStore and scroll down to load the next batch.
 
 ## What’s inside
 
-**New in 1.6.39** · [Marks 1.0.6](https://github.com/tvvrgamesmeta-pixel/Marks/releases/tag/1.0.6) is a turn-based strategy game for iPhone and iPad on iOS 14 or later. Learn the six pieces in a local match against a bot or challenge another player online. Multiplayer uses an account and sends moves to Supabase. Read the [game terms](https://github.com/tvvrgamesmeta-pixel/Marks/blob/1.0.6/terms.html) and [privacy policy](https://github.com/tvvrgamesmeta-pixel/Marks/blob/1.0.6/privacy.html). Use the 1.0.6 release linked here. The project guide still points to an older IPA. Physical iPhone testing is pending.
+**New in 1.6.40** · [Open Sekai Atlas 1.1.6](https://github.com/Whirlw/opensekai-atlas/releases/tag/v1.1.6) is a rhythm game for iOS 16 or later with Metal. Follow falling notes and practice difficult sections. Use charts and music you have permission to play. The [English guide](https://github.com/Whirlw/opensekai-atlas/blob/v1.1.6/README.en.md) describes chart import and still labels the game 1.1.5. Use the 1.1.6 release linked here. Physical iPhone testing is pending.
+
+**Updated game** · [Plastic Board Got Fingered 0.7.0](https://github.com/jjivany/plastic-board-got-fingered/releases/tag/v0.7.0) includes a new icon. Already using App Picks? Open Options → Modules → BR4DY App Picks → Update.
+
+Skip [MoviePilot 2.3.0](https://github.com/jxxghp/MoviePilot-App/releases/tag/v2.3.0) and [Hitfinity 2.0.1](https://github.com/RootSebastian/Hitfinity/releases/tag/v2.0.1). The files changed at their original URLs and no longer match the signed sizes or SHA-256 values.
+
+**Earlier in 1.6.39** · [Marks 1.0.6](https://github.com/tvvrgamesmeta-pixel/Marks/releases/tag/1.0.6) is a turn-based strategy game for iPhone and iPad on iOS 14 or later. Learn the six pieces in a local match against a bot or challenge another player online. Multiplayer uses an account and sends moves to Supabase. Read the [game terms](https://github.com/tvvrgamesmeta-pixel/Marks/blob/1.0.6/terms.html) and [privacy policy](https://github.com/tvvrgamesmeta-pixel/Marks/blob/1.0.6/privacy.html). Use the 1.0.6 release linked here. The project guide still points to an older IPA. Physical iPhone testing is pending.
 
 **Updated apps** · [DeskPeer 0.1.76](https://github.com/Syngnat/deskpeer/releases/tag/v0.1.76), [SlapRF 0.6.4](https://github.com/kaack/SlapRF/releases/tag/v0.6.4), [Pixiv SwiftUI 0.18.0](https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/tag/v0.18.0).
 
@@ -85,13 +91,13 @@ Back up your Hayaki collection before updating. Its developer has yet to run 0.6
 
 Use game files you legally own. This repository provides no games or firmware. The apps support file sharing and opening documents in place. Game compatibility varies, and installation may require re-signing. We have not tested them on a physical iPhone. Each emulator’s icon credit in the [app directory](https://modules.bradytachy.com/apps/) links to compatibility reports.
 
-[Plastic Board Got Fingered 0.6.0](https://github.com/jjivany/plastic-board-got-fingered/releases/tag/v0.6.0) has a new verified download and updated artwork. Refresh App Picks before downloading. The replaced file at the old address was never accepted.
+Use [Plastic Board Got Fingered 0.7.0](https://github.com/jjivany/plastic-board-got-fingered/releases/tag/v0.7.0) for the current download and artwork. We did not accept the replacement file at the old 0.5.0 address.
 
 [TendieMaker 1.0.9](https://github.com/mikevillarroel/tendiemaker/releases/tag/v1.0.9) turns a video into a .tendies wallpaper file on iOS 17 or later. This classic edition keeps the original bundle ID. [Version 1.1.2](https://github.com/mikevillarroel/tendiemaker/releases/tag/v1.1.2) uses a different ID and installs separately. Export your work before switching.
 
 [Liq2048 2.0.1](https://github.com/sobhanmohammadi-dev/liq2048/releases/tag/v2.0.1) is a number puzzle with bouncing droplets. Play solo on iOS 13 or later, or allow local network access for a Battle match on the same Wi-Fi.
 
-OpenTrail requires iOS 15 or later. The developer’s release-11 comes signed and may need re-signing. Installation on a physical iPhone is untested. Flag Guesser requires iOS 17 or later. In Plastic Board Got Fingered, the developer calls version 0.6.0 the 6.0 edition. Its online menu offers optional IRC connections for multiplayer and sharing parks.
+OpenTrail requires iOS 15 or later. The developer’s release-11 comes signed and may need re-signing. Installation on a physical iPhone is untested. Flag Guesser requires iOS 17 or later. In Plastic Board Got Fingered, the developer calls version 0.7.0 the 7.0 edition. Its online menu offers optional IRC connections for multiplayer and sharing parks.
 
 openblocks requires iOS 15 or later. The developer publishes version 1.0.89 as [release-89](https://github.com/dannyheskett/openblocks/releases/tag/release-89). The iPhone build comes signed and may need re-signing. Installation on a physical iPhone is untested.
 
@@ -140,7 +146,7 @@ New to the collection in 1.4.0 are **Helio** for Reddit, **NEFORUM** for cross-p
 | [Tools](APPS.md#tools) | 189 | TwinDesk, iSH, ServerBox, UTM SE |
 | [Media](APPS.md#media) | 83 | Mornye, RawLab, Jellify, Streamyfin |
 | [Reading](APPS.md#reading) | 34 | Saber, Anx Reader, Git Writer, LightRead |
-| [Games](APPS.md#games) | 116 | Delta, PPSSPP, osu!, ScummVM |
+| [Games](APPS.md#games) | 117 | Delta, PPSSPP, osu!, ScummVM |
 | [Social](APPS.md#social) | 45 | Session, Thunder, Rocket.Chat, Flectar Mail |
 
 [See every app, version, minimum iOS and developer link](APPS.md) or [browse the latest additions](https://modules.bradytachy.com/apps/?new=1). I check for new apps hourly and review existing listings daily for releases from their developers. A new build may stay on hold while I check a changed download or compatibility requirement.
@@ -187,6 +193,8 @@ The original [DD-Remote icon](https://github.com/ybblab/DD-Remote/blob/v0.5.1/co
 The original [Tsdm Client icon](https://github.com/Carinoasd/tsdm_client/blob/v1.71.1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60%402x.png) comes from the iPhone release. Copyright © 2023 realth000 and © 2026 Carinoasd. See the [MIT license](https://github.com/Carinoasd/tsdm_client/blob/v1.71.1/LICENSE) and [full notice](https://modules.bradytachy.com/apps/#tsdm-artwork).
 
 The [MemeDock icon](https://github.com/grtsinry43/MemeDock/blob/v0.3.0/apps/linux/data/icons/hicolor/scalable/apps/com.grtsinry43.memedock.svg) comes from the iPhone build. Its [icon generator](https://github.com/grtsinry43/MemeDock/blob/v0.3.0/tools/ios/make-assets.sh) uses the shared artwork. Copyright © 2026 grtsinry43. See the [MIT license](https://github.com/grtsinry43/MemeDock/blob/v0.3.0/LICENSE) and [full notice](https://modules.bradytachy.com/apps/#memedock-artwork).
+
+We decoded the [Open Sekai Atlas icon](https://modules.bradytachy.com/apps/#Open-Sekai-Atlas-artwork) from the [iPhone release](https://github.com/Whirlw/opensekai-atlas/releases/tag/v1.1.6) to standard PNG. See the [original artwork](https://github.com/Whirlw/opensekai-atlas/blob/v1.1.6/Assets/Graphics/Icons/AppIcon.png), [asset credits](https://github.com/Whirlw/opensekai-atlas/blob/v1.1.6/docs/operations/asset-provenance.md), [English guide](https://github.com/Whirlw/opensekai-atlas/blob/v1.1.6/README.en.md) and [MIT license](https://github.com/Whirlw/opensekai-atlas/blob/v1.1.6/LICENSE).
 
 The [Marks icon](https://modules.bradytachy.com/apps/#Marks-artwork) comes from the [iPhone release](https://github.com/tvvrgamesmeta-pixel/Marks/releases/tag/1.0.6) by tvvrgamesmeta-pixel. We decoded the app icon to standard PNG for display. See the [original artwork](https://github.com/tvvrgamesmeta-pixel/Marks/blob/1.0.6/assets/marks-icon.svg), [game terms](https://github.com/tvvrgamesmeta-pixel/Marks/blob/1.0.6/terms.html), [privacy policy](https://github.com/tvvrgamesmeta-pixel/Marks/blob/1.0.6/privacy.html) and [MIT license](https://github.com/tvvrgamesmeta-pixel/Marks/blob/1.0.6/LICENSE).
 
@@ -249,7 +257,7 @@ Dan Heskett made the icons for the following five games. Each link includes the 
 - [openpairs icon](https://modules.bradytachy.com/apps/#openpairs-artwork) · [MIT license](https://github.com/dannyheskett/openpairs/blob/release-11/LICENSE) · [Project notices](https://github.com/dannyheskett/openpairs/blob/release-11/NOTICE)
 - [opensweeper icon](https://modules.bradytachy.com/apps/#opensweeper-artwork) · [MIT license](https://github.com/dannyheskett/opensweeper/blob/release-24/LICENSE) · [Project notices](https://github.com/dannyheskett/opensweeper/blob/release-24/NOTICE)
 
-The [OpenTrail icon](https://modules.bradytachy.com/apps/#opentrail-artwork) by Dan Heskett is part of the modern artwork under the [MIT license](https://github.com/dannyheskett/opentrail/blob/release-11/LICENSE). The developer publishes the original game content under [separate permission](https://github.com/dannyheskett/opentrail/blob/release-11/NOTICE). The [Flag Guesser icon](https://modules.bradytachy.com/apps/#flag-guesser-artwork) by Vince Ranches uses the [MIT license](https://github.com/VinceRanches/flag-guesser/blob/v1.0.0/LICENSE). See the updated [Plastic Board Got Fingered icon](https://modules.bradytachy.com/apps/#game-18-1617-artwork) and [GPLv3 license](https://github.com/jjivany/plastic-board-got-fingered/blob/v0.6.0/LICENSE).
+The [OpenTrail icon](https://modules.bradytachy.com/apps/#opentrail-artwork) by Dan Heskett is part of the modern artwork under the [MIT license](https://github.com/dannyheskett/opentrail/blob/release-11/LICENSE). The developer publishes the original game content under [separate permission](https://github.com/dannyheskett/opentrail/blob/release-11/NOTICE). The [Flag Guesser icon](https://modules.bradytachy.com/apps/#flag-guesser-artwork) by Vince Ranches uses the [MIT license](https://github.com/VinceRanches/flag-guesser/blob/v1.0.0/LICENSE). See the updated [Plastic Board Got Fingered icon](https://modules.bradytachy.com/apps/#game-18-1617-artwork) and [GPLv3 license](https://github.com/jjivany/plastic-board-got-fingered/blob/v0.7.0/LICENSE).
 
 The [openblocks icon by Dan Heskett](https://modules.bradytachy.com/apps/#openblocks-artwork) comes from the [original artwork](https://github.com/dannyheskett/openblocks/blob/release-89/ios/Assets.xcassets/AppIcon.appiconset/icon-1024.png) under the [MIT license](https://github.com/dannyheskett/openblocks/blob/release-89/LICENSE). See the [project notices](https://github.com/dannyheskett/openblocks/blob/release-89/NOTICE).
 
