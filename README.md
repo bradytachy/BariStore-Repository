@@ -2,7 +2,7 @@
 
 I started this because I kept looking for a good BariStore repo and coming up empty. I wanted one place where I could find a useful app, see what it does, and get back to the people who made it. If that sounds familiar, welcome!
 
-**437 iPhone apps in one module** · [Browse with icons](https://modules.bradytachy.com/apps/) · [Full app list](APPS.md) · [Releases](https://github.com/bradytachy/BariStore-Repository/releases/latest)
+**442 iPhone apps in one module** · [Browse with icons](https://modules.bradytachy.com/apps/) · [Full app list](APPS.md) · [Releases](https://github.com/bradytachy/BariStore-Repository/releases/latest)
 
 **Community review archive** · [App Picks 1.2.0 source, MIT license and rebuild steps](app-picks/1.2.0/README.md) · [1.2.0 module](https://modules.bradytachy.com/releases/1.2.0/BR4DY-App-Picks.bsm)
 
@@ -19,27 +19,27 @@ https://modules.bradytachy.com/catalog.json
 3. Choose **BR4DY App Picks**. Review the publisher and permissions, then install and enable the module.
 4. Open **Featured** or **Sources → BR4DY App Picks**. Pick the apps you want. Adding the module leaves app installation up to you.
 
-**Already subscribed?** App Picks 1.6.25 requires BariStore 1.6.8 or later. Go to **Options → Modules → BR4DY App Picks → Update** and review **1.6.25**. Keep your existing subscription, including one saved as `br4dy-modules.pages.dev`. If you're missing apps, update BariStore and scroll down to load the next batch.
+**Already subscribed?** App Picks 1.6.26 requires BariStore 1.6.8 or later. Go to **Options → Modules → BR4DY App Picks → Update** and review **1.6.26**. Keep your existing subscription, including one saved as `br4dy-modules.pages.dev`. If you're missing apps, update BariStore and scroll down to load the next batch.
 
 ## What’s inside
 
-**New in 1.6.25** · Five games by Dan Heskett for iOS 15 or later.
+**New in 1.6.26** · Five standalone EmuForge emulators for iOS 16 or later with Metal.
 
-- [openrackem 1.0.44](https://github.com/dannyheskett/openrackem/releases/tag/release-44) · Arrange ten cards in ascending order against the computer. Online rooms require a player name.
-- [opencheckers 1.0.20](https://github.com/dannyheskett/opencheckers/releases/tag/release-20) · Play American checkers against the computer. Jump opposing pieces and crown your own.
-- [openjack 1.0.19](https://github.com/dannyheskett/openjack/releases/tag/release-19) · Play blackjack against the dealer and track hands won or lost, with no betting.
-- [openpairs 1.0.11](https://github.com/dannyheskett/openpairs/releases/tag/release-11) · Flip cards to match pairs at your own pace, without a timer or score.
-- [opensweeper 1.0.24](https://github.com/dannyheskett/opensweeper/releases/tag/release-24) · Reveal safe squares and flag hidden mines using the numbers on the board.
+- [mdemu 0.1.2](https://github.com/emuforge/mdemu/releases/tag/0.1.2) · Mega Drive and Genesis
+- [gbaemu 0.1.2](https://github.com/emuforge/gbaemu/releases/tag/0.1.2) · Game Boy Advance
+- [gbemu 0.1.2](https://github.com/emuforge/gbemu/releases/tag/0.1.2) · Game Boy and Game Boy Color
+- [nesemu 0.1.2](https://github.com/emuforge/nesemu/releases/tag/0.1.2) · NES and Famicom
+- [snesemu 0.1.2](https://github.com/emuforge/snesemu/releases/tag/0.1.2) · Super NES and Super Famicom
 
-All five developer builds come signed and may need re-signing. Installation on a physical iPhone is untested.
+Use your own legally obtained game files. No games or firmware are provided. These early releases support file sharing and opening documents in place. Game compatibility varies, and installation may require re-signing. Physical iPhone testing is pending.
 
-**Download on hold** · Skip [Plastic Board Got Fingered 0.5.0](https://github.com/jjivany/plastic-board-got-fingered/releases/tag/v0.5.0). The developer replaced the file at the same address. Its size and SHA-256 changed. App Picks still requires the original file.
+[Plastic Board Got Fingered 0.6.0](https://github.com/jjivany/plastic-board-got-fingered/releases/tag/v0.6.0) has a new verified download and updated artwork. Refresh App Picks before downloading. The replaced file at the old address was never accepted.
 
 [TendieMaker 1.0.9](https://github.com/mikevillarroel/tendiemaker/releases/tag/v1.0.9) turns a video into a .tendies wallpaper file on iOS 17 or later. This classic edition keeps the original bundle ID. [Version 1.1.2](https://github.com/mikevillarroel/tendiemaker/releases/tag/v1.1.2) uses a different ID and installs separately. Export your work before switching.
 
 [Liq2048 2.0.1](https://github.com/sobhanmohammadi-dev/liq2048/releases/tag/v2.0.1) is a number puzzle with bouncing droplets. Play solo on iOS 13 or later, or allow local network access for a Battle match on the same Wi-Fi.
 
-OpenTrail requires iOS 15 or later. The developer’s release-11 comes signed and may need re-signing. Installation on a physical iPhone is untested. Flag Guesser requires iOS 17 or later. In Plastic Board Got Fingered, the developer calls version 0.5.0 the 5.0 edition. Its online menu offers optional IRC connections for multiplayer and sharing parks. The replacement download is on hold.
+OpenTrail requires iOS 15 or later. The developer’s release-11 comes signed and may need re-signing. Installation on a physical iPhone is untested. Flag Guesser requires iOS 17 or later. In Plastic Board Got Fingered, the developer calls version 0.6.0 the 6.0 edition. Its online menu offers optional IRC connections for multiplayer and sharing parks.
 
 openblocks requires iOS 15 or later. The developer publishes version 1.0.89 as [release-89](https://github.com/dannyheskett/openblocks/releases/tag/release-89). The iPhone build comes signed and may need re-signing. Installation on a physical iPhone is untested.
 
@@ -88,7 +88,7 @@ New to the collection in 1.4.0 are **Helio** for Reddit, **NEFORUM** for cross-p
 | [Tools](APPS.md#tools) | 188 | TwinDesk, iSH, ServerBox, UTM SE |
 | [Media](APPS.md#media) | 83 | Mornye, RawLab, Jellify, Streamyfin |
 | [Reading](APPS.md#reading) | 33 | Saber, Anx Reader, Git Writer, LightRead |
-| [Games](APPS.md#games) | 89 | Delta, PPSSPP, osu!, ScummVM |
+| [Games](APPS.md#games) | 94 | Delta, PPSSPP, osu!, ScummVM |
 | [Social](APPS.md#social) | 44 | Session, Thunder, Rocket.Chat, Flectar Mail |
 
 [See every app, version, minimum iOS and developer link](APPS.md) or [browse the latest additions](https://modules.bradytachy.com/apps/?new=1). I check for new apps hourly and review existing listings daily for releases from their developers. A new build may stay on hold while I check a changed download or compatibility requirement.
@@ -136,7 +136,15 @@ The original [Tsdm Client icon](https://github.com/Carinoasd/tsdm_client/blob/v1
 
 The [MemeDock icon](https://github.com/grtsinry43/MemeDock/blob/v0.3.0/apps/linux/data/icons/hicolor/scalable/apps/com.grtsinry43.memedock.svg) comes from the iPhone build. Its [icon generator](https://github.com/grtsinry43/MemeDock/blob/v0.3.0/tools/ios/make-assets.sh) uses the shared artwork. Copyright © 2026 grtsinry43. See the [MIT license](https://github.com/grtsinry43/MemeDock/blob/v0.3.0/LICENSE) and [full notice](https://modules.bradytachy.com/apps/#memedock-artwork).
 
-Dan Heskett made the icons for these five games. Each link includes the original artwork source and notice.
+EmuForge created the five emulator icons. Each comes directly from the developer’s iPhone package. The snesemu app as a whole uses the [GPL-3.0 or later](https://github.com/emuforge/snesemu/blob/0.1.2/licenses/GPL-3.0.txt).
+
+- [mdemu icon](https://modules.bradytachy.com/apps/#mdemu-artwork) · [Source](https://github.com/emuforge/mdemu/blob/0.1.2/packaging/linux/mdemu.png) · [GPL-3.0-only](https://github.com/emuforge/mdemu/blob/0.1.2/COPYING) · [Credits](https://github.com/emuforge/mdemu/blob/0.1.2/ATTRIBUTION.md)
+- [gbaemu icon](https://modules.bradytachy.com/apps/#gbaemu-artwork) · [Source](https://github.com/emuforge/gbaemu/blob/0.1.2/packaging/linux/gbaemu.png) · [MPL-2.0](https://github.com/emuforge/gbaemu/blob/0.1.2/COPYING) · [Credits](https://github.com/emuforge/gbaemu/blob/0.1.2/ATTRIBUTION.md)
+- [gbemu icon](https://modules.bradytachy.com/apps/#gbemu-artwork) · [Source](https://github.com/emuforge/gbemu/blob/0.1.2/packaging/linux/gbemu.png) · [MPL-2.0 with MIT notices](https://github.com/emuforge/gbemu/blob/0.1.2/COPYING) · [Credits](https://github.com/emuforge/gbemu/blob/0.1.2/ATTRIBUTION.md)
+- [nesemu icon](https://modules.bradytachy.com/apps/#nesemu-artwork) · [Source](https://github.com/emuforge/nesemu/blob/0.1.2/packaging/linux/nesemu.png) · [GPL-3.0-or-later](https://github.com/emuforge/nesemu/blob/0.1.2/COPYING) · [Credits](https://github.com/emuforge/nesemu/blob/0.1.2/ATTRIBUTION.md)
+- [snesemu icon](https://modules.bradytachy.com/apps/#snesemu-artwork) · [Source](https://github.com/emuforge/snesemu/blob/0.1.2/packaging/linux/snesemu.png) · [MPL-2.0](https://github.com/emuforge/snesemu/blob/0.1.2/COPYING) · [Credits](https://github.com/emuforge/snesemu/blob/0.1.2/ATTRIBUTION.md)
+
+Dan Heskett made the icons for the following five games. Each link includes the original artwork source and notice.
 
 - [openrackem icon](https://modules.bradytachy.com/apps/#openrackem-artwork) · [MIT license](https://github.com/dannyheskett/openrackem/blob/release-44/LICENSE) · [Project notices](https://github.com/dannyheskett/openrackem/blob/release-44/NOTICE)
 - [opencheckers icon](https://modules.bradytachy.com/apps/#opencheckers-artwork) · [MIT license](https://github.com/dannyheskett/opencheckers/blob/release-20/LICENSE) · [Project notices](https://github.com/dannyheskett/opencheckers/blob/release-20/NOTICE)
@@ -144,7 +152,7 @@ Dan Heskett made the icons for these five games. Each link includes the original
 - [openpairs icon](https://modules.bradytachy.com/apps/#openpairs-artwork) · [MIT license](https://github.com/dannyheskett/openpairs/blob/release-11/LICENSE) · [Project notices](https://github.com/dannyheskett/openpairs/blob/release-11/NOTICE)
 - [opensweeper icon](https://modules.bradytachy.com/apps/#opensweeper-artwork) · [MIT license](https://github.com/dannyheskett/opensweeper/blob/release-24/LICENSE) · [Project notices](https://github.com/dannyheskett/opensweeper/blob/release-24/NOTICE)
 
-The [OpenTrail icon](https://modules.bradytachy.com/apps/#opentrail-artwork) by Dan Heskett is part of the modern artwork under the [MIT license](https://github.com/dannyheskett/opentrail/blob/release-11/LICENSE). The developer publishes the original game content under [separate permission](https://github.com/dannyheskett/opentrail/blob/release-11/NOTICE). The [Flag Guesser icon](https://modules.bradytachy.com/apps/#flag-guesser-artwork) by Vince Ranches uses the [MIT license](https://github.com/VinceRanches/flag-guesser/blob/v1.0.0/LICENSE). See the updated [Plastic Board Got Fingered icon](https://modules.bradytachy.com/apps/#game-18-1617-artwork) and [GPLv3 license](https://github.com/jjivany/plastic-board-got-fingered/blob/v0.5.0/LICENSE).
+The [OpenTrail icon](https://modules.bradytachy.com/apps/#opentrail-artwork) by Dan Heskett is part of the modern artwork under the [MIT license](https://github.com/dannyheskett/opentrail/blob/release-11/LICENSE). The developer publishes the original game content under [separate permission](https://github.com/dannyheskett/opentrail/blob/release-11/NOTICE). The [Flag Guesser icon](https://modules.bradytachy.com/apps/#flag-guesser-artwork) by Vince Ranches uses the [MIT license](https://github.com/VinceRanches/flag-guesser/blob/v1.0.0/LICENSE). See the updated [Plastic Board Got Fingered icon](https://modules.bradytachy.com/apps/#game-18-1617-artwork) and [GPLv3 license](https://github.com/jjivany/plastic-board-got-fingered/blob/v0.6.0/LICENSE).
 
 The [openblocks icon by Dan Heskett](https://modules.bradytachy.com/apps/#openblocks-artwork) comes from the [original artwork](https://github.com/dannyheskett/openblocks/blob/release-89/ios/Assets.xcassets/AppIcon.appiconset/icon-1024.png) under the [MIT license](https://github.com/dannyheskett/openblocks/blob/release-89/LICENSE). See the [project notices](https://github.com/dannyheskett/openblocks/blob/release-89/NOTICE).
 

@@ -1,10 +1,10 @@
-# All 437 apps in BR4DY App Picks 1.6.25
+# All 442 apps in BR4DY App Picks 1.6.26
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (188)](#tools) · [Media (83)](#media) · [Reading (33)](#reading) · [Games (89)](#games) · [Social (44)](#social)
+[Tools (188)](#tools) · [Media (83)](#media) · [Reading (33)](#reading) · [Games (94)](#games) · [Social (44)](#social)
 
 ## Tools
 
@@ -354,6 +354,8 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Fallout Community Edition](https://github.com/alexbatalov/fallout1-ce/releases/tag/v1.1.0) | Play Fallout with your own game files. Release 1.1.0 shows 1.0.0 in the app. | 1.0.0 | 11.0 |
 | [Flag Guesser](https://github.com/VinceRanches/flag-guesser/releases/tag/v1.0.0) | Identify 195 flags in a multiple-choice quiz or type each answer. Pick the number of flags to play. | 1.0.0 | 17.0 |
 | [fliwheel](https://github.com/xXJSONDeruloXx/fliwheel/releases/tag/v1.4.0) | Emulate iPod click-wheel games with your own compatible game files. | 1.4.0 | 15.0 |
+| [gbaemu](https://github.com/emuforge/gbaemu/releases/tag/0.1.2) | Emulate Game Boy Advance games on iPhone. Bring your own legal dumps. Requires Metal. Early build, compatibility varies. | 0.1.2 | 16.0 |
+| [gbemu](https://github.com/emuforge/gbemu/releases/tag/0.1.2) | Emulate Game Boy and Game Boy Color games on iPhone. Bring your own legal dumps. Requires Metal. Early build, compatibility varies. | 0.1.2 | 16.0 |
 | [Helix](https://github.com/E5N97/helix/releases/tag/v3.0.3) | Arrange your games in a console-style library with controller support. Review the developer’s setup requirements first. | 3.0.3 | 27.0 |
 | [iDOS](https://github.com/litchie/dospad/releases/tag/2.1) | Run DOS games and programs with an on-screen keyboard. Archived iDOS 2 build. | 2.1 | 9.0 |
 | [iGreenLight](https://github.com/andreencar/iGreenLight/releases/tag/v0.8.0) | Stream Xbox games via Remote Play or cloud gaming. Requires a compatible account or console. | 0.8.0 | 18.0 |
@@ -366,7 +368,9 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [MAME4iOS](https://github.com/yoshisuga/MAME4iOS/releases/tag/2022.5) | Play compatible arcade titles with touch controls or a gamepad. Archived 2022 build with MAME 0.250. | 2022.5 | 13.4 |
 | [Margin & Mustard](https://github.com/VeigaPunk/margin-and-mustard/releases/tag/v1.0.1) | Run a supply chain from pasture to profit and keep four departments working together in a corporate satire. | 1.0.1 | 16.0 |
 | [Masame](https://github.com/Slymaster/masame/releases/tag/v1.3.0) | Play Go offline, review games and study moves from SGF files. | 1.3.0 | 16.4 |
+| [mdemu](https://github.com/emuforge/mdemu/releases/tag/0.1.2) | Emulate Mega Drive and Genesis games on iPhone. Bring your own legal dumps. Requires Metal. Early build, compatibility varies. | 0.1.2 | 16.0 |
 | [Megamorphic Cube Solver](https://github.com/Zidan15/megamorphic-cube-solver/releases/tag/v1.7.6) | Scan a Mastermorphix puzzle with your camera and follow animated turns to solve it. | 1.7.6 | 13.0 |
+| [nesemu](https://github.com/emuforge/nesemu/releases/tag/0.1.2) | Emulate NES and Famicom games on iPhone. Bring your own legal dumps. Requires Metal. Early build, compatibility varies. | 0.1.2 | 16.0 |
 | [Nightjar](https://github.com/RamazanKara/nightjar/releases/tag/v8.3.0) | Stream PC games from a compatible host with this Moonlight client. | 8.3.0 | 16.0 |
 | [NS Vault](https://github.com/GuLu-Mi/NSVault/releases/tag/v0.6.0) | Track Switch game cartridges, purchase prices and wish lists. | 0.6.0 | 18.0 |
 | [OGPlay](https://github.com/poping520/OGPlay/releases/tag/0.7.0) | Run compatible older Android games from your own APK files. | 0.7.0 | 14.0 |
@@ -385,7 +389,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Pallanguzhi](https://github.com/pravinkumarravi/pallanguzhi/releases/tag/v1.2.1) | Play a traditional Tamil mancala game against the computer or a friend. | 1.2.1 | 15.0 |
 | [PepoMote](https://github.com/PepoTechYT/PepoMote/releases/tag/v1.13.3) | Use your phone as a motion controller for supported desktop emulators. | 1.13.3 | 15.0 |
 | [PiuLink](https://github.com/ATIpiu/PiuLink-Community/releases/tag/v0.8.6) | Stream games or control your desktop with a PiuLink host. Chinese-language project. | 0.8.6 | 15.0 |
-| [Plastic Board Got Fingered](https://github.com/jjivany/plastic-board-got-fingered/releases/tag/v0.5.0) | Fingerboarding game. Skip this download. The developer replaced the file for 0.5.0 and the new file does not match the verified SHA-256. | 0.5.0 | 15.0 |
+| [Plastic Board Got Fingered](https://github.com/jjivany/plastic-board-got-fingered/releases/tag/v0.6.0) | Land fingerboard tricks and build skate parks. The online menu offers optional IRC for multiplayer and sharing parks. | 0.6.0 | 15.0 |
 | [Playport](https://github.com/playportdev/playport/releases/tag/v0.5.0) | Run compatible Windows games you own on iPhone. Requires JIT and companion setup. | 0.5.0 | 26.0 |
 | [Pocket Chess](https://github.com/Usle/pocket-chess/releases/tag/v1.3.0) | Play chess against five AI levels or a friend on one phone or over Wi-Fi. Direct Match needs iOS 26, iPhone 12 or later and Wi-Fi Aware signing. | 1.3.0 | 17.0 |
 | [Pocket8](https://github.com/jevonlipsey/pico-ios/releases/tag/v2.1.0) | Play your PICO-8 cartridges with touch controls and save states. | 2.1.0 | 15.0 |
@@ -404,6 +408,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [ScummVM](https://www.scummvm.org/downloads/) | Play classic adventures with your game files. This build targets iOS 9 through 15.5. | 2026.4.0 | 9.0 |
 | [Sky Dodger](https://github.com/NiveshJankee3009/Sky_dodger/releases/tag/v1.3.0) | Steer your ship past falling rocks and collect coins as the pace picks up. The online leaderboard uses Google sign-in. | 1.3.0 | 15.0 |
 | [Sky Trident](https://github.com/hengne/SkyTrident/releases/tag/v1.0.0) | Fly combat missions with different aircraft, switch weapons to suit each target or test your skills in endless mode. | 1.0.0 | 15.0 |
+| [snesemu](https://github.com/emuforge/snesemu/releases/tag/0.1.2) | Emulate Super NES and Super Famicom games on iPhone. Bring your own legal dumps. Requires Metal. Early build, compatibility varies. | 0.1.2 | 16.0 |
 | [STRATA 2062](https://github.com/AieatAssam/cyber-race/releases/tag/v2026.12.31.2) | Race through a futuristic campaign with touch controls. Requires an A12 chip or newer. The developer states camera, microphone and photos are unused. | 2026.12.31 | 17.0 |
 | [Super A’Can Emulator](https://github.com/second-save/superacan-emulator/releases/tag/v3.3) | Import your own legally obtained Super A’Can .bin games and use touch controls and save states. Game files are sold or supplied separately. | 3.3 | 15.0 |
 | [Super Joker](https://github.com/ck2004ck/super-joker/releases/tag/v1.0.11) | Play card games, mahjong and Chinese chess offline or with friends on the same network. | 1.0.11 | 14.0 |
