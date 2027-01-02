@@ -1,10 +1,10 @@
-# All 430 apps in BR4DY App Picks 1.6.23
+# All 432 apps in BR4DY App Picks 1.6.24
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (188)](#tools) · [Media (83)](#media) · [Reading (33)](#reading) · [Games (82)](#games) · [Social (44)](#social)
+[Tools (188)](#tools) · [Media (83)](#media) · [Reading (33)](#reading) · [Games (84)](#games) · [Social (44)](#social)
 
 ## Tools
 
@@ -352,6 +352,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [ExaTon](https://github.com/RimakiTaema/ExaTon/releases/tag/v1.7.2) | Start and stop your exaroton game servers and check their status from your phone. | 1.7.2 | 15.0 |
 | [Fallout 2 Community Edition](https://github.com/alexbatalov/fallout2-ce/releases/tag/v1.3.0) | Play Fallout 2 with a community engine. Requires your original game files. | 1.3.0 | 11.0 |
 | [Fallout Community Edition](https://github.com/alexbatalov/fallout1-ce/releases/tag/v1.1.0) | Play Fallout with your own game files. Release 1.1.0 shows 1.0.0 in the app. | 1.0.0 | 11.0 |
+| [Flag Guesser](https://github.com/VinceRanches/flag-guesser/releases/tag/v1.0.0) | Identify 195 flags in a multiple-choice quiz or type each answer. Pick the number of flags to play. | 1.0.0 | 17.0 |
 | [fliwheel](https://github.com/xXJSONDeruloXx/fliwheel/releases/tag/v1.4.0) | Emulate iPod click-wheel games with your own compatible game files. | 1.4.0 | 15.0 |
 | [Helix](https://github.com/E5N97/helix/releases/tag/v3.0.3) | Arrange your games in a console-style library with controller support. Review the developer’s setup requirements first. | 3.0.3 | 27.0 |
 | [iDOS](https://github.com/litchie/dospad/releases/tag/2.1) | Run DOS games and programs with an on-screen keyboard. Archived iDOS 2 build. | 2.1 | 9.0 |
@@ -373,12 +374,13 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [OpenD2K](https://github.com/OpenD2K/opend2k/releases/tag/v0.0.8) | Strategy game engine that requires the original Dune 2000 files from a copy you own. | 0.0.8 | 17.0 |
 | [OpenKlondike](https://github.com/dannyheskett/openklondike/releases/tag/release-28) | Play classic Klondike solitaire with touch controls, scoring and resumable games. | 1.0.28 | 15.0 |
 | [OpenStarbound Mobile](https://github.com/RohanBhattacharyya/oSBM/releases/tag/v1.1) | Run a mobile port of OpenStarbound with the game data from your own copy of Starbound. | 1.1 | 17.5 |
+| [OpenTrail](https://github.com/dannyheskett/opentrail/releases/tag/release-11) | Manage supplies, cross rivers and guide a wagon party west using touch controls. The signed iPhone build may need re-signing. | 1.0.11 | 15.0 |
 | [osu!](https://github.com/ppy/osu/releases/tag/2026.1231.0-lazer) | Tap and slide along to beatmaps. Build 2026.1231.0-lazer shows version 1.0. | 1.0 | 15.0 |
 | [Overwound](https://github.com/AieatAssam/overwound/releases/tag/v2026.12.27.1) | Layer instruments on different beats and collect rewards as their rhythms line up. Requires Metal. | 2026.12.27 | 15.0 |
 | [Pallanguzhi](https://github.com/pravinkumarravi/pallanguzhi/releases/tag/v1.2.1) | Play a traditional Tamil mancala game against the computer or a friend. | 1.2.1 | 15.0 |
 | [PepoMote](https://github.com/PepoTechYT/PepoMote/releases/tag/v1.13.3) | Use your phone as a motion controller for supported desktop emulators. | 1.13.3 | 15.0 |
 | [PiuLink](https://github.com/ATIpiu/PiuLink-Community/releases/tag/v0.8.6) | Stream games or control your desktop with a PiuLink host. Chinese-language project. | 0.8.6 | 15.0 |
-| [Plastic Board Got Fingered](https://github.com/jjivany/plastic-board-got-fingered/releases/tag/v0.4.0-ultra-3d) | Land fingerboard tricks and chain combos in a skatepark. Start in 2D or switch to a stereoscopic view. | 0.4.0 | 15.0 |
+| [Plastic Board Got Fingered](https://github.com/jjivany/plastic-board-got-fingered/releases/tag/v0.5.0) | Land fingerboard tricks and chain combos in a skatepark. Start in 2D or switch to a stereoscopic view. | 0.5.0 | 15.0 |
 | [Playport](https://github.com/playportdev/playport/releases/tag/v0.5.0) | Run compatible Windows games you own on iPhone. Requires JIT and companion setup. | 0.5.0 | 26.0 |
 | [Pocket Chess](https://github.com/Usle/pocket-chess/releases/tag/v1.3.0) | Play chess against five AI levels or a friend on one phone or over Wi-Fi. Direct Match needs iOS 26, iPhone 12 or later and Wi-Fi Aware signing. | 1.3.0 | 17.0 |
 | [Pocket8](https://github.com/jevonlipsey/pico-ios/releases/tag/v2.1.0) | Play your PICO-8 cartridges with touch controls and save states. | 2.1.0 | 15.0 |
