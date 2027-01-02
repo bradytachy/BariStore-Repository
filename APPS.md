@@ -1,10 +1,10 @@
-# All 462 apps in BR4DY App Picks 1.6.34
+# All 463 apps in BR4DY App Picks 1.6.35
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (188)](#tools) · [Media (83)](#media) · [Reading (34)](#reading) · [Games (112)](#games) · [Social (45)](#social)
+[Tools (188)](#tools) · [Media (83)](#media) · [Reading (34)](#reading) · [Games (113)](#games) · [Social (45)](#social)
 
 ## Tools
 
@@ -295,7 +295,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Amgi](https://github.com/antigluten/amgi/releases/tag/v0.3.0) | Review Anki-compatible flashcards offline and sync with your server. | 0.3.0 | 18.0 |
 | [Anx Reader](https://github.com/Anxcye/anx-reader/releases/tag/v1.14.0) | Read EPUB and PDF books with highlights, notes and reading stats. | 1.14.0 | 15.2 |
 | [Audiobookshelf](https://github.com/advplyr/audiobookshelf-app/releases/tag/v0.14.3-beta) | Listen to audiobooks and podcasts from your Audiobookshelf server. iOS beta. | 0.14.3 | 14.0 |
-| [Bible Reading Challenge](https://github.com/Shir0o/bible-read/releases/tag/v1.56.4) | Plan daily Bible reading, check off chapters and track your progress alone or with a group. | 1.56.4 | 15.0 |
+| [Bible Reading Challenge](https://github.com/Shir0o/bible-read/releases/tag/v1.56.5) | Plan daily Bible reading, check off chapters and track your progress alone or with a group. | 1.56.5 | 15.0 |
 | [BlindRSS](https://github.com/serrebidev/BlindRSS-iOS/releases/tag/v0.1.43) | Browse RSS feeds and listen to podcasts with a VoiceOver-first interface. | 0.1.43 | 17.0 |
 | [Breeze](https://github.com/breeze-project-org/Breeze/releases/tag/v3.1.5) | Customize your comic reading experience. Some sources require plugins. | 3.1.5 | 15.0 |
 | [Calibre Web Companion](https://github.com/doen1el/calibre-web-companion/releases/tag/v2.3.19) | Browse and manage your Calibre Web library. | 2.3.19 | 15.0 |
@@ -425,6 +425,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Sky Dodger](https://github.com/NiveshJankee3009/Sky_dodger/releases/tag/v1.3.0) | Steer your ship past falling rocks and collect coins as the pace picks up. The online leaderboard uses Google sign-in. | 1.3.0 | 15.0 |
 | [Sky Trident](https://github.com/hengne/SkyTrident/releases/tag/v1.0.0) | Fly combat missions with different aircraft, switch weapons to suit each target or test your skills in endless mode. | 1.0.0 | 15.0 |
 | [snesemu](https://github.com/emuforge/snesemu/releases/tag/0.1.2) | Emulate Super NES and Super Famicom games on iPhone. Bring your own legal dumps. Requires Metal. Early build, compatibility varies. | 0.1.2 | 16.0 |
+| [SPPPD](https://github.com/vanillaiice/spppd/releases/tag/v5.5.1) | Race against AI drivers or chase lap times with touch, tilt or a controller. File sharing is enabled. Race log sharing is optional. Requires re-signing. | 5.5.1 | 13.0 |
 | [STRATA 2062](https://github.com/AieatAssam/cyber-race/releases/tag/v2026.12.31.2) | Race through a futuristic campaign with touch controls. Requires an A12 chip or newer. The developer states camera, microphone and photos are unused. | 2026.12.31 | 17.0 |
 | [Suncrest Drive](https://github.com/honeredgoatarhaan-pixel/suncrest-drive/releases/tag/v1.2.0) | Drive across two islands or explore on foot with touch controls. File sharing is enabled. Requires re-signing. | 1.2.0 | 14.0 |
 | [Super A’Can Emulator](https://github.com/second-save/superacan-emulator/releases/tag/v3.3) | Import your own legally obtained Super A’Can .bin games and use touch controls and save states. Game files are sold or supplied separately. | 3.3 | 15.0 |
