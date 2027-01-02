@@ -2,7 +2,7 @@
 
 I started this because I kept looking for a good BariStore repo and coming up empty. I wanted one place where I could find a useful app, see what it does, and get back to the people who made it. If that sounds familiar, welcome!
 
-**442 iPhone apps in one module** · [Browse with icons](https://modules.bradytachy.com/apps/) · [Full app list](APPS.md) · [Releases](https://github.com/bradytachy/BariStore-Repository/releases/latest)
+**448 iPhone apps in one module** · [Browse with icons](https://modules.bradytachy.com/apps/) · [Full app list](APPS.md) · [Releases](https://github.com/bradytachy/BariStore-Repository/releases/latest)
 
 **Community review archive** · [App Picks 1.2.0 source, MIT license and rebuild steps](app-picks/1.2.0/README.md) · [1.2.0 module](https://modules.bradytachy.com/releases/1.2.0/BR4DY-App-Picks.bsm)
 
@@ -19,19 +19,20 @@ https://modules.bradytachy.com/catalog.json
 3. Choose **BR4DY App Picks**. Review the publisher and permissions, then install and enable the module.
 4. Open **Featured** or **Sources → BR4DY App Picks**. Pick the apps you want. Adding the module leaves app installation up to you.
 
-**Already subscribed?** App Picks 1.6.26 requires BariStore 1.6.8 or later. Go to **Options → Modules → BR4DY App Picks → Update** and review **1.6.26**. Keep your existing subscription, including one saved as `br4dy-modules.pages.dev`. If you're missing apps, update BariStore and scroll down to load the next batch.
+**Already subscribed?** App Picks 1.6.27 requires BariStore 1.6.8 or later. Go to **Options → Modules → BR4DY App Picks → Update** and review **1.6.27**. Keep your existing subscription, including one saved as `br4dy-modules.pages.dev`. If you're missing apps, update BariStore and scroll down to load the next batch.
 
 ## What’s inside
 
-**New in 1.6.26** · Five standalone EmuForge emulators for iOS 16 or later with Metal.
+**New in 1.6.27** · Six standalone EmuForge emulators for iOS 16 or later with Metal.
 
-- [mdemu 0.1.2](https://github.com/emuforge/mdemu/releases/tag/0.1.2) · Mega Drive and Genesis
-- [gbaemu 0.1.2](https://github.com/emuforge/gbaemu/releases/tag/0.1.2) · Game Boy Advance
-- [gbemu 0.1.2](https://github.com/emuforge/gbemu/releases/tag/0.1.2) · Game Boy and Game Boy Color
-- [nesemu 0.1.2](https://github.com/emuforge/nesemu/releases/tag/0.1.2) · NES and Famicom
-- [snesemu 0.1.2](https://github.com/emuforge/snesemu/releases/tag/0.1.2) · Super NES and Super Famicom
+- [at00emu 0.1.2](https://github.com/emuforge/at00emu/releases/tag/0.1.2) · Atari 2600, 5200 and 7800
+- [msemu 0.1.2](https://github.com/emuforge/msemu/releases/tag/0.1.2) · Sega Master System and Game Gear
+- [odemu 0.1.2](https://github.com/emuforge/odemu/releases/tag/0.1.2) · Odyssey 2 and Philips Videopac
+- [pcemu 0.1.2](https://github.com/emuforge/pcemu/releases/tag/0.1.2) · PC Engine, TurboGrafx-16 and SuperGrafx
+- [ps1emu 0.1.4](https://github.com/emuforge/ps1emu/releases/tag/0.1.4) · original PlayStation
+- [wsemu 0.1.2](https://github.com/emuforge/wsemu/releases/tag/0.1.2) · WonderSwan and WonderSwan Color
 
-Use your own legally obtained game files. No games or firmware are provided. These early releases support file sharing and opening documents in place. Game compatibility varies, and installation may require re-signing. Physical iPhone testing is pending.
+Use game files you legally own. This repository provides no games or firmware. The apps support file sharing and opening documents in place. Game compatibility varies, and installation may require re-signing. We have not tested them on a physical iPhone. Each emulator’s icon credit in the [app directory](https://modules.bradytachy.com/apps/) links to compatibility reports.
 
 [Plastic Board Got Fingered 0.6.0](https://github.com/jjivany/plastic-board-got-fingered/releases/tag/v0.6.0) has a new verified download and updated artwork. Refresh App Picks before downloading. The replaced file at the old address was never accepted.
 
@@ -88,7 +89,7 @@ New to the collection in 1.4.0 are **Helio** for Reddit, **NEFORUM** for cross-p
 | [Tools](APPS.md#tools) | 188 | TwinDesk, iSH, ServerBox, UTM SE |
 | [Media](APPS.md#media) | 83 | Mornye, RawLab, Jellify, Streamyfin |
 | [Reading](APPS.md#reading) | 33 | Saber, Anx Reader, Git Writer, LightRead |
-| [Games](APPS.md#games) | 94 | Delta, PPSSPP, osu!, ScummVM |
+| [Games](APPS.md#games) | 100 | Delta, PPSSPP, osu!, ScummVM |
 | [Social](APPS.md#social) | 44 | Session, Thunder, Rocket.Chat, Flectar Mail |
 
 [See every app, version, minimum iOS and developer link](APPS.md) or [browse the latest additions](https://modules.bradytachy.com/apps/?new=1). I check for new apps hourly and review existing listings daily for releases from their developers. A new build may stay on hold while I check a changed download or compatibility requirement.
@@ -136,7 +137,16 @@ The original [Tsdm Client icon](https://github.com/Carinoasd/tsdm_client/blob/v1
 
 The [MemeDock icon](https://github.com/grtsinry43/MemeDock/blob/v0.3.0/apps/linux/data/icons/hicolor/scalable/apps/com.grtsinry43.memedock.svg) comes from the iPhone build. Its [icon generator](https://github.com/grtsinry43/MemeDock/blob/v0.3.0/tools/ios/make-assets.sh) uses the shared artwork. Copyright © 2026 grtsinry43. See the [MIT license](https://github.com/grtsinry43/MemeDock/blob/v0.3.0/LICENSE) and [full notice](https://modules.bradytachy.com/apps/#memedock-artwork).
 
-EmuForge created the five emulator icons. Each comes directly from the developer’s iPhone package. The snesemu app as a whole uses the [GPL-3.0 or later](https://github.com/emuforge/snesemu/blob/0.1.2/licenses/GPL-3.0.txt).
+The following six icons come directly from EmuForge’s iPhone packages. The original artwork is available under the Mozilla Public License 2.0.
+
+- [at00emu icon](https://modules.bradytachy.com/apps/#at00emu-artwork) · [Source](https://github.com/emuforge/at00emu/blob/0.1.2/packaging/linux/at00emu.png) · [MPL-2.0](https://github.com/emuforge/at00emu/blob/0.1.2/COPYING) · [Credits](https://github.com/emuforge/at00emu/blob/0.1.2/ATTRIBUTION.md)
+- [msemu icon](https://modules.bradytachy.com/apps/#msemu-artwork) · [Source](https://github.com/emuforge/msemu/blob/0.1.2/packaging/linux/msemu.png) · [MPL-2.0](https://github.com/emuforge/msemu/blob/0.1.2/COPYING) · [Credits](https://github.com/emuforge/msemu/blob/0.1.2/ATTRIBUTION.md)
+- [odemu icon](https://modules.bradytachy.com/apps/#odemu-artwork) · [Source](https://github.com/emuforge/odemu/blob/0.1.2/packaging/linux/odemu.png) · [MPL-2.0](https://github.com/emuforge/odemu/blob/0.1.2/COPYING) · [Credits](https://github.com/emuforge/odemu/blob/0.1.2/ATTRIBUTION.md)
+- [pcemu icon](https://modules.bradytachy.com/apps/#pcemu-artwork) · [Source](https://github.com/emuforge/pcemu/blob/0.1.2/packaging/linux/pcemu.png) · [MPL-2.0](https://github.com/emuforge/pcemu/blob/0.1.2/COPYING) · [Credits](https://github.com/emuforge/pcemu/blob/0.1.2/ATTRIBUTION.md)
+- [ps1emu icon](https://modules.bradytachy.com/apps/#ps1emu-artwork) · [Source](https://github.com/emuforge/ps1emu/blob/0.1.4/packaging/linux/ps1emu.png) · [MPL-2.0](https://github.com/emuforge/ps1emu/blob/0.1.4/COPYING) · [Credits](https://github.com/emuforge/ps1emu/blob/0.1.4/ATTRIBUTION.md)
+- [wsemu icon](https://modules.bradytachy.com/apps/#wsemu-artwork) · [Source](https://github.com/emuforge/wsemu/blob/0.1.2/packaging/linux/wsemu.png) · [MPL-2.0](https://github.com/emuforge/wsemu/blob/0.1.2/COPYING) · [Credits](https://github.com/emuforge/wsemu/blob/0.1.2/ATTRIBUTION.md)
+
+EmuForge also created the following five emulator icons. Each comes directly from the developer’s iPhone package. The snesemu app as a whole uses the [GPL-3.0 or later](https://github.com/emuforge/snesemu/blob/0.1.2/licenses/GPL-3.0.txt).
 
 - [mdemu icon](https://modules.bradytachy.com/apps/#mdemu-artwork) · [Source](https://github.com/emuforge/mdemu/blob/0.1.2/packaging/linux/mdemu.png) · [GPL-3.0-only](https://github.com/emuforge/mdemu/blob/0.1.2/COPYING) · [Credits](https://github.com/emuforge/mdemu/blob/0.1.2/ATTRIBUTION.md)
 - [gbaemu icon](https://modules.bradytachy.com/apps/#gbaemu-artwork) · [Source](https://github.com/emuforge/gbaemu/blob/0.1.2/packaging/linux/gbaemu.png) · [MPL-2.0](https://github.com/emuforge/gbaemu/blob/0.1.2/COPYING) · [Credits](https://github.com/emuforge/gbaemu/blob/0.1.2/ATTRIBUTION.md)

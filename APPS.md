@@ -1,10 +1,10 @@
-# All 442 apps in BR4DY App Picks 1.6.26
+# All 448 apps in BR4DY App Picks 1.6.27
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (188)](#tools) · [Media (83)](#media) · [Reading (33)](#reading) · [Games (94)](#games) · [Social (44)](#social)
+[Tools (188)](#tools) · [Media (83)](#media) · [Reading (33)](#reading) · [Games (100)](#games) · [Social (44)](#social)
 
 ## Tools
 
@@ -330,6 +330,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | App | What it does | Version | Min. iOS |
 | --- | --- | --- | --- |
 | [A Better Taiko Hiroba](https://github.com/HicirTech/A-Better-Taiko-Hiroba/releases/tag/v0.10.1) | View arcade scores, ratings and progress with a Donder Hiroba account. | 0.10.1 | 17.5 |
+| [at00emu](https://github.com/emuforge/at00emu/releases/tag/0.1.2) | Emulate Atari 2600, 5200 and 7800 games on iPhone. Supply your own legal game files. Requires Metal. Compatibility varies. | 0.1.2 | 16.0 |
 | [Aventuras](https://github.com/AventurasTeam/Aventuras/releases/tag/v0.7.14) | Write interactive stories with a local or hosted AI model. Provider fees may apply. | 0.7.14 | 26.0 |
 | [Big Tangle](https://github.com/nearbycoder/big-tangle/releases/tag/v1.1.0) | Untangle a giant ball of twine with a little moth. Requires Metal. | 1.1.0 | 16.0 |
 | [Bisca](https://github.com/matteocallegari26/BiscaGame/releases/tag/v1.4) | Bid on tricks in a pixel-art card game set in an Italian tavern. | 1.4 | 12.0 |
@@ -370,9 +371,11 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Masame](https://github.com/Slymaster/masame/releases/tag/v1.3.0) | Play Go offline, review games and study moves from SGF files. | 1.3.0 | 16.4 |
 | [mdemu](https://github.com/emuforge/mdemu/releases/tag/0.1.2) | Emulate Mega Drive and Genesis games on iPhone. Bring your own legal dumps. Requires Metal. Early build, compatibility varies. | 0.1.2 | 16.0 |
 | [Megamorphic Cube Solver](https://github.com/Zidan15/megamorphic-cube-solver/releases/tag/v1.7.6) | Scan a Mastermorphix puzzle with your camera and follow animated turns to solve it. | 1.7.6 | 13.0 |
+| [msemu](https://github.com/emuforge/msemu/releases/tag/0.1.2) | Emulate Sega Master System and Game Gear games on iPhone. Supply your own legal game files. Requires Metal. Compatibility varies. | 0.1.2 | 16.0 |
 | [nesemu](https://github.com/emuforge/nesemu/releases/tag/0.1.2) | Emulate NES and Famicom games on iPhone. Bring your own legal dumps. Requires Metal. Early build, compatibility varies. | 0.1.2 | 16.0 |
 | [Nightjar](https://github.com/RamazanKara/nightjar/releases/tag/v8.3.0) | Stream PC games from a compatible host with this Moonlight client. | 8.3.0 | 16.0 |
 | [NS Vault](https://github.com/GuLu-Mi/NSVault/releases/tag/v0.6.0) | Track Switch game cartridges, purchase prices and wish lists. | 0.6.0 | 18.0 |
+| [odemu](https://github.com/emuforge/odemu/releases/tag/0.1.2) | Emulate Odyssey 2 and Philips Videopac games on iPhone. Supply your own legal game files. Requires Metal. Compatibility varies. | 0.1.2 | 16.0 |
 | [OGPlay](https://github.com/poping520/OGPlay/releases/tag/0.7.0) | Run compatible older Android games from your own APK files. | 0.7.0 | 14.0 |
 | [openblocks](https://github.com/dannyheskett/openblocks/releases/tag/release-89) | Tap to rotate, drag to move and flick down to drop pieces in a falling-block puzzle. This signed build may require re-signing. | 1.0.89 | 15.0 |
 | [opencheckers](https://github.com/dannyheskett/opencheckers/releases/tag/release-20) | Play American checkers against the computer. Jump opposing pieces and crown your own. The signed build may need re-signing. | 1.0.20 | 15.0 |
@@ -387,6 +390,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [osu!](https://github.com/ppy/osu/releases/tag/2026.1231.0-lazer) | Tap and slide along to beatmaps. Build 2026.1231.0-lazer shows version 1.0. | 1.0 | 15.0 |
 | [Overwound](https://github.com/AieatAssam/overwound/releases/tag/v2026.12.27.1) | Layer instruments on different beats and collect rewards as their rhythms line up. Requires Metal. | 2026.12.27 | 15.0 |
 | [Pallanguzhi](https://github.com/pravinkumarravi/pallanguzhi/releases/tag/v1.2.1) | Play a traditional Tamil mancala game against the computer or a friend. | 1.2.1 | 15.0 |
+| [pcemu](https://github.com/emuforge/pcemu/releases/tag/0.1.2) | Emulate PC Engine, TurboGrafx-16 and SuperGrafx games on iPhone. Supply your own legal game files. Requires Metal. Compatibility varies. | 0.1.2 | 16.0 |
 | [PepoMote](https://github.com/PepoTechYT/PepoMote/releases/tag/v1.13.3) | Use your phone as a motion controller for supported desktop emulators. | 1.13.3 | 15.0 |
 | [PiuLink](https://github.com/ATIpiu/PiuLink-Community/releases/tag/v0.8.6) | Stream games or control your desktop with a PiuLink host. Chinese-language project. | 0.8.6 | 15.0 |
 | [Plastic Board Got Fingered](https://github.com/jjivany/plastic-board-got-fingered/releases/tag/v0.6.0) | Land fingerboard tricks and build skate parks. The online menu offers optional IRC for multiplayer and sharing parks. | 0.6.0 | 15.0 |
@@ -395,6 +399,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Pocket8](https://github.com/jevonlipsey/pico-ios/releases/tag/v2.1.0) | Play your PICO-8 cartridges with touch controls and save states. | 2.1.0 | 15.0 |
 | [PPSSPP](https://github.com/hrydgard/ppsspp/releases/tag/v2.0.2) | Play your PSP games with touch controls and save states. Release 2.0.2 shows 20000.2.0. | 20000.2.0 | 15.0 |
 | [Provenance](https://github.com/Provenance-Emu/Provenance/releases/tag/3.3.0) | Organize classic console and handheld games across systems. | 3.3.0 | 16.0 |
+| [ps1emu](https://github.com/emuforge/ps1emu/releases/tag/0.1.4) | Emulate original PlayStation games on iPhone. Supply your own legal game files. Requires Metal. Compatibility varies. | 0.1.4 | 16.0 |
 | [Puck Clash](https://github.com/c12n/puck-clash/releases/tag/v1.2.4) | Collect hockey cards, build a team under a salary cap and compete in fantasy matches. Live player stats require internet access. | 1.2.4 | 17.0 |
 | [Reti Chess](https://github.com/z1d0v/reti-chess/releases/tag/v1.2.3) | Play offline chess against a computer, solve puzzles or pass the phone between two players. | 1.2.3 | 16.0 |
 | [RetroArch](https://www.retroarch.com/?page=platforms) | Organize classic games and use consistent controller settings across systems. | 1.22.2 | 12.0 |
@@ -421,6 +426,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [ViChess](https://github.com/Eskimo04/ViChess/releases/tag/v1.0.0) | Play Stockfish offline, review games and drill openings. The build declares Face ID, microphone access and background audio. | 1.0.0 | 16.4 |
 | [WhoTook](https://github.com/warreth/WhoTook/releases/tag/v1.16.0) | Guess who took each photo on local Wi-Fi. Review your photos before sharing them with players. Camera access supports room codes and selfies. | 1.16.0 | 15.0 |
 | [WiiMoteDSU](https://github.com/marcowindt/WiiMoteDSU/releases/tag/v0.9.1) | Use your phone as a motion controller with a compatible DSU or Cemuhook setup. | 0.9.1 | 13.0 |
+| [wsemu](https://github.com/emuforge/wsemu/releases/tag/0.1.2) | Emulate WonderSwan and WonderSwan Color games on iPhone. Supply your own legal game files. Requires Metal. Compatibility varies. | 0.1.2 | 16.0 |
 | [Xadrez](https://github.com/batatinhafcbatatinha-pixel/lingochess/releases/tag/v0.4.0) | Play chess with animated pieces and spoken moves. Choose English or Brazilian Portuguese. | 0.4.0 | 15.0 |
 | [YDrive](https://github.com/yigit4451/YDrive-Emulator/releases/tag/ios-v1.0.5) | SEGA console emulator for iOS 26 or later. Bring your own games and any required BIOS files. | 1.0.5 | 26.0 |
 
