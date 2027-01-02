@@ -2,7 +2,7 @@
 
 I started this because I kept looking for a good BariStore repo and coming up empty. I wanted one place where I could find a useful app, see what it does, and get back to the people who made it. If that sounds familiar, welcome!
 
-**455 iPhone apps in one module** · [Browse with icons](https://modules.bradytachy.com/apps/) · [Full app list](APPS.md) · [Releases](https://github.com/bradytachy/BariStore-Repository/releases/latest)
+**456 iPhone apps in one module** · [Browse with icons](https://modules.bradytachy.com/apps/) · [Full app list](APPS.md) · [Releases](https://github.com/bradytachy/BariStore-Repository/releases/latest)
 
 **Community review archive** · [App Picks 1.2.0 source, MIT license and rebuild steps](app-picks/1.2.0/README.md) · [1.2.0 module](https://modules.bradytachy.com/releases/1.2.0/BR4DY-App-Picks.bsm)
 
@@ -19,11 +19,15 @@ https://modules.bradytachy.com/catalog.json
 3. Choose **BR4DY App Picks**. Review the publisher and permissions, then install and enable the module.
 4. Open **Featured** or **Sources → BR4DY App Picks**. Pick the apps you want. Adding the module leaves app installation up to you.
 
-**Already subscribed?** App Picks 1.6.28 requires BariStore 1.6.8 or later. Go to **Options → Modules → BR4DY App Picks → Update** and review **1.6.28**. Keep your existing subscription, including one saved as `br4dy-modules.pages.dev`. If you're missing apps, update BariStore and scroll down to load the next batch.
+**Already subscribed?** App Picks 1.6.29 requires BariStore 1.6.8 or later. Go to **Options → Modules → BR4DY App Picks → Update** and review **1.6.29**. Keep your existing subscription, including one saved as `br4dy-modules.pages.dev`. If you're missing apps, update BariStore and scroll down to load the next batch.
 
 ## What’s inside
 
-**New in 1.6.28** · Seven standalone EmuForge emulators for iOS 16 or later with Metal.
+**New in 1.6.29** · [RChat 0.9.2](https://github.com/RobbyV2/RChat/releases/tag/0.9.2) brings threaded conversations, voice channels and video calls to a self-hosted RChat server. You need a server address, iOS 16.4 or later and Metal. Calls can use the microphone and camera. Local servers can request local network access. The developer’s sideload build includes a share extension. Signing can affect sharing. Physical iPhone testing is pending.
+
+**Download on hold** · Skip [Hitfinity 2.0.1](https://github.com/RootSebastian/Hitfinity/releases/tag/v2.0.1). The file at the same address changed in size and SHA-256. App Picks still requires the original file.
+
+**Earlier in 1.6.28** · Seven standalone EmuForge emulators for iOS 16 or later with Metal.
 
 - [cabemu 0.1.2](https://github.com/emuforge/cabemu/releases/tag/0.1.2) · 2D arcade
 - [cvemu 0.1.2](https://github.com/emuforge/cvemu/releases/tag/0.1.2) · ColecoVision
@@ -91,7 +95,7 @@ New to the collection in 1.4.0 are **Helio** for Reddit, **NEFORUM** for cross-p
 | [Media](APPS.md#media) | 83 | Mornye, RawLab, Jellify, Streamyfin |
 | [Reading](APPS.md#reading) | 33 | Saber, Anx Reader, Git Writer, LightRead |
 | [Games](APPS.md#games) | 107 | Delta, PPSSPP, osu!, ScummVM |
-| [Social](APPS.md#social) | 44 | Session, Thunder, Rocket.Chat, Flectar Mail |
+| [Social](APPS.md#social) | 45 | Session, Thunder, Rocket.Chat, Flectar Mail |
 
 [See every app, version, minimum iOS and developer link](APPS.md) or [browse the latest additions](https://modules.bradytachy.com/apps/?new=1). I check for new apps hourly and review existing listings daily for releases from their developers. A new build may stay on hold while I check a changed download or compatibility requirement.
 
@@ -137,6 +141,8 @@ The original [DD-Remote icon](https://github.com/ybblab/DD-Remote/blob/v0.5.1/co
 The original [Tsdm Client icon](https://github.com/Carinoasd/tsdm_client/blob/v1.71.1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60%402x.png) comes from the iPhone release. Copyright © 2023 realth000 and © 2026 Carinoasd. See the [MIT license](https://github.com/Carinoasd/tsdm_client/blob/v1.71.1/LICENSE) and [full notice](https://modules.bradytachy.com/apps/#tsdm-artwork).
 
 The [MemeDock icon](https://github.com/grtsinry43/MemeDock/blob/v0.3.0/apps/linux/data/icons/hicolor/scalable/apps/com.grtsinry43.memedock.svg) comes from the iPhone build. Its [icon generator](https://github.com/grtsinry43/MemeDock/blob/v0.3.0/tools/ios/make-assets.sh) uses the shared artwork. Copyright © 2026 grtsinry43. See the [MIT license](https://github.com/grtsinry43/MemeDock/blob/v0.3.0/LICENSE) and [full notice](https://modules.bradytachy.com/apps/#memedock-artwork).
+
+The [RChat icon](https://modules.bradytachy.com/apps/#RChat-artwork) by RobbyV2 comes from the developer’s iPhone build. See the [original icon](https://github.com/RobbyV2/RChat/blob/0.9.2/apps/desktop/src-tauri/icons/icon.png), [mobile configuration](https://github.com/RobbyV2/RChat/blob/0.9.2/apps/desktop/mobile/icon.json) and [MIT license](https://github.com/RobbyV2/RChat/blob/0.9.2/LICENSE).
 
 These seven icons come from the developers’ own iPhone builds. Each link identifies the source, license and contributor credits.
 

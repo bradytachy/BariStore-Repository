@@ -1,10 +1,10 @@
-# All 455 apps in BR4DY App Picks 1.6.28
+# All 456 apps in BR4DY App Picks 1.6.29
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (188)](#tools) · [Media (83)](#media) · [Reading (33)](#reading) · [Games (107)](#games) · [Social (44)](#social)
+[Tools (188)](#tools) · [Media (83)](#media) · [Reading (33)](#reading) · [Games (107)](#games) · [Social (45)](#social)
 
 ## Tools
 
@@ -67,7 +67,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Hanzo](https://github.com/hanzoai/mobile/releases/tag/v2.3.6) | Use text, voice and image tools with a compatible Hanzo setup. | 2.3.6 | 16.4 |
 | [Harbour](https://github.com/rrroyal/Harbour/releases/tag/v4.2.9) | Manage Docker containers through your Portainer server. | 4.2.9 | 18.0 |
 | [Hayaki](https://github.com/amemiya02/Hayaki-iOS/releases/tag/v0.6.2) | Study flashcards on your iPhone with spaced repetition and offline review. | 0.6.2 | 26.0 |
-| [Hitfinity](https://github.com/RootSebastian/Hitfinity/releases/tag/v2.0.1) | Track gym sessions, nutrition and GPS activities with optional friend challenges. | 2.0.1 | 15.0 |
+| [Hitfinity](https://github.com/RootSebastian/Hitfinity/releases/tag/v2.0.1) | Fitness tracker. Skip this download. The file for Hitfinity 2.0.1 changed and no longer matches the verified SHA-256. | 2.0.1 | 15.0 |
 | [HomeNotes](https://github.com/silentprovider423/HomeNotes/releases/tag/v1.0.0) | Write notes on iPhone and sync them with your own Nextcloud server. | 1.0.0 | 26.0 |
 | [HomeThread](https://github.com/silentprovider423/HomeThread/releases/tag/v1.5.4) | Organize personal notes as conversations and sync through your own server. | 1.5.4 | 26.0 |
 | [IPA Watch](https://github.com/ahalotaibi/IPA-Watch/releases/tag/v1.4) | Follow stable GitHub app releases and track availability of iPhone builds. | 1.4 | 16.0 |
@@ -472,6 +472,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [PiPixiv](https://github.com/darriousliu/PiPixiv/releases/tag/v2.9.3) | Browse artists, illustrations and collections in an independent Pixiv client. | 2.9.3 | 18.0 |
 | [PixAP](https://github.com/Duke486/PixAP/releases/tag/v3.0.4) | Browse Pixiv artwork, creators and novels with a native third-party reader. | 3.0.4 | 26.0 |
 | [Pixiv SwiftUI](https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/tag/v0.17.2) | Browse illustrations, artist profiles and reading lists in an experimental Pixiv client. | 0.17.2 | 17.0 |
+| [RChat](https://github.com/RobbyV2/RChat/releases/tag/0.9.2) | Join a self-hosted RChat server for threaded chats, voice channels and video calls. Requires Metal. | 0.9.2 | 16.4 |
 | [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat.ReactNative/releases/tag/4.80.0) | Join your Rocket.Chat workspace. Push alerts depend on signing and server settings. | 4.80.0 | 16.4 |
 | [Say](https://github.com/svanichkin/say/releases/tag/v3.1.1) | Make peer-to-peer voice and video calls over Yggdrasil. | 3.1.1 | 16.0 |
 | [Session](https://github.com/session-foundation/session-ios/releases/tag/2.15.10) | Exchange messages through a decentralized chat network. | 2.15.10 | 15.6 |
