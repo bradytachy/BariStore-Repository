@@ -2,7 +2,7 @@
 
 I started this because I kept looking for a good BariStore repo and coming up empty. I wanted one place where I could find a useful app, see what it does, and get back to the people who made it. If that sounds familiar, welcome!
 
-**458 iPhone apps in one module** · [Browse with icons](https://modules.bradytachy.com/apps/) · [Full app list](APPS.md) · [Releases](https://github.com/bradytachy/BariStore-Repository/releases/latest)
+**459 iPhone apps in one module** · [Browse with icons](https://modules.bradytachy.com/apps/) · [Full app list](APPS.md) · [Releases](https://github.com/bradytachy/BariStore-Repository/releases/latest)
 
 **Community review archive** · [App Picks 1.2.0 source, MIT license and rebuild steps](app-picks/1.2.0/README.md) · [1.2.0 module](https://modules.bradytachy.com/releases/1.2.0/BR4DY-App-Picks.bsm)
 
@@ -19,11 +19,15 @@ https://modules.bradytachy.com/catalog.json
 3. Choose **BR4DY App Picks**. Review the publisher and permissions, then install and enable the module.
 4. Open **Featured** or **Sources → BR4DY App Picks**. Pick the apps you want. Adding the module leaves app installation up to you.
 
-**Already subscribed?** App Picks 1.6.31 requires BariStore 1.6.8 or later. Go to **Options → Modules → BR4DY App Picks → Update** and review **1.6.31**. Keep your existing subscription, including one saved as `br4dy-modules.pages.dev`. If you're missing apps, update BariStore and scroll down to load the next batch.
+**Already subscribed?** App Picks 1.6.32 requires BariStore 1.6.8 or later. Go to **Options → Modules → BR4DY App Picks → Update** and review **1.6.32**. Keep your existing subscription, including one saved as `br4dy-modules.pages.dev`. If you're missing apps, update BariStore and scroll down to load the next batch.
 
 ## What’s inside
 
-**New in 1.6.31** · [NULLROUTE 0.2.0](https://github.com/jesseaims/nullroute/releases/tag/v0.2.0) is an offline idle game for iOS 18 or later. Start with one laptop, upgrade your rigs and earn badges as you play. The game supports English and Italian, local save backups and file sharing. The unsigned iPhone build requires re-signing. Physical iPhone testing is pending.
+**New in 1.6.32** · [Gomoku 1.0](https://github.com/YuDavidCao/gomuku-go/releases/tag/v1.0.0) lets two players share one iPhone. Choose a 13×13, 15×15 or 19×19 board and line up five stones to win. The unsigned device build requires iOS 17 or later and re-signing. The publisher labels the release v1.0.0 and the app 1.0. Physical iPhone testing is pending.
+
+[MoviePilot 2.3.0](https://github.com/jxxghp/MoviePilot-App/releases/tag/v2.3.0) updates the standard iPhone build for iOS 17.4 or later with new playback controls and improved localization.
+
+**Earlier in 1.6.31** · [NULLROUTE 0.2.0](https://github.com/jesseaims/nullroute/releases/tag/v0.2.0) is an offline idle game for iOS 18 or later. Start with one laptop, upgrade your rigs and earn badges as you play. The game supports English and Italian, local save backups and file sharing. The unsigned iPhone build requires re-signing. Physical iPhone testing is pending.
 
 **Earlier in 1.6.30** · [EMBERLINE 0.8.0](https://github.com/1446525/emberline/releases/tag/v0.8.0) lets you explore Port Caligo on foot or drive 36 vehicles. The native iPhone build supports touch controls and controllers. It requires iOS 17 or later, Metal and re-signing. This [milestone build](https://github.com/1446525/emberline/blob/v0.8.0/docs/NATIVE_IOS.md) has no missions, audio or saves. Physical iPhone testing is pending.
 
@@ -83,7 +87,7 @@ Pocket Chess requires iOS 17 or later. You can play on one phone or host a match
 
 [iTorrent 2.3.0](https://github.com/XITRIX/iTorrent/releases/tag/v2.3.0-1) manages authorized torrents on iOS 16 and later. Open downloads in Files or play videos in the app. XITRIX supports sideloading only through AltStore and SideStore. Widgets depend on signing. [The developer](https://github.com/XITRIX/iTorrent/tree/v2.3.0-1) discloses Firebase Analytics and Crashlytics.
 
-[MoviePilot 2.2.3](https://github.com/jxxghp/MoviePilot-App/releases/tag/v2.2.3) lets you browse a MoviePilot V3 server and manage subscriptions from your iPhone. This is the standard iOS 17.4+ build. Widgets need matching App Groups, and native passkeys depend on the signing setup.
+[MoviePilot 2.3.0](https://github.com/jxxghp/MoviePilot-App/releases/tag/v2.3.0) lets you browse a MoviePilot V3 server and manage subscriptions from your iPhone. This is the standard iOS 17.4+ build. Widgets need matching App Groups, and native passkeys depend on the signing setup.
 
 [Hackers 5.7.0](https://github.com/weiran/Hackers/releases/tag/v5.7.0%2B183) is an independent Hacker News reader for iOS 26 or later. Follow threaded discussions, bookmark stories and read with VoiceOver or Dynamic Type. Voting requires a Hacker News account. Widgets and sharing may need separate signing.
 
@@ -98,7 +102,7 @@ New to the collection in 1.4.0 are **Helio** for Reddit, **NEFORUM** for cross-p
 | [Tools](APPS.md#tools) | 188 | TwinDesk, iSH, ServerBox, UTM SE |
 | [Media](APPS.md#media) | 83 | Mornye, RawLab, Jellify, Streamyfin |
 | [Reading](APPS.md#reading) | 33 | Saber, Anx Reader, Git Writer, LightRead |
-| [Games](APPS.md#games) | 109 | Delta, PPSSPP, osu!, ScummVM |
+| [Games](APPS.md#games) | 110 | Delta, PPSSPP, osu!, ScummVM |
 | [Social](APPS.md#social) | 45 | Session, Thunder, Rocket.Chat, Flectar Mail |
 
 [See every app, version, minimum iOS and developer link](APPS.md) or [browse the latest additions](https://modules.bradytachy.com/apps/?new=1). I check for new apps hourly and review existing listings daily for releases from their developers. A new build may stay on hold while I check a changed download or compatibility requirement.
@@ -145,6 +149,8 @@ The original [DD-Remote icon](https://github.com/ybblab/DD-Remote/blob/v0.5.1/co
 The original [Tsdm Client icon](https://github.com/Carinoasd/tsdm_client/blob/v1.71.1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60%402x.png) comes from the iPhone release. Copyright © 2023 realth000 and © 2026 Carinoasd. See the [MIT license](https://github.com/Carinoasd/tsdm_client/blob/v1.71.1/LICENSE) and [full notice](https://modules.bradytachy.com/apps/#tsdm-artwork).
 
 The [MemeDock icon](https://github.com/grtsinry43/MemeDock/blob/v0.3.0/apps/linux/data/icons/hicolor/scalable/apps/com.grtsinry43.memedock.svg) comes from the iPhone build. Its [icon generator](https://github.com/grtsinry43/MemeDock/blob/v0.3.0/tools/ios/make-assets.sh) uses the shared artwork. Copyright © 2026 grtsinry43. See the [MIT license](https://github.com/grtsinry43/MemeDock/blob/v0.3.0/LICENSE) and [full notice](https://modules.bradytachy.com/apps/#memedock-artwork).
+
+The [Gomoku icon](https://modules.bradytachy.com/apps/#Gomoku-artwork) by YuDavidCao comes from the [iPhone release](https://github.com/YuDavidCao/gomuku-go/releases/tag/v1.0.0). See the [original icon](https://github.com/YuDavidCao/gomuku-go/blob/v1.0.0/Gomoku/Assets.xcassets/AppIcon.appiconset/icon.png), [game instructions](https://github.com/YuDavidCao/gomuku-go/blob/v1.0.0/README.md) and [MIT license](https://github.com/YuDavidCao/gomuku-go/blob/v1.0.0/LICENSE).
 
 The [NULLROUTE icon](https://modules.bradytachy.com/apps/#NULLROUTE-artwork) by jesseaims is available under [CC0 1.0](https://github.com/jesseaims/nullroute/blob/v0.2.0/CREDITS.md). See the [original icon](https://github.com/jesseaims/nullroute/blob/v0.2.0/assets/icons/icon.png), [game release](https://github.com/jesseaims/nullroute/releases/tag/v0.2.0) and [GPL-3.0 license for the code](https://github.com/jesseaims/nullroute/blob/v0.2.0/LICENSE).
 

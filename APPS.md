@@ -1,10 +1,10 @@
-# All 458 apps in BR4DY App Picks 1.6.31
+# All 459 apps in BR4DY App Picks 1.6.32
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (188)](#tools) · [Media (83)](#media) · [Reading (33)](#reading) · [Games (109)](#games) · [Social (45)](#social)
+[Tools (188)](#tools) · [Media (83)](#media) · [Reading (33)](#reading) · [Games (110)](#games) · [Social (45)](#social)
 
 ## Tools
 
@@ -248,7 +248,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [mLabeler](https://github.com/Megageorgio/mlabeler/releases/tag/v0.1.3) | Label phonemes, words, notes and pitch in singing voice recordings. | 0.1.3 | 15.0 |
 | [Moonfin](https://github.com/Moonfin-Client/Moonfin-Core/releases/tag/3.2.0) | Browse and play media from Plex, Jellyfin, Emby or Silo. | 3.2.0 | 18.0 |
 | [Mornye](https://github.com/mornyeapp/Mornye/releases/tag/v5.6.7) | Organize and play your music library across devices. | 5.6.7 | 15.0 |
-| [MoviePilot](https://github.com/jxxghp/MoviePilot-App/releases/tag/v2.2.3) | Browse your library and manage subscriptions on a MoviePilot V3 server. Widgets and passkeys depend on signing. | 2.2.3 | 17.4 |
+| [MoviePilot](https://github.com/jxxghp/MoviePilot-App/releases/tag/v2.3.0) | Browse your library and manage subscriptions on a MoviePilot V3 server. Widgets and passkeys depend on signing. | 2.3.0 | 17.4 |
 | [mpv Studio](https://github.com/ales-drnz/mpv_studio/releases/tag/v0.6.5) | Play local audio or connect to Jellyfin, Plex and Samba libraries. | 0.6.5 | 15.6 |
 | [Musly](https://github.com/dddevid/Musly/releases/tag/v2.1.0) | Play local audio and browse self-hosted music libraries. | 2.1.0 | 15.0 |
 | [MyPlayerGO](https://github.com/WhiteBr1ck/MyPlayerGO/releases/tag/v0.2.5) | Play videos from a network share, Plex, Jellyfin or Emby. | 0.2.5 | 26.0 |
@@ -360,6 +360,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [fliwheel](https://github.com/xXJSONDeruloXx/fliwheel/releases/tag/v1.4.0) | Emulate iPod click-wheel games with your own compatible game files. | 1.4.0 | 15.0 |
 | [gbaemu](https://github.com/emuforge/gbaemu/releases/tag/0.1.2) | Emulate Game Boy Advance games on iPhone. Bring your own legal dumps. Requires Metal. Early build, compatibility varies. | 0.1.2 | 16.0 |
 | [gbemu](https://github.com/emuforge/gbemu/releases/tag/0.1.2) | Emulate Game Boy and Game Boy Color games on iPhone. Bring your own legal dumps. Requires Metal. Early build, compatibility varies. | 0.1.2 | 16.0 |
+| [Gomoku](https://github.com/YuDavidCao/gomuku-go/releases/tag/v1.0.0) | Play five in a row with a friend on one iPhone. Choose a 13×13, 15×15 or 19×19 board, undo moves and keep score across games. | 1.0 | 17.0 |
 | [Helix](https://github.com/E5N97/helix/releases/tag/v3.0.3) | Arrange your games in a console-style library with controller support. Review the developer’s setup requirements first. | 3.0.3 | 27.0 |
 | [iDOS](https://github.com/litchie/dospad/releases/tag/2.1) | Run DOS games and programs with an on-screen keyboard. Archived iDOS 2 build. | 2.1 | 9.0 |
 | [iGreenLight](https://github.com/andreencar/iGreenLight/releases/tag/v0.8.0) | Stream Xbox games via Remote Play or cloud gaming. Requires a compatible account or console. | 0.8.0 | 18.0 |
