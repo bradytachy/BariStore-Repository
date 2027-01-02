@@ -1,10 +1,10 @@
-# All 429 apps in BR4DY App Picks 1.6.22
+# All 430 apps in BR4DY App Picks 1.6.23
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (188)](#tools) · [Media (83)](#media) · [Reading (33)](#reading) · [Games (81)](#games) · [Social (44)](#social)
+[Tools (188)](#tools) · [Media (83)](#media) · [Reading (33)](#reading) · [Games (82)](#games) · [Social (44)](#social)
 
 ## Tools
 
@@ -369,6 +369,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Nightjar](https://github.com/RamazanKara/nightjar/releases/tag/v8.3.0) | Stream PC games from a compatible host with this Moonlight client. | 8.3.0 | 16.0 |
 | [NS Vault](https://github.com/GuLu-Mi/NSVault/releases/tag/v0.6.0) | Track Switch game cartridges, purchase prices and wish lists. | 0.6.0 | 18.0 |
 | [OGPlay](https://github.com/poping520/OGPlay/releases/tag/0.7.0) | Run compatible older Android games from your own APK files. | 0.7.0 | 14.0 |
+| [openblocks](https://github.com/dannyheskett/openblocks/releases/tag/release-89) | Tap to rotate, drag to move and flick down to drop pieces in a falling-block puzzle. This signed build may require re-signing. | 1.0.89 | 15.0 |
 | [OpenD2K](https://github.com/OpenD2K/opend2k/releases/tag/v0.0.8) | Strategy game engine that requires the original Dune 2000 files from a copy you own. | 0.0.8 | 17.0 |
 | [OpenKlondike](https://github.com/dannyheskett/openklondike/releases/tag/release-28) | Play classic Klondike solitaire with touch controls, scoring and resumable games. | 1.0.28 | 15.0 |
 | [OpenStarbound Mobile](https://github.com/RohanBhattacharyya/oSBM/releases/tag/v1.1) | Run a mobile port of OpenStarbound with the game data from your own copy of Starbound. | 1.1 | 17.5 |
