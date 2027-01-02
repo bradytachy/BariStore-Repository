@@ -1,10 +1,10 @@
-# All 460 apps in BR4DY App Picks 1.6.33
+# All 462 apps in BR4DY App Picks 1.6.34
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (188)](#tools) · [Media (83)](#media) · [Reading (34)](#reading) · [Games (110)](#games) · [Social (45)](#social)
+[Tools (188)](#tools) · [Media (83)](#media) · [Reading (34)](#reading) · [Games (112)](#games) · [Social (45)](#social)
 
 ## Tools
 
@@ -359,6 +359,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Fallout Community Edition](https://github.com/alexbatalov/fallout1-ce/releases/tag/v1.1.0) | Play Fallout with your own game files. Release 1.1.0 shows 1.0.0 in the app. | 1.0.0 | 11.0 |
 | [Flag Guesser](https://github.com/VinceRanches/flag-guesser/releases/tag/v1.0.0) | Identify 195 flags in a multiple-choice quiz or type each answer. Pick the number of flags to play. | 1.0.0 | 17.0 |
 | [fliwheel](https://github.com/xXJSONDeruloXx/fliwheel/releases/tag/v1.4.0) | Emulate iPod click-wheel games with your own compatible game files. | 1.4.0 | 15.0 |
+| [Gambit Chess](https://github.com/jaivardhansingh0502/gambit-engine/releases/tag/v2.7.0) | Play chess against a bot or solve timed puzzles. The v2.7.0 release contains iPhone version 1.0 and requires re-signing. | 1.0 | 13.0 |
 | [gbaemu](https://github.com/emuforge/gbaemu/releases/tag/0.1.2) | Emulate Game Boy Advance games on iPhone. Bring your own legal dumps. Requires Metal. Early build, compatibility varies. | 0.1.2 | 16.0 |
 | [gbemu](https://github.com/emuforge/gbemu/releases/tag/0.1.2) | Emulate Game Boy and Game Boy Color games on iPhone. Bring your own legal dumps. Requires Metal. Early build, compatibility varies. | 0.1.2 | 16.0 |
 | [Gomoku](https://github.com/YuDavidCao/gomuku-go/releases/tag/v1.0.0) | Play five in a row with a friend on one iPhone. Choose a 13×13, 15×15 or 19×19 board, undo moves and keep score across games. | 1.0 | 17.0 |
@@ -425,9 +426,10 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Sky Trident](https://github.com/hengne/SkyTrident/releases/tag/v1.0.0) | Fly combat missions with different aircraft, switch weapons to suit each target or test your skills in endless mode. | 1.0.0 | 15.0 |
 | [snesemu](https://github.com/emuforge/snesemu/releases/tag/0.1.2) | Emulate Super NES and Super Famicom games on iPhone. Bring your own legal dumps. Requires Metal. Early build, compatibility varies. | 0.1.2 | 16.0 |
 | [STRATA 2062](https://github.com/AieatAssam/cyber-race/releases/tag/v2026.12.31.2) | Race through a futuristic campaign with touch controls. Requires an A12 chip or newer. The developer states camera, microphone and photos are unused. | 2026.12.31 | 17.0 |
+| [Suncrest Drive](https://github.com/honeredgoatarhaan-pixel/suncrest-drive/releases/tag/v1.2.0) | Drive across two islands or explore on foot with touch controls. File sharing is enabled. Requires re-signing. | 1.2.0 | 14.0 |
 | [Super A’Can Emulator](https://github.com/second-save/superacan-emulator/releases/tag/v3.3) | Import your own legally obtained Super A’Can .bin games and use touch controls and save states. Game files are sold or supplied separately. | 3.3 | 15.0 |
 | [Super Joker](https://github.com/ck2004ck/super-joker/releases/tag/v1.0.11) | Play card games, mahjong and Chinese chess offline or with friends on the same network. | 1.0.11 | 14.0 |
-| [Tango](https://github.com/tangobattle/tango/releases/tag/v5.2.14) | Play compatible Mega Man Battle Network games online using your own files. Includes replay support. | 5.2.14 | 15.0 |
+| [Tango](https://github.com/tangobattle/tango/releases/tag/v5.2.16) | Play compatible Mega Man Battle Network games online using your own files. Includes replay support. | 5.2.16 | 15.0 |
 | [Terraria Wiki Offline](https://github.com/BigBearKing/terraria-wiki-offline/releases/tag/v0.4.3) | Look up items and game mechanics in a Chinese-language offline guide. | 0.4.3 | 16.4 |
 | [The Glory of Rome](https://github.com/dannyheskett/openbounty/releases/tag/release-48) | Lead an army through a turn-based campaign set in ancient Rome. The iPhone edition includes its own game pack and uses the OpenBounty engine. | 1.0.48 | 15.0 |
 | [Tidewater](https://github.com/nlwstein/tidewater/releases/tag/v0.12.1) | Early iOS engine for Warcraft II requiring your own game files. Publisher says it is outside the App Store. | 0.12.1 | 15.0 |

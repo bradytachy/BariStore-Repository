@@ -2,7 +2,7 @@
 
 I started this because I kept looking for a good BariStore repo and coming up empty. I wanted one place where I could find a useful app, see what it does, and get back to the people who made it. If that sounds familiar, welcome!
 
-**460 iPhone apps in one module** · [Browse with icons](https://modules.bradytachy.com/apps/) · [Full app list](APPS.md) · [Releases](https://github.com/bradytachy/BariStore-Repository/releases/latest)
+**462 iPhone apps in one module** · [Browse with icons](https://modules.bradytachy.com/apps/) · [Full app list](APPS.md) · [Releases](https://github.com/bradytachy/BariStore-Repository/releases/latest)
 
 **Community review archive** · [App Picks 1.2.0 source, MIT license and rebuild steps](app-picks/1.2.0/README.md) · [1.2.0 module](https://modules.bradytachy.com/releases/1.2.0/BR4DY-App-Picks.bsm)
 
@@ -19,15 +19,21 @@ https://modules.bradytachy.com/catalog.json
 3. Choose **BR4DY App Picks**. Review the publisher and permissions, then install and enable the module.
 4. Open **Featured** or **Sources → BR4DY App Picks**. Pick the apps you want. Adding the module leaves app installation up to you.
 
-**Already subscribed?** App Picks 1.6.33 requires BariStore 1.6.8 or later. Go to **Options → Modules → BR4DY App Picks → Update** and review **1.6.33**. Keep your existing subscription, including one saved as `br4dy-modules.pages.dev`. If you're missing apps, update BariStore and scroll down to load the next batch.
+**Already subscribed?** App Picks 1.6.34 requires BariStore 1.6.8 or later. Go to **Options → Modules → BR4DY App Picks → Update** and review **1.6.34**. Keep your existing subscription, including one saved as `br4dy-modules.pages.dev`. If you're missing apps, update BariStore and scroll down to load the next batch.
 
 ## What’s inside
 
-**New in 1.6.33** · [Quantiverse 0.5.0](https://github.com/DeanTerrizzi/Quantiverse/releases/tag/v0.5.0) offers beginner lessons, a glossary and interview practice in quantitative finance and programming. This unsigned iPhone build requires iOS 15 or later and re-signing. Physical iPhone testing is pending.
+**New in 1.6.34** · [Gambit Chess](https://github.com/jaivardhansingh0502/gambit-engine/releases/tag/v2.7.0) offers bot matches and timed puzzles on iOS 13 or later. The v2.7.0 release contains version 1.0 build 1. The directory uses the game’s Apple touch icon. The installed app may show the generic wrapper icon.
+
+[Suncrest Drive 1.2.0](https://github.com/honeredgoatarhaan-pixel/suncrest-drive/releases/tag/v1.2.0) lets you drive and walk around a city on two islands using touch controls. It requires iOS 14 or later and enables file sharing. Both new games require re-signing. Physical iPhone testing is pending.
+
+[Tango 5.2.16](https://github.com/tangobattle/tango/releases/tag/v5.2.16) supports online play with versions 5.2.9 through 5.2.16. Supply your own compatible game files.
+
+**Earlier in 1.6.33** · [Quantiverse 0.5.0](https://github.com/DeanTerrizzi/Quantiverse/releases/tag/v0.5.0) offers beginner lessons, a glossary and interview practice in quantitative finance and programming. This unsigned iPhone build requires iOS 15 or later and re-signing. Physical iPhone testing is pending.
 
 **27 updates** · [Airclone 1.5.0](https://github.com/GigaionLLC/Airclone/releases/tag/v1.5.0), [Bible Reading Challenge 1.56.4](https://github.com/Shir0o/bible-read/releases/tag/v1.56.4), [CoursePilot 0.7.0](https://github.com/wansui976/CoursePilot/releases/tag/v0.7.0), [CupO-X 1.0.42](https://github.com/kbykb/CupO-X/releases/tag/v1.0.42), [DeskPeer 0.1.75](https://github.com/Syngnat/deskpeer/releases/tag/v0.1.75), [Empo 0.15.0](https://github.com/mateo-m/empo-app/releases/tag/v0.15.0), [Everyfin 0.16.1](https://github.com/ungodlyhour/everyfin/releases/tag/v0.16.1), [Flux 0.24.0](https://github.com/bjarneo/flux/releases/tag/v0.24.0), [Hayaki 0.6.4](https://github.com/amemiya02/Hayaki-iOS/releases/tag/v0.6.4), [LightRead 3.3.3](https://github.com/yzfly/LightRead/releases/tag/ios-v3.3.3), [Luthier 0.5.0](https://github.com/Xiao-La/Luthier/releases/tag/v0.5.0), [Magpie Remote 0.7.8](https://github.com/zxfccmm4/magpie-remote/releases/tag/v0.7.8), [Masame 1.3.1](https://github.com/Slymaster/masame/releases/tag/v1.3.1), [MewHub 2.10.3](https://github.com/mizaawa/mewhub/releases/tag/v2.10.3), [MyPlayerGO 0.2.6](https://github.com/WhiteBr1ck/MyPlayerGO/releases/tag/v0.2.6), [Pandy 1.8.0](https://github.com/gccammelli/pandy/releases/tag/v1.8.0), [ParcelHelper 1.3.12](https://github.com/O96u/ParcelHelper/releases/tag/v1.3.12), [PreConnect 2.2.6](https://github.com/sabbirba/preconnect/releases/tag/v2.2.6%2B202612066), [QuantumIDE 2.9.42](https://github.com/Lesorub361/quantum_ide/releases/tag/v2.9.42), [Readahead 0.22.1](https://github.com/TimurCravtov/Readahead/releases/tag/v0.22.1), [Rill 0.0.4](https://github.com/anstaendig/RillApp/releases/tag/v0.0.4), [RoamForge 1.5.5](https://github.com/grimmdev/RoamForge/releases/tag/v1.5.5), [Shapecraft 0.15.1](https://github.com/jackharvest/shapecraft/releases/tag/v0.15.1), [SlapRF 0.6.2](https://github.com/kaack/SlapRF/releases/tag/v0.6.2), [Sshairy 0.6.1](https://github.com/Marchen-orz/Sshairy/releases/tag/v0.6.1), [Tango 5.2.14](https://github.com/tangobattle/tango/releases/tag/v5.2.14), [Tarkh 2.5.4](https://github.com/RubenTorney/tarkh/releases/tag/v2.5.4).
 
-Back up your Hayaki collection before updating. Its developer has yet to run 0.6.4 on a phone or simulator. Tango 5.2.14 supports online play with 5.2.9 through 5.2.14. Game files are separate.
+Back up your Hayaki collection before updating. Its developer has yet to run 0.6.4 on a phone or simulator.
 
 **Earlier in 1.6.32** · [Gomoku 1.0](https://github.com/YuDavidCao/gomuku-go/releases/tag/v1.0.0) lets two players share one iPhone. Choose a 13×13, 15×15 or 19×19 board and line up five stones to win. The unsigned device build requires iOS 17 or later and re-signing. The publisher labels the release v1.0.0 and the app 1.0. Physical iPhone testing is pending.
 
@@ -108,7 +114,7 @@ New to the collection in 1.4.0 are **Helio** for Reddit, **NEFORUM** for cross-p
 | [Tools](APPS.md#tools) | 188 | TwinDesk, iSH, ServerBox, UTM SE |
 | [Media](APPS.md#media) | 83 | Mornye, RawLab, Jellify, Streamyfin |
 | [Reading](APPS.md#reading) | 34 | Saber, Anx Reader, Git Writer, LightRead |
-| [Games](APPS.md#games) | 110 | Delta, PPSSPP, osu!, ScummVM |
+| [Games](APPS.md#games) | 112 | Delta, PPSSPP, osu!, ScummVM |
 | [Social](APPS.md#social) | 45 | Session, Thunder, Rocket.Chat, Flectar Mail |
 
 [See every app, version, minimum iOS and developer link](APPS.md) or [browse the latest additions](https://modules.bradytachy.com/apps/?new=1). I check for new apps hourly and review existing listings daily for releases from their developers. A new build may stay on hold while I check a changed download or compatibility requirement.
@@ -155,6 +161,10 @@ The original [DD-Remote icon](https://github.com/ybblab/DD-Remote/blob/v0.5.1/co
 The original [Tsdm Client icon](https://github.com/Carinoasd/tsdm_client/blob/v1.71.1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60%402x.png) comes from the iPhone release. Copyright © 2023 realth000 and © 2026 Carinoasd. See the [MIT license](https://github.com/Carinoasd/tsdm_client/blob/v1.71.1/LICENSE) and [full notice](https://modules.bradytachy.com/apps/#tsdm-artwork).
 
 The [MemeDock icon](https://github.com/grtsinry43/MemeDock/blob/v0.3.0/apps/linux/data/icons/hicolor/scalable/apps/com.grtsinry43.memedock.svg) comes from the iPhone build. Its [icon generator](https://github.com/grtsinry43/MemeDock/blob/v0.3.0/tools/ios/make-assets.sh) uses the shared artwork. Copyright © 2026 grtsinry43. See the [MIT license](https://github.com/grtsinry43/MemeDock/blob/v0.3.0/LICENSE) and [full notice](https://modules.bradytachy.com/apps/#memedock-artwork).
+
+The [Gambit Chess icon](https://modules.bradytachy.com/apps/#Gambit-Chess-artwork) by Jaivardhan Singh is the developer’s [Apple touch icon from the bundled game](https://github.com/jaivardhansingh0502/gambit-engine/blob/v2.7.0/mobile/icons/apple-touch-icon.png). See the [release](https://github.com/jaivardhansingh0502/gambit-engine/releases/tag/v2.7.0), [project guide](https://github.com/jaivardhansingh0502/gambit-engine/blob/v2.7.0/README.md) and [MIT license](https://github.com/jaivardhansingh0502/gambit-engine/blob/v2.7.0/LICENSE).
+
+The [Suncrest Drive icon](https://modules.bradytachy.com/apps/#Suncrest-Drive-artwork) by Arhaan is the developer’s [game icon from the iPhone build](https://github.com/honeredgoatarhaan-pixel/suncrest-drive/blob/v1.2.0/icon.png). See the [release](https://github.com/honeredgoatarhaan-pixel/suncrest-drive/releases/tag/v1.2.0), [project guide](https://github.com/honeredgoatarhaan-pixel/suncrest-drive/blob/v1.2.0/README.md) and [MIT license](https://github.com/honeredgoatarhaan-pixel/suncrest-drive/blob/v1.2.0/LICENSE).
 
 The [Quantiverse icon](https://modules.bradytachy.com/apps/#Quantiverse-artwork) comes from the [iPhone release](https://github.com/DeanTerrizzi/Quantiverse/releases/tag/v0.5.0). See the [original icon](https://github.com/DeanTerrizzi/Quantiverse/blob/v0.5.0/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512%402x.png), [project guide](https://github.com/DeanTerrizzi/Quantiverse/blob/v0.5.0/README.md) and [MIT license](https://github.com/DeanTerrizzi/Quantiverse/blob/v0.5.0/LICENSE).
 
