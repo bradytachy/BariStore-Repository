@@ -1,10 +1,10 @@
-# All 464 apps in BR4DY App Picks 1.6.36
+# All 465 apps in BR4DY App Picks 1.6.37
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (188)](#tools) · [Media (83)](#media) · [Reading (34)](#reading) · [Games (114)](#games) · [Social (45)](#social)
+[Tools (188)](#tools) · [Media (83)](#media) · [Reading (34)](#reading) · [Games (115)](#games) · [Social (45)](#social)
 
 ## Tools
 
@@ -167,7 +167,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Swipterm](https://github.com/swipt-automation/Swipterm/releases/tag/v0.2.5) | Use a Ghostty-based terminal with a container environment. | 0.2.5 | 15.0 |
 | [Switchboard](https://github.com/garfiec/Librechat-Mobile/releases/tag/v2026.12.0) | Chat through your LibreChat server. Provider fees may apply. | 2026.12.0 | 16.0 |
 | [Symptile](https://github.com/Loriage/Symptile/releases/tag/v1.0.0) | Log symptoms and review your personal history. This app does not provide medical advice. | 1.0.0 | 26.0 |
-| [T-Box](https://github.com/maniac75/t-box-for-torbox/releases/tag/v2.3.2) | Manage your own files with this independent TorBox client. Requires a TorBox account. The developer advises against LiveContainer. | 2.3.2 | 17.4 |
+| [T-Box](https://github.com/maniac75/t-box-for-torbox/releases/tag/v2.3.3) | Manage your own files with this independent TorBox client. Requires a TorBox account. The developer advises against LiveContainer. | 2.3.3 | 17.4 |
 | [Table Habit](https://github.com/FriesI23/mhabit/releases/tag/v1.27.30%2B219) | Track habits with scores, charts and optional WebDAV sync. | 1.27.30 | 15.0 |
 | [TailMesh](https://github.com/zxfccmm4/TailMesh/releases/tag/v0.7.0) | Headscale management dashboard for monitoring nodes and routes on iOS 26 or later. | 0.7.0 | 26.0 |
 | [Talaria](https://github.com/majorminorlabs/tools-talaria/releases/tag/v0.2.1) | Follow and manage Hermes tasks on your Mac from an iPhone. Requires the companion bridge. | 0.2.1 | 18.0 |
@@ -223,7 +223,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Cupola](https://github.com/matthw-labs/cupola/releases/tag/v1.5.1-beta) | Manage personal media services including Plex and Jellyfin. Beta build. | 1.5.1 | 17.0 |
 | [EchoNest](https://github.com/lauranthao/EchoNest/releases/tag/v0.1.0-build103) | Listen to local music or connect to your music server or cloud storage. | 0.1.0 | 18.0 |
 | [Enji Music](https://github.com/MCDFsteve/Enji/releases/tag/v0.8.1) | Play local music with artwork and lyrics. | 0.8.1 | 16.0 |
-| [Everyfin](https://github.com/ungodlyhour/everyfin/releases/tag/v0.16.1) | Play music and videos from your own Jellyfin server. The publisher has yet to test on a physical iPhone. | 0.16.1 | 15.0 |
+| [Everyfin](https://github.com/ungodlyhour/everyfin/releases/tag/v0.17.0) | Play music and videos from your own Jellyfin server. The publisher has yet to test on a physical iPhone. | 0.17.0 | 15.0 |
 | [EvictLib](https://github.com/vassilidev/EvictLib/releases/tag/v1.0) | Review large items and similar photos in your iCloud library. Back up originals before deleting. | 1.0 | 17.0 |
 | [Fladder](https://github.com/DonutWare/Fladder/releases/tag/v0.12.1) | Browse and play movies and shows from your Jellyfin server. | 0.12.1 | 15.0 |
 | [FocuBili](https://github.com/L1Xu4n/FocuBili/releases/tag/v1.9.1) | Follow educational videos on Bilibili in a study-focused interface. | 1.9.1 | 13.0 |
@@ -248,7 +248,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [mLabeler](https://github.com/Megageorgio/mlabeler/releases/tag/v0.1.3) | Label phonemes, words, notes and pitch in singing voice recordings. | 0.1.3 | 15.0 |
 | [Moonfin](https://github.com/Moonfin-Client/Moonfin-Core/releases/tag/3.2.0) | Browse and play media from Plex, Jellyfin, Emby or Silo. | 3.2.0 | 18.0 |
 | [Mornye](https://github.com/mornyeapp/Mornye/releases/tag/v5.6.7) | Organize and play your music library across devices. | 5.6.7 | 15.0 |
-| [MoviePilot](https://github.com/jxxghp/MoviePilot-App/releases/tag/v2.3.0) | Browse your library and manage subscriptions on a MoviePilot V3 server. Widgets and passkeys depend on signing. | 2.3.0 | 17.4 |
+| [MoviePilot](https://github.com/jxxghp/MoviePilot-App/releases/tag/v2.3.0) | Skip this download. The file for MoviePilot 2.3.0 changed at its original URL. Wait for a verified new version. | 2.3.0 | 17.4 |
 | [mpv Studio](https://github.com/ales-drnz/mpv_studio/releases/tag/v0.6.5) | Play local audio or connect to Jellyfin, Plex and Samba libraries. | 0.6.5 | 15.6 |
 | [Musly](https://github.com/dddevid/Musly/releases/tag/v2.1.0) | Play local audio and browse self-hosted music libraries. | 2.1.0 | 15.0 |
 | [MyPlayerGO](https://github.com/WhiteBr1ck/MyPlayerGO/releases/tag/v0.2.6) | Play videos from a network share, Plex, Jellyfin or Emby. | 0.2.6 | 26.0 |
@@ -353,7 +353,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Ebbfall](https://github.com/nearbycoder/ebbfall/releases/tag/v1.0.1) | Command vehicles across a drained seabed in a turn-based tactics campaign. Requires Metal. | 1.0.1 | 16.0 |
 | [Echoes](https://github.com/roshangupta00750/echoes/releases/tag/v1.5) | Dodge the echoes of your previous runs. Local network access supports multiplayer. Sharing a score card may request permission to save it to Photos. | 1.5 | 14.0 |
 | [EMBERLINE](https://github.com/1446525/emberline/releases/tag/v0.8.0) | Explore Port Caligo on foot or drive 36 vehicles. This native sandbox requires Metal and has no missions, audio or saves. | 0.8.0 | 17.0 |
-| [Empo](https://github.com/mateo-m/empo-app/releases/tag/v0.15.0) | Play your own compatible RPG Maker or PSDK projects. Game files are separate. | 0.15.0 | 17.0 |
+| [Empo](https://github.com/mateo-m/empo-app/releases/tag/v0.15.1) | Play your own compatible RPG Maker or PSDK projects. Game files are separate. | 0.15.1 | 17.0 |
 | [ExaTon](https://github.com/RimakiTaema/ExaTon/releases/tag/v1.7.2) | Start and stop your exaroton game servers and check their status from your phone. | 1.7.2 | 15.0 |
 | [Fallout 2 Community Edition](https://github.com/alexbatalov/fallout2-ce/releases/tag/v1.3.0) | Play Fallout 2 with a community engine. Requires your original game files. | 1.3.0 | 11.0 |
 | [Fallout Community Edition](https://github.com/alexbatalov/fallout1-ce/releases/tag/v1.1.0) | Play Fallout with your own game files. Release 1.1.0 shows 1.0.0 in the app. | 1.0.0 | 11.0 |
@@ -378,6 +378,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Masame](https://github.com/Slymaster/masame/releases/tag/v1.3.1) | Play Go offline, review games and study moves from SGF files. | 1.3.1 | 16.4 |
 | [mdemu](https://github.com/emuforge/mdemu/releases/tag/0.1.2) | Emulate Mega Drive and Genesis games on iPhone. Bring your own legal dumps. Requires Metal. Early build, compatibility varies. | 0.1.2 | 16.0 |
 | [Megamorphic Cube Solver](https://github.com/Zidan15/megamorphic-cube-solver/releases/tag/v1.7.6) | Scan a Mastermorphix puzzle with your camera and follow animated turns to solve it. | 1.7.6 | 13.0 |
+| [Mikage Next](https://github.com/Mikage-Next/Mikage-Next/releases/tag/v0.3.0) | Play visual novels you own on iPhone. No games included. Supports several engines, some experimental. Re-sign the unsigned app. | 0.3.0 | 16.0 |
 | [msemu](https://github.com/emuforge/msemu/releases/tag/0.1.2) | Emulate Sega Master System and Game Gear games on iPhone. Supply your own legal game files. Requires Metal. Compatibility varies. | 0.1.2 | 16.0 |
 | [nesemu](https://github.com/emuforge/nesemu/releases/tag/0.1.2) | Emulate NES and Famicom games on iPhone. Bring your own legal dumps. Requires Metal. Early build, compatibility varies. | 0.1.2 | 16.0 |
 | [ngemu](https://github.com/emuforge/ngemu/releases/tag/0.1.3) | Emulate Neo Geo MVS, AES and CD games on iPhone. Supply your own legal game files. Requires Metal. Compatibility varies. | 0.1.3 | 16.0 |
