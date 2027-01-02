@@ -1,10 +1,10 @@
-# All 448 apps in BR4DY App Picks 1.6.27
+# All 455 apps in BR4DY App Picks 1.6.28
 
 [Add the repository](README.md#add-it-to-baristore) · [Search with icons](https://modules.bradytachy.com/apps/)
 
 Choose an app name to open its developer’s release page. Versions refer to the listed iPhone builds. Minimum iOS comes from the package when available. Some builds have additional requirements.
 
-[Tools (188)](#tools) · [Media (83)](#media) · [Reading (33)](#reading) · [Games (100)](#games) · [Social (44)](#social)
+[Tools (188)](#tools) · [Media (83)](#media) · [Reading (33)](#reading) · [Games (107)](#games) · [Social (44)](#social)
 
 ## Tools
 
@@ -337,10 +337,12 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Block Drop](https://github.com/brandonp2412/BlockDrop/releases/tag/v1.0.83) | Arrange falling blocks in a puzzle game with multiple visual themes. | 1.0.83 | 15.0 |
 | [BlockBreak](https://github.com/justacalico/blockbreak/releases/tag/v0.1.1) | Mine blocks, craft pickaxes and unlock 12 biomes. Equip gear to keep mining while the game is closed. | 0.1.1 | 13.0 |
 | [Brarchive](https://github.com/wisebreeze/brarchive-flutter/releases/tag/v2.1.0) | Convert Minecraft Bedrock resource and behavior packs between ZIP, MCPACK and brarchive formats. | 2.1.0 | 13.0 |
+| [cabemu](https://github.com/emuforge/cabemu/releases/tag/0.1.2) | Emulate 2D arcade games on iPhone. Supply your own legal game files. Requires Metal. Compatibility varies. | 0.1.2 | 16.0 |
 | [CivHaven](https://github.com/bward-dev1/CivHaven/releases/tag/v1.0.0) | Build cities, research technology and explore a new hex map in a turn-based strategy game. | 1.0.0 | 16.0 |
 | [ControlTogether](https://github.com/Crypto90/ControlTogether/releases/tag/v1.4.7) | Share a multiplayer session with invited friends through remote controllers and voice chat. Requires iOS 16 or later. | 1.4.7 | 16.0 |
 | [Cordite](https://github.com/Bassman8K/cordite/releases/tag/v0.3.1) | Play a single-player tactical shooter with six story chapters and touch or gamepad controls. | 0.3.1 | 15.0 |
 | [CosmoU](https://github.com/Eryski/CosmoU/releases/tag/v0.15.1) | Organize your game library and launch titles in compatible emulators installed separately. | 0.15.1 | 15.0 |
+| [cvemu](https://github.com/emuforge/cvemu/releases/tag/0.1.2) | Emulate ColecoVision games on iPhone. Supply your own legal game files. Requires Metal. Compatibility varies. | 0.1.2 | 16.0 |
 | [Dandy Drift](https://github.com/AdityaMalu/dandy-drift/releases/tag/v1.8.0) | Draw springy vines to bounce a dandelion through the air. Joining the online leaderboard shares your chosen name, scores and a random player ID. | 1.8.0 | 15.0 |
 | [Dare You](https://github.com/Vakajank-cy/drasiai/releases/tag/v1.3.0) | Create a private room and share its code for online Truth or Dare with friends. Choose English cards when setting up the game. | 1.3.0 | 13.0 |
 | [Decantra](https://github.com/chrisgleissner/decantra/releases/tag/1.5.3) | Pour colored liquids between bottles to sort them, solve puzzles and beat your score. Requires Metal. | 1.5.3 | 15.0 |
@@ -365,6 +367,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [LexiDrop](https://github.com/krabople/lexidrop-game/releases/tag/v1.0.0) | Connect letters in a falling grid and plan your next word as the tiles settle. | 1.0 | 14.0 |
 | [Liq2048](https://github.com/sobhanmohammadi-dev/liq2048/releases/tag/v2.0.1) | Drop and merge matching numbers in a physics puzzle. Play solo or allow local network access for Battle matches with friends on the same Wi-Fi. | 2.0.1 | 13.0 |
 | [LunaONE](https://github.com/kazar-root/LunaONE/releases/tag/V2.1) | Independent Amazon Luna client for iOS 17 or later. Requires your own eligible Amazon account. | 2.1 | 17.0 |
+| [lynxemu](https://github.com/emuforge/lynxemu/releases/tag/0.1.2) | Emulate Atari Lynx games on iPhone. Supply your own legal game files. Requires Metal. Compatibility varies. | 0.1.2 | 16.0 |
 | [Make No Mistakes](https://github.com/nearbycoder/make-no-mistakes/releases/tag/v2.0.0) | Explore an office tower in a first-person comedy about a night at work. Requires Metal. | 2.0.0 | 16.0 |
 | [MAME4iOS](https://github.com/yoshisuga/MAME4iOS/releases/tag/2022.5) | Play compatible arcade titles with touch controls or a gamepad. Archived 2022 build with MAME 0.250. | 2022.5 | 13.4 |
 | [Margin & Mustard](https://github.com/VeigaPunk/margin-and-mustard/releases/tag/v1.0.1) | Run a supply chain from pasture to profit and keep four departments working together in a corporate satire. | 1.0.1 | 16.0 |
@@ -373,6 +376,8 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Megamorphic Cube Solver](https://github.com/Zidan15/megamorphic-cube-solver/releases/tag/v1.7.6) | Scan a Mastermorphix puzzle with your camera and follow animated turns to solve it. | 1.7.6 | 13.0 |
 | [msemu](https://github.com/emuforge/msemu/releases/tag/0.1.2) | Emulate Sega Master System and Game Gear games on iPhone. Supply your own legal game files. Requires Metal. Compatibility varies. | 0.1.2 | 16.0 |
 | [nesemu](https://github.com/emuforge/nesemu/releases/tag/0.1.2) | Emulate NES and Famicom games on iPhone. Bring your own legal dumps. Requires Metal. Early build, compatibility varies. | 0.1.2 | 16.0 |
+| [ngemu](https://github.com/emuforge/ngemu/releases/tag/0.1.3) | Emulate Neo Geo MVS, AES and CD games on iPhone. Supply your own legal game files. Requires Metal. Compatibility varies. | 0.1.3 | 16.0 |
+| [ngpemu](https://github.com/emuforge/ngpemu/releases/tag/0.1.2) | Emulate Neo Geo Pocket and Pocket Color games on iPhone. Supply your own legal game files. Requires Metal. Compatibility varies. | 0.1.2 | 16.0 |
 | [Nightjar](https://github.com/RamazanKara/nightjar/releases/tag/v8.3.0) | Stream PC games from a compatible host with this Moonlight client. | 8.3.0 | 16.0 |
 | [NS Vault](https://github.com/GuLu-Mi/NSVault/releases/tag/v0.6.0) | Track Switch game cartridges, purchase prices and wish lists. | 0.6.0 | 18.0 |
 | [odemu](https://github.com/emuforge/odemu/releases/tag/0.1.2) | Emulate Odyssey 2 and Philips Videopac games on iPhone. Supply your own legal game files. Requires Metal. Compatibility varies. | 0.1.2 | 16.0 |
@@ -411,6 +416,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Santa Game](https://github.com/brenocooler98/Santa-Game/releases/tag/v0.1.0) | Play a Christmas arcade game, adjust haptics and save your progress. English, Portuguese and Spanish are available. | 0.1.0 | 12.0 |
 | [Scorchline](https://github.com/hengne/scorchline/releases/tag/v1.0.0) | Play offline five-on-five tactical matches with computer teammates and opponents. | 1.0.0 | 15.0 |
 | [ScummVM](https://www.scummvm.org/downloads/) | Play classic adventures with your game files. This build targets iOS 9 through 15.5. | 2026.4.0 | 9.0 |
+| [sgemu](https://github.com/emuforge/sgemu/releases/tag/0.1.2) | Emulate Sega SG-1000 and SC-3000 games on iPhone. Supply your own legal game files. Requires Metal. Compatibility varies. | 0.1.2 | 16.0 |
 | [Sky Dodger](https://github.com/NiveshJankee3009/Sky_dodger/releases/tag/v1.3.0) | Steer your ship past falling rocks and collect coins as the pace picks up. The online leaderboard uses Google sign-in. | 1.3.0 | 15.0 |
 | [Sky Trident](https://github.com/hengne/SkyTrident/releases/tag/v1.0.0) | Fly combat missions with different aircraft, switch weapons to suit each target or test your skills in endless mode. | 1.0.0 | 15.0 |
 | [snesemu](https://github.com/emuforge/snesemu/releases/tag/0.1.2) | Emulate Super NES and Super Famicom games on iPhone. Bring your own legal dumps. Requires Metal. Early build, compatibility varies. | 0.1.2 | 16.0 |
@@ -423,6 +429,7 @@ Choose an app name to open its developer’s release page. Versions refer to the
 | [Tidewater](https://github.com/nlwstein/tidewater/releases/tag/v0.12.1) | Early iOS engine for Warcraft II requiring your own game files. Publisher says it is outside the App Store. | 0.12.1 | 15.0 |
 | [Tomomix](https://github.com/Salvichito/tomomix/releases/tag/v1.5-build12) | Emulate virtual pets with your own legally obtained firmware. Local pairing and saving screenshots are optional. The widget needs a shared App Group. | 1.5 | 18.0 |
 | [VCMI](https://github.com/vcmi/vcmi/releases/tag/1.8.1) | Play Heroes of Might and Magic III with this open-source engine. Requires your own game data. | 1.8.1 | 12.0 |
+| [vexemu](https://github.com/emuforge/vexemu/releases/tag/0.1.3) | Emulate Vectrex games on iPhone. Supply your own legal game files. Requires Metal. Compatibility varies. | 0.1.3 | 16.0 |
 | [ViChess](https://github.com/Eskimo04/ViChess/releases/tag/v1.0.0) | Play Stockfish offline, review games and drill openings. The build declares Face ID, microphone access and background audio. | 1.0.0 | 16.4 |
 | [WhoTook](https://github.com/warreth/WhoTook/releases/tag/v1.16.0) | Guess who took each photo on local Wi-Fi. Review your photos before sharing them with players. Camera access supports room codes and selfies. | 1.16.0 | 15.0 |
 | [WiiMoteDSU](https://github.com/marcowindt/WiiMoteDSU/releases/tag/v0.9.1) | Use your phone as a motion controller with a compatible DSU or Cemuhook setup. | 0.9.1 | 13.0 |
